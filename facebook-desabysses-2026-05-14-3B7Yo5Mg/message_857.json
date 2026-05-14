@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Julie Lemieux JL Djoue"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1483048594032,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Julie Lemieux JL Djoue",
+      "timestamp_ms": 1483048593594,
+      "content": "Arielle, \nJe me permets de t'appeler par ton pr\u00c3\u00a9nom et de te tutoyer parce que je viens de finir ton livre et que j'ai l'impression que l'on se conna\u00c3\u00aet... Du moins, nos \u00c3\u00a2mes se reconnaissent sans doute.Ayant moi-m\u00c3\u00aame \u00c3\u00a9t\u00c3\u00a9 victime d'un viol collectif organis\u00c3\u00a9 par mon amoureux du moment, ton livre est venu mettre un baume. Il est difficile de mettre des mots sur des maux, mais, dieu merci, la vie t'a permis de le faire et je suis certaine que tout comme tu l'as fait avec moi, tu aideras plusieurs femmes \u00c3\u00a0 accepter que la vie est parfois triste, noire, conne, mais que si nous avons la foi d'un grand bonheur, nous trouverons la fa\u00c3\u00a7on de se tenir debout, fi\u00c3\u00a8re,  libre...\nSinc\u00c3\u00a8rement,  \nJulie",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Julie Lemieux JL Djoue",
+  "is_still_participant": false,
+  "thread_path": "inbox/julielemieuxjldjoue_10210277853995134",
+  "magic_words": [
+    
+  ]
+}

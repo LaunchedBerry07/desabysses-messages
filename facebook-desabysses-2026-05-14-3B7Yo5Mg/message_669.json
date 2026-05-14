@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464814852402,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1464814851741,
+      "content": "Bonjour Arielle.  Je viens de recevoir ton livre. Merci pour la d\u00c3\u00a9dicace, c'est tellement vrai. J'essaye de prendre soin de ma petite Camille le mieux que je peux.  Elle attendais ton livre avec impatience pour le lire.\nMerci et porte toi bien.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1458223986046,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1458223985499,
+      "content": "Allo Arielle.  Prend du temps pour toi. \u00c3\u0087a donne rien de te br\u00c3\u00bbl\u00c3\u00a9 au travail. C'est pas \u00c3\u00a9vident d'\u00c3\u00aatre une m\u00c3\u00a8re seule pour \u00c3\u00a9lever ses enfants mais tu es courageuse et on t'envoie beaucoup d'amour.  On se conna\u00c3\u00aet pas mais si un jour tu as besoin de quoi que ce soit h\u00c3\u00a9site pas.  \u00e2\u0098\u00ba",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_1368570099835235",
+  "magic_words": [
+    
+  ]
+}

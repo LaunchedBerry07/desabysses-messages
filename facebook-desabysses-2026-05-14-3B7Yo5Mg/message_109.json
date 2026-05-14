@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "B\u00c3\u00a9reng\u00c3\u00a8re Lottin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449113536898,
+      "content": "Un gros merci pour tes mots d'encouragements. C'est tr\u00c3\u00a8s appr\u00c3\u00a9ci\u00c3\u00a9. :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "B\u00c3\u00a9reng\u00c3\u00a8re Lottin",
+      "timestamp_ms": 1448738729927,
+      "content": "Allo!\nJe viens de finir de lire ta biographie, et je voulais te dire que je te trouve tr\u00c3\u00a8s courageuse d'avoir r\u00c3\u00a9ussi \u00c3\u00a0 \u00c3\u00a9crire ce que tu as v\u00c3\u00a9cu.\nJe souhaite que toutes les jeunes filles puissent te lire.\nBonne fin de semaine\u00f0\u009f\u0099\u0082",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "B\u00c3\u00a9reng\u00c3\u00a8re Lottin",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/berengerelottin_10153558619845379",
+  "magic_words": [
+    
+  ]
+}

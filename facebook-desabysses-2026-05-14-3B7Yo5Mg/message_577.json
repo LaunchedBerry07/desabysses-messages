@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Emmanuel Burque"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1518919875671,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Emmanuel Burque",
+      "timestamp_ms": 1518919875395,
+      "content": "Salut je te connais pas personnellement mais j'ai \u00c3\u00a9t\u00c3\u00a9 tres touch\u00c3\u00a9 par ton histoire...Je ne peux croire qu'il y a des \u00c3\u00aatre humains qui se nourrissent comme \u00c3\u00a7a de la souffrance et de la vuln\u00c3\u00a9rabilit\u00c3\u00a9 d'une jeune fille. Tu es une jeune femme courageuse ton histoire est vraiment venue me chercher car moi aussi j'ai eu de gros problemes d'estime et je suis en train de m'en sortir mais par le pass\u00c3\u00a9 ma haine de moi-m\u00c3\u00aame et ma souffrance int\u00c3\u00a9rieure m'ont fait faire des choses que je n'aurais jamais du faire. Je te souhaite tout le bonheur du monde et un amour saint avec un homme qui saura te faire oublier tout les autres de par sa tendresse, sa compr\u00c3\u00a9hension de ton pass\u00c3\u00a9 et son respect pour toi. Avec tout mon respect, Emmanue.l Que Dieu puisse gu\u00c3\u00a9rir tes blessures et mettre un baume sur ton coeur.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Emmanuel Burque",
+  "is_still_participant": false,
+  "thread_path": "inbox/emmanuelburque_10156006313390053",
+  "magic_words": [
+    
+  ]
+}

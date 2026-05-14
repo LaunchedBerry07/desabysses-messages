@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Bianca Perreault"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Bianca Perreault",
+      "timestamp_ms": 1450198915266,
+      "content": "Bonjour .. je viens tout juste de finir ton livre et ton histoire m'a r\u00c3\u00a9ellement toucher ! J'aurais aim\u00c3\u00a9 savoir ce qui est arriv\u00c3\u00a9 \u00c3\u00a0 la petite fille que tu appelais ta soeur ! Et j'ai une question ... est ce normal qu'il y ait 2x les chapitres 10 et 11 ?! O\u00c3\u00b9 c'est moi qui en manque un bout .. ah et chapeau \u00c3\u00a0 toi .. devoir en parler n'a pas dut \u00c3\u00aatre facile",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Bianca Perreault",
+  "is_still_participant": false,
+  "thread_path": "inbox/biancaperreault_10153680285686900",
+  "magic_words": [
+    
+  ]
+}

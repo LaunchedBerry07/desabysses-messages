@@ -1,0 +1,58 @@
+{
+  "participants": [
+    {
+      "name": "Marie-Pier Ladouceur"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Marie-Pier Ladouceur",
+      "timestamp_ms": 1463519553138,
+      "content": "Il me plait beaucoup! \u00e2\u0098\u00ba merci de partage cette histoire!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463518399431,
+      "content": "Merci beaucoup, Marie-Pier! \u00c3\u0087a fait chaud au coeur!!! J'esp\u00c3\u00a8re que le livre te plaira! Prends bien soin de toi ; la vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-Pier Ladouceur",
+      "timestamp_ms": 1463066005865,
+      "photos": [
+        {
+          "uri": "this_profile's_activity_across_facebook/messages/inbox/mariepierladouceur_10154038516870609/photos/10154038516950609.jpg",
+          "creation_timestamp": 1463066005
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463066001108,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-Pier Ladouceur",
+      "timestamp_ms": 1463066000804,
+      "content": "Salut! Je vien tout juste de recevoir ton livre! J'ai tellement hate de lire c'est fou! Je t'es vu en entrevue a quelque repris et je veux te dire que wow tu est une femme forte et tres inspirante ton livre devrais etre dans les \u00c3\u00a9coles our montrer au jeune que la vie est pas si facile! \nBonne chance pour tout :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-Pier Ladouceur",
+  "is_still_participant": false,
+  "thread_path": "inbox/mariepierladouceur_10154038516870609",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "participants": [
+    {
+      "name": "Vanessa Haddad"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1467551076023,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1462326322751,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Vanessa Haddad",
+      "timestamp_ms": 1462326322332,
+      "content": "Bonjour Arielle. Je me nomme Vanessa et je veux prendre quelques instants pour vous dire que j'ai achet\u00c3\u00a9 votre livre et que vous m'avez fait d\u00c3\u00a9couvrir un monde qui m'\u00c3\u00a9tait compl\u00c3\u00a8tement inconnue. Je n'ai jamais \u00c3\u00a9t\u00c3\u00a9 dans aucune de vos situations \u00c3\u00a9voqu\u00c3\u00a9es dans votre livre, mais votre histoire m'a compl\u00c3\u00a8tement touch\u00c3\u00a9! Je suis persuad\u00c3\u00a9e que plusieurs personnes vous ont d\u00c3\u00a9j\u00c3\u00a0 mentionn\u00c3\u00a9e que vous \u00c3\u00aates une personne ULTRA courageuse,mais moi je veux simplement vous dire que vous avez toute mon admiration et que j'esp\u00c3\u00a8re que vous \u00c3\u00aates fi\u00c3\u00a8re de la personne que vous \u00c3\u00aates",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Vanessa Haddad",
+  "is_still_participant": false,
+  "thread_path": "inbox/vanessahaddad_10153730049317144",
+  "magic_words": [
+    
+  ]
+}

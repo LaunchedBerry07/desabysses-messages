@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Sandra Dallaire"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449108057771,
+      "content": "Bonjour Sandra, je vous remercie de m\u00e2\u0080\u0099avoir contact\u00c3\u00a9. Je ne peux pas discuter pour le moment mais je reviens vers vous d\u00c3\u00a8s que possible!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sandra Dallaire",
+      "timestamp_ms": 1449082535843,
+      "content": "Mon message est peut-\u00c3\u00aatre lourd et je comprendrais compl\u00c3\u00a8tement que tu ne veule pas y r\u00c3\u00a9ponde... Peu importe ta d\u00c3\u00a9cision... Je porte \u00c3\u00a9norm\u00c3\u00a9ment de respect pour toi! :) Bonne fin de journ\u00c3\u00a9e et belle continuit\u00c3\u00a9 pour toi!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sandra Dallaire",
+      "timestamp_ms": 1449082451563,
+      "content": "Bonjour Arielle, je voulais simplement souligner ton courage d'avoir pu partager ton exp\u00c3\u00a9rience aussi douloureuse qu'elle a pu \u00c3\u00aatre. Je suis \u00c3\u00a9tudiante en criminologie et je fais un travail sur la victimologie. Ton histoire m'a \u00c3\u00a9norm\u00c3\u00a9ment touch\u00c3\u00a9 et j'aimerais beaucoup d\u00c3\u00a9velopper sur celle-ci. Dans ton livre tu donne beaucoup d'informations sur les cons\u00c3\u00a9quences de l'entourage et comment toi tu as pu le vivre. J'aimerais vraiment savoir si suite aux \u00c3\u00a9v\u00c3\u00a9nements tu as eu un \u00c3\u00a9tat de stress post-traumatique ou des effets quelconques. Aussi, est ce que tu as fait un signalement \u00c3\u00a0 la police et si oui, est-ce que ton exp\u00c3\u00a9rience par rapport au syst\u00c3\u00a8me judiciaire a \u00c3\u00a9t\u00c3\u00a9 ad\u00c3\u00a9quat? (respect/\u00c3\u00a9coute/ sentiment qu'ils sont r\u00c3\u00a9ellement la pour t'aider.. et non pas une perte de temps comme les policiers qui t'ont ramen\u00c3\u00a9 \u00c3\u00a0 la maison!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sandra Dallaire",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/sandradallaire_10153704288288162",
+  "magic_words": [
+    
+  ]
+}

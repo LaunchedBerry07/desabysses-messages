@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Marie-Eve Labont\u00c3\u00a9"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1494990759176,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-Eve Labont\u00c3\u00a9",
+      "timestamp_ms": 1494990758441,
+      "content": "Bonsoir Arielle !\nJe suis en train de lire ton livre ...\nMerci de l'avoir \u00c3\u00a9crit !\nJ'ai eu un enfance, adolescence et un d\u00c3\u00a9but de vie d'adulte extraordinaire :) \nJ'ai eu deux magnifiques filles avec mon premier conjoint. Malheureusement, il m'a quitt\u00c3\u00a9 il y a deux ans.\nMalgr\u00c3\u00a9 toute cette souffrance que m'a apport\u00c3\u00a9 ce divorce, j'ai retrouv\u00c3\u00a9 l'amour... y'a de \u00c3\u00a7a 6 mois ! \nCe gars l\u00c3\u00a0, je l'aime de tout mon c\u00c5\u0093ur. Par contre, il a un pass\u00c3\u00a9 aussi lourd que le tiens ! Gr\u00c3\u00a2ce \u00c3\u00a0 ton livre... je suis capable d'avoir encore + de compassion et de compr\u00c3\u00a9hension face \u00c3\u00a0 ses comportement d'homme bris\u00c3\u00a9 ... il est extr\u00c3\u00aamement difficile pour une personne comme moi, ayant v\u00c3\u00a9cu dans un environnement sain, de pouvoir le comprendre !\nTon livre n'aide pas seulement les personnes ayant eu un lourd pass\u00c3\u00a9 ... il aide des gens comme moi \u00c3\u00a0 supporter et \u00c3\u00a0 aimer des gens bris\u00c3\u00a9s \nMerci \u00f0\u009f\u0092\u009c\nMarie -Eve",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-Eve Labont\u00c3\u00a9",
+  "is_still_participant": false,
+  "thread_path": "inbox/marieevelabonte_10154332451405807",
+  "magic_words": [
+    
+  ]
+}

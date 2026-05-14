@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Lucette Savoie"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1488838300737,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Lucette Savoie",
+      "timestamp_ms": 1488838299615,
+      "content": "Salut Arielle !!!c'est Lucette on sait vu \u00c3\u0080 Gatineau au salon du livre ,va voir notre page victime du silence t\u00c3\u00a9moignage Facebook je t'invite \u00c3\u00a0 aimer et partager",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Lucette Savoie",
+  "is_still_participant": false,
+  "thread_path": "inbox/lucettesavoie_10155138812890984",
+  "magic_words": [
+    
+  ]
+}

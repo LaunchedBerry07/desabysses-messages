@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Dyane Gagnon"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1460684907335,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dyane Gagnon",
+      "timestamp_ms": 1460684906536,
+      "content": "Bonsoir Arielle , je viens de terminer ton livre en 2 jours ...oufff je suis boulevers\u00c3\u00a9 !!! Tu as \u00c3\u00a9t\u00c3\u00a9 tr\u00c3\u00a8s forte et merci pour ce partage qui fait r\u00c3\u00a9fl\u00c3\u00a9chir .Difficile d' imaginer que les hommes puisses \u00c3\u00aatre si salaud . Je te souhaite une belle vie et sache que je ferai lire ton histoire a toutes les jeunes femmes que je croiserai ....\n\nMerci sinc\u00c3\u00a8rement\nDyane Gagnon 37 ans",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dyane Gagnon",
+  "is_still_participant": false,
+  "thread_path": "inbox/dyanegagnon_10154081225919289",
+  "magic_words": [
+    
+  ]
+}

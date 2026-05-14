@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "M\u00c3\u00a9lanie Nadeau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "M\u00c3\u00a9lanie Nadeau",
+      "timestamp_ms": 1451197411731,
+      "content": "Je vous souhaite tout le bonheur du monde , vous le m\u00c3\u00a9ritez emplement !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9lanie Nadeau",
+      "timestamp_ms": 1451197270714,
+      "content": "Mademoiselle , j ai lu votre livre avec attention ! Votre histoire me laisse sans mot .... Nous nous imaginons que tout ceci se produit tr\u00c3\u00a8s loin de nous ! Je vous encourage \u00c3\u00a0 continuer votre beau travail !! Vous devriez faire des conf\u00c3\u00a9rences dans les polyvalentes , maison des jeunes , ect.. Compter un histoire comme la votre  doit demander un courage immense et c est plus que g\u00c3\u00a9n\u00c3\u00a9reux de votre part , d essayer d aider autrui \u00c3\u00a0 vos d\u00c3\u00a9pends ....je vous l\u00c3\u00a8ve mon chapeau !!  Votre histoire en toucheras plus d un et sauvera certaines des vies !!!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "M\u00c3\u00a9lanie Nadeau",
+  "is_still_participant": false,
+  "thread_path": "inbox/melanienadeau_10154090182523676",
+  "magic_words": [
+    
+  ]
+}

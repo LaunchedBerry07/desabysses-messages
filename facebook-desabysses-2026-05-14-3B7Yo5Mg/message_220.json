@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1443741760894,
+      "content": "Cool xxxxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443741397945,
+      "content": "lollll oui ma tante!!! c'est s\u00c3\u00bbr!!!! xxxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1443710151232,
+      "content": "J ai enfin ma copie de ton livre manque juste ton autographe xxxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/facebookuser_132642430424325",
+  "magic_words": [
+    
+  ]
+}

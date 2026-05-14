@@ -1,0 +1,88 @@
+{
+  "participants": [
+    {
+      "name": "Francis Fournier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Francis Fournier",
+      "timestamp_ms": 1446422695076,
+      "content": "Oui merci de l'info je vais voir si je peux y aller ... Je peux rien te promettre",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446417266662,
+      "content": "C'est du 17 au 23 novembre si j'ai bonne m\u00c3\u00a9moire!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Francis Fournier",
+      "timestamp_ms": 1444174406007,
+      "content": "Je pourrais peut \u00c3\u00aatre aller visiter un ami vers la fin novembre",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Francis Fournier",
+      "timestamp_ms": 1444174223874,
+      "content": "Ok c'est au d\u00c3\u00a9but ou la fin novembre ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444173813520,
+      "content": "En fait, je serai au Salon du livre de Montr\u00c3\u00a9al en novembre. Peut-\u00c3\u00aatre aurons-nous la chance de s'y voir!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Francis Fournier",
+      "timestamp_ms": 1443743778526,
+      "content": "Si t'as simplement envie de discuter \u00c3\u00a7a me ferais plaisir",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Francis Fournier",
+      "timestamp_ms": 1443743317475,
+      "content": "Merci t'es bien gentille j'ai d\u00c3\u00a9j\u00c3\u00a0 tenter d'en parler \u00c3\u00a0 des travailleurs social, psychologue y ne m'on pas vraiment aider c'est le pass\u00c3\u00a9 j'ai pas vraiment de probl\u00c3\u00a8mes ... J'aurais bien aimer te conna\u00c3\u00aetre mais je comprend que tu puisse te m\u00c3\u00a9fier",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443742887789,
+      "content": "Bonjour Francis! Si vous avez des probl\u00c3\u00a8mes ou des soucis, je ne suis malheureusement pas la bonne personne pour pouvoir vous aider, je ne suis pas intervenante... Mais peut-\u00c3\u00aatre pourrais-je vous donner des r\u00c3\u00a9f\u00c3\u00a9rences? Merci!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Francis Fournier",
+      "timestamp_ms": 1443564826691,
+      "content": "Si t'as envie de parler j'aimerais beaucoup , c'est peut \u00c3\u00aatre rien \u00c3\u00a0 c\u00c3\u00b4t\u00c3\u00a9 de ce que t'as v\u00c3\u00a9cu mais j'ai connu de mauvais traitement aussi \u00c3\u00a0 un tr\u00c3\u00a8s jeune \u00c3\u00a2ge",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Francis Fournier",
+      "timestamp_ms": 1443539246448,
+      "content": "Bonjour Arielle je voudrais te dire bravo pour le livre que tu as \u00c3\u00a9cris j'ai vu ton entrevue \u00c3\u00a0 tva...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Francis Fournier",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/francisfournier_10206845948483770",
+  "magic_words": [
+    
+  ]
+}

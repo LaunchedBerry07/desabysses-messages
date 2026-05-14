@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Isabelle Doyon"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455414746353,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Isabelle Doyon",
+      "timestamp_ms": 1455414745597,
+      "content": "Merci pour ton t\u00c3\u00a9moignage. Tu peux \u00c3\u00aatre fi\u00c3\u00a8re, ton livre pourra aider des g\u00c3\u00a9n\u00c3\u00a9rations de filles. Que la vie soit douce et bonne pour toi xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Isabelle Doyon",
+  "is_still_participant": false,
+  "thread_path": "inbox/isabelledoyon_10156711906715107",
+  "magic_words": [
+    
+  ]
+}

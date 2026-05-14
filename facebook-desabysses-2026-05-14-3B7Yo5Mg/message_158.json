@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "name": "Claue Gia"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Claue Gia",
+      "timestamp_ms": 1449489078013,
+      "content": "Oki ^^",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449454231479,
+      "content": "Oui, de la sensibilisation, de la pr\u00c3\u00a9vention! Mais je n'en sais pas encore beaucoup lol!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Claue Gia",
+      "timestamp_ms": 1449425045205,
+      "content": "Quel genre d'\u00c3\u00a9v\u00c3\u00a8nement ce serait? C'est pour de la pr\u00c3\u00a9vention? En tout cas, sans m\u00c3\u00aame avoir les d\u00c3\u00a9tails, on dirait que \u00c3\u00a7a m'int\u00c3\u00a9resse ^^",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449424956644,
+      "content": "Oui, je suis pass\u00c3\u00a9e devant au Salon du livre! Et (si je ne me trompe pas) on m'en a parl\u00c3\u00a9 le lendemain lol! Moi, l'auteure de \"J'ai \u00c3\u00a9t\u00c3\u00a9 esclave sexuelle\" et celle du livre ci-joint, on va probablement faire un \u00c3\u00a9v\u00c3\u00a9nement en d\u00c3\u00a9but d'ann\u00c3\u00a9e 2016!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Claue Gia",
+      "timestamp_ms": 1448079631690,
+      "photos": [
+        {
+          "uri": "this_profile's_activity_across_facebook/messages/archived_threads/clauegia_10154302462594338/photos/10154279452359338.jpg",
+          "creation_timestamp": 1448079630
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Claue Gia",
+      "timestamp_ms": 1448079625732,
+      "content": "Bonjour Arielle ! On s'est vu tout a l'heure au salon du livre et on s'\u00c3\u00a9tait jas\u00c3\u00a9 un peu sur mes \u00c3\u00a9tudes, les centres jeunesses et la traite humaine. Je t'avais parl\u00c3\u00a9 d'un livre que j'ai lu sur le t\u00c3\u00a9moignage de prostitu\u00c3\u00a9es \u00c3\u00a0 Montr\u00c3\u00a9al et j'ai retrouv\u00c3\u00a9 le titre: pour l'amour de mon pimp. Je t'envoie une photo! Je voulais aussi te redire que j'ai vraiment appr\u00c3\u00a9ci\u00c3\u00a9 notre conversation et sois s\u00c3\u00bbre que je lierai assid\u00c3\u00bbment les articles que tu postera sur ta page!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Claue Gia",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/clauegia_10154302462594338",
+  "magic_words": [
+    
+  ]
+}

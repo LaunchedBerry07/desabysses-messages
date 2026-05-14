@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Isabelle Laforest"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Isabelle Laforest",
+      "timestamp_ms": 1449422170842,
+      "content": "You can now message and call each other and see info like Active Status and when you've read messages.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449421856047,
+      "content": "Un gros merci pour tes mots d'encouragement! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Isabelle Laforest",
+      "timestamp_ms": 1447714872742,
+      "content": "Wooooow , je vienne de finir votre livre ! J'ai plusieurs emotion qui se manifest presentement ! De la tristesse, de la haine, de l'incompreenssion, de la peur mais surtout beaucoup de fierter envers vous! Vous etes quelqun de bien jespere que vous en doutez jamais!! Jai pencer fuguer souvent a mon adolescence ! Jetais inconsciente des dangers et jamais je naurais crue quune histoire comme la votre pouvais arriver si proche de chez moi! Je peux vous jurez que lorsque jaurai des enfants ilsvont lire votre livre lorsquil seront au debut de leur adolescence et jespere sincerement que chaque parents et parent a en devenir feront pareil!  \nAvec toute mon admiration continuer votre beau travail ce livre est une vrai oeuvre d'art autent sur la fasson dont vous vous exprimer et sur la fin les pages pour conscientiser les lecteurs ! \nEncore bravo et continuer votre reve detre ecrivaine cest votre domaine !!!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Isabelle Laforest",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/isabellelaforest_1679505188961156",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Nancy Lepage"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1544506301079,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nancy Lepage",
+      "timestamp_ms": 1544506300956,
+      "content": "Bonjour Arielle , je viens de finir de livre ... je l\u00e2\u0080\u0099ai lu en a peine 48h ...\u00c3\u0087a m\u00e2\u0080\u0099a boulvers\u00c3\u00a9... j\u00e2\u0080\u0099ai 37 ans  et je me suis remis dans ma peau de jeune fille de 14 ans et oufff tu a eu beaucoup de courage que je n\u00e2\u0080\u0099avais pas \u00c3\u00a0 cette \u00c3\u00a2ge et encore aujourd\u00e2\u0080\u0099hui.. je ne suis pas s\u00c3\u00bbr que j\u00e2\u0080\u0099en ai autant ... bravo !!!  C\u00e2\u0080\u0099est incroyable de lire une histoire semblable qui se passe ici .... au Qu\u00c3\u00a9bec!!! C\u00e2\u0080\u0099est partout autour de nous ... \u00c3\u00a0 plusieurs endroits dans ton livre on a juste le go\u00c3\u00bbt de te prendre dans nos bras et de te rassurer... \u00f0\u009f\u0098\u009e c\u00e2\u0080\u0099est dur \u00c3\u00a0 lire  mais \u00c3\u00a7a fait r\u00c3\u00a9fl\u00c3\u00a9chir!!! F\u00c3\u00a9licitations pour celle que tu ai devenu ton histoire d\u00e2\u0080\u0099horreur sert sans aucun doute... \u00c3\u00a0 ce que certaine jeunes filles \u00c3\u00a9vite le pire !! Tout les parents et famille de jeune fille ou gar\u00c3\u00a7on , devrait le lire !! Bravo !! \u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nancy Lepage",
+  "is_still_participant": false,
+  "thread_path": "inbox/nancylepage_10156117930278182",
+  "magic_words": [
+    
+  ]
+}

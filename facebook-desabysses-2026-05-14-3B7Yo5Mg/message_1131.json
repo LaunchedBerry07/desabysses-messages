@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Pascale Leroux"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1486437776727,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pascale Leroux",
+      "timestamp_ms": 1486437776338,
+      "content": "Ton interview au journal de montr\u00c3\u00a9al m'a extr\u00c3\u00aamement touch\u00c3\u00a9 et j'ai compl\u00c3\u00a8tement l'intention d'acheter ton livre dans la prochaine semaine. Je trouve \u00c3\u00a7a compl\u00c3\u00a8tement d\u00c3\u00a9bile que de telles choses comme le trafique humain au qu\u00c3\u00a9bec soit si peu discut\u00c3\u00a9. Franchement une femme forte et merci de partager ton histoire qui d'apr\u00c3\u00a8s moi fait grandement r\u00c3\u00a9fl\u00c3\u00a9chir",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Pascale Leroux",
+  "is_still_participant": false,
+  "thread_path": "inbox/pascaleleroux_744102425745958",
+  "magic_words": [
+    
+  ]
+}

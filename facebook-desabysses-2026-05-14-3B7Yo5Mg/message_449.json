@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Constance Hach\u00c3\u00a9"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Constance Hach\u00c3\u00a9",
+      "timestamp_ms": 1455300799959,
+      "content": "Bonjour Arielle, \nJe viens de visionner ton entrevue \u00c3\u00a0 deux hommes en or. Je suis boulevers\u00c3\u00a9e.\nJe te remercie pour ton courage et ta mission qui est de sauver la vie \u00c3\u00a0 plusieurs jeunes femmes et jeunes hommes s\u00c3\u00bbrement. \nJe pense que les gens doivent regarder, observer, \u00c3\u00a9couter les jeunes afin de les aider. Surtout d'en parler et de propager des initiatives comme la tienne. \nEst-ce que ton livre est dans toutes les librairies, est-ce qu'on peut le commander en ligne?\nTu es une personne d'une tr\u00c3\u00a8s grande qualit\u00c3\u00a9, ne l'oublie jamais.\nBelle et longue vie \u00c3\u00a0 toi.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455300517826,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Constance Hach\u00c3\u00a9",
+      "timestamp_ms": 1455300517076,
+      "content": "Bonjour Arielle,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Constance Hach\u00c3\u00a9",
+  "is_still_participant": false,
+  "thread_path": "inbox/constancehache_10153256893150124",
+  "magic_words": [
+    
+  ]
+}

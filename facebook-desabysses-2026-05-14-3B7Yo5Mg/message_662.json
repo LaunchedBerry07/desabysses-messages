@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Yannick Marceau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449435808559,
+      "content": "Non, je l\u00c3\u00a2che pas! Je fais du mieux que je peux en sensibilisation sur Facebook, j'ai embauch\u00c3\u00a9 avec mon maigre salaire une partenaire travailleuse sociale qui m'aide \u00c3\u00a0 r\u00c3\u00a9pondre \u00c3\u00a0 tous les t\u00c3\u00a9moignages et demandes d'aide, je monte tranquillement un site Web de ressources pouvant venir en aide aux jeunes victimes... Et je commence l'\u00c3\u00a9criture d'un nouveau livre... Vivement les vacances de No\u00c3\u00abl! Merci encore une fois! Et prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yannick Marceau",
+      "timestamp_ms": 1449431401500,
+      "content": "L\u00c3\u00a2che pas! Xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449429002639,
+      "content": "Merci \u00c3\u00a0 toi, Yannick! Malgr\u00c3\u00a9 mon sanglot lol, j'ai beaucoup appr\u00c3\u00a9ci\u00c3\u00a9 l'entrevue! Tu avais un tr\u00c3\u00a8s belle approche! Bravo!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yannick Marceau",
+      "timestamp_ms": 1446686087386,
+      "content": "*Merci pour l'entrevue!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yannick Marceau",
+      "timestamp_ms": 1446686008055,
+      "content": "Mer",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Yannick Marceau",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/yannickmarceau_10153662910265499",
+  "magic_words": [
+    
+  ]
+}

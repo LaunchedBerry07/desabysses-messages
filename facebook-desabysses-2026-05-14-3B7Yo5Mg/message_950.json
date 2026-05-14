@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Lysa Couture"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Lysa Couture",
+      "timestamp_ms": 1454043481307,
+      "content": ":)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Lysa Couture",
+      "timestamp_ms": 1454043431539,
+      "content": "Salut :) \u00c3\u00a7a fait d\u00c3\u00a9j\u00c3\u00a0 un petit moment, mais je voulais te dire merci encore d'avoir pris le temps de me rencontrer pour mon cadeau de f\u00c3\u00aate. C'est vraiment appr\u00c3\u00a9ci\u00c3\u00a9 et j'ai pass\u00c3\u00a9 une tr\u00c3\u00a8s belle soir\u00c3\u00a9e :) Comme tu as pu le remarquer, je suis plus r\u00c3\u00a9serv\u00c3\u00a9e et timide quand je rencontre quelqu'un pour la premi\u00c3\u00a8re fois, alors je voulais prendre le temps de te dire que j'ai aim\u00c3\u00a9 passer du temps avec toi et Marie-\u00c3\u0088ve \u00c3\u00a9videmment :) Tu avais dit que tu aimerais \u00c3\u00a9crire un autre livre, je trouve \u00c3\u00a7a vraiment cool et j'esp\u00c3\u00a8re que tu vas pouvoir r\u00c3\u00a9aliser ton projet, j'ai h\u00c3\u00a2te de te lire \u00c3\u00a0 nouveau.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Lysa Couture",
+  "is_still_participant": false,
+  "thread_path": "inbox/lysacouture_10207587651504660",
+  "magic_words": [
+    
+  ]
+}

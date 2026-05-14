@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Marie-Philippe Paquet"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Marie-Philippe Paquet",
+      "timestamp_ms": 1453267714109,
+      "content": "Bonsoir,\nJe viens tout juste de lire l'article dans le journal de Montreal te concernant (je suis un peu plus de retard). D'abord, tu es incroyable d'avoir surmont\u00c3\u00a9 tout \u00c3\u00a7a... Je n'imaginais m\u00c3\u00aame pas que cela \u00c3\u00a9tait possible ici. \n\nJe suis membre du Comit\u00c3\u00a9 Femmes de l'universit\u00c3\u00a9 Laval, un comit\u00c3\u00a9 f\u00c3\u00a9ministe. Nous organisons fr\u00c3\u00a9quemment des conf\u00c3\u00a9rences, des ateliers et des activit\u00c3\u00a9s. Je me demandais donc si tu es int\u00c3\u00a9ress\u00c3\u00a9e de venir \u00c3\u00a0 l'UL parler de la violence faite aux femmes ou d'un autre sujet li\u00c3\u00a9? \n\nFinalement, f\u00c3\u00a9licitations pour tout ce que tu fais! C'est extr\u00c3\u00aamement g\u00c3\u00a9n\u00c3\u00a9reux de ta part et de celle de ta coll\u00c3\u00a8gue d'aider ceux et celles qui en ont besoin!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-Philippe Paquet",
+  "is_still_participant": false,
+  "thread_path": "inbox/mariephilippepaquet_10153944500514828",
+  "magic_words": [
+    
+  ]
+}

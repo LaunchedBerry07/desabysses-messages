@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Marc Langevin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Marc Langevin",
+      "timestamp_ms": 1453783137713,
+      "content": "Bonsoir je sui pas de ton coin mais ayoye quel belle ouvrage que vous faite ne l\u00c3\u00a2ch\u00c3\u00a9 pas et l'histoire de ton livre ouff quel donne vraiment des froideur dans le do j'en est tomb\u00c3\u00a9 sur ma chaise solide a par de sa tk toute sa pour vous dire belle job et l\u00c3\u00a2ch\u00c3\u00a9 pas cest vraiment important que sa s'arr\u00c3\u00aate toute sa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marc Langevin",
+  "is_still_participant": false,
+  "thread_path": "inbox/marclangevin_10153408099048437",
+  "magic_words": [
+    
+  ]
+}

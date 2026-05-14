@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Yves Majest\u00c3\u00a9"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Yves Majest\u00c3\u00a9",
+      "timestamp_ms": 1525264423896,
+      "content": "Comment va tu??",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1525264363124,
+      "content": "Si l'objet de votre message n\u00c3\u00a9cessite une r\u00c3\u00a9ponse plus rapide, ou si vous souhaitez obtenir des renseignements au sujet de mes conf\u00c3\u00a9rences ou obtenir une entrevue, veuillez m'envoyer un courriel \u00c3\u00a0 arielle@arielledesabysses.com.\nMerci!\nArielle Desabysses",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1525264362600,
+      "content": "Bonjour,\nVotre message a bien \u00c3\u00a9t\u00c3\u00a9 re\u00c3\u00a7u. Une t\u00c3\u00a2che a \u00c3\u00a9t\u00c3\u00a9 cr\u00c3\u00a9\u00c3\u00a9e dans mon syst\u00c3\u00a8me de gestion; vous recevrez une r\u00c3\u00a9ponse d'ici 9 May / 08:32.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1525264358610,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yves Majest\u00c3\u00a9",
+      "timestamp_ms": 1525264358069,
+      "content": "Cc Arielle",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Yves Majest\u00c3\u00a9",
+  "is_still_participant": false,
+  "thread_path": "inbox/yvesmajeste_405967233206176",
+  "magic_words": [
+    
+  ]
+}

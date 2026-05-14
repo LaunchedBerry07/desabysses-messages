@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "E\u00c3\u00afrika Ehcamag"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464721449342,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "E\u00c3\u00afrika Ehcamag",
+      "timestamp_ms": 1464721448872,
+      "content": "Allo :) jai recemment lu ton livre et wow ca ma assez touch\u00c3\u00a9e jimaginais pas a quel point ca peut etre terrible les gangs de rue :/ ta eu du courage de publier cette partie de ta vie ca ma beaucoup appris",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "E\u00c3\u00afrika Ehcamag",
+  "is_still_participant": false,
+  "thread_path": "inbox/eirikaehcamag_1041620419254548",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Nathalie Michauville"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1457150351426,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nathalie Michauville",
+      "timestamp_ms": 1457150350025,
+      "content": "J'ai lu ton livre arielle j'ai 46 ans et mon dieu que j'aurai pu faire les m\u00c3\u00aame erreur que tu a faite parce que j'\u00c3\u00a9tais rebel  comme toi sen \u00c3\u00aatre m\u00c3\u00a9chante tu avait un t\u00c3\u00aate forte comme moi mais tu n'a pas \u00c3\u00a9t\u00c3\u00a9 chanceuse merci pour ton partage et n'est pas honte de ton parcours malheureusement tu doit porter ce passer mais tu peut   aider les adolescente qui ont aussi une t\u00c3\u00aate forte et qui pense que les parents sont nul comme ont la penser \u00c3\u00a0 voir un autre coter du miroir xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nathalie Michauville",
+  "is_still_participant": false,
+  "thread_path": "inbox/nathaliemichauville_10204223628911308",
+  "magic_words": [
+    
+  ]
+}

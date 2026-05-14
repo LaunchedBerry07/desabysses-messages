@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Sylvie Dandonneau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sylvie Dandonneau",
+      "timestamp_ms": 1455456821936,
+      "content": "Non, il n'y a pas d'urgence... pour le moment.  Je voulais tout simplement donner un commentaire positif concernant votre entrevue \u00c3\u00a0 la t\u00c3\u00a9l\u00c3\u00a9.  Merci.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455385489609,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sylvie Dandonneau",
+      "timestamp_ms": 1455385488657,
+      "content": "Bonjour Arielle!  Comme parent, je suis pass\u00c3\u00a9e par un chemin semblable.  Je n'ai pas encore lu ton livre mais je vais certainement le retrouver \u00c3\u00a0 Sherbrooke.  Ma plus jeune passe encore par milles \u00c3\u00a9motions ayant v\u00c3\u00a9cu le m\u00c3\u00aame genre de vie.  En lisant ton livre je d\u00c3\u00a9couvrirai probablement le fond de ses pens\u00c3\u00a9es.  Nous nous parlons tr\u00c3\u00a8s librement mais je sens qu'elle garde encore plein de choses dans son coeur.  Je te consid\u00c3\u00a8re comme une h\u00c3\u00a9roine (dans le bon sens).  De loin, je te serre tr\u00c3\u00a8s fort.  Sylvie.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sylvie Dandonneau",
+  "is_still_participant": false,
+  "thread_path": "inbox/sylviedandonneau_954205701324641",
+  "magic_words": [
+    
+  ]
+}

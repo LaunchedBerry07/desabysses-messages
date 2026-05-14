@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "M\u00c3\u00a9lina Mercier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449432402636,
+      "content": "Bonjour M\u00c3\u00a9lina (tr\u00c3\u00a8s jolie nom en passant)!\n\nJe suis contente, d'une certaine fa\u00c3\u00a7on, que \u00c3\u00a7a vous a fait r\u00c3\u00a9fl\u00c3\u00a9chir et en discuter. C'est de cette mani\u00c3\u00a8re, aussi petite qu'elle soit, que la soci\u00c3\u00a9t\u00c3\u00a9 avance.\n\nJe vous remercie sinc\u00c3\u00a8rement de votre soutien et compassion. \u00c3\u0087a fait r\u00c3\u00a9ellement chaud au coeur! Prenez bien soin de vous et de vos proches! La vie est courte et fragile... :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9lina Mercier",
+      "timestamp_ms": 1446477965834,
+      "content": "Salut Arielle! Je m'appelle m\u00c3\u00a9lina et j'ai 20 ans, il y a quelques semaines tu as passer \u00c3\u00a0 la t\u00c3\u00a9l\u00c3\u00a9. Tu as donner une entrevue \u00c3\u00a0 Denis l\u00c3\u00a8vesque, ton entrevue \u00c3\u00a0 changer ma perception des situation comme la tienne. J'en ai parler pendant des jours \u00c3\u00a0 mes amies et ma famille! J'ai acheter ton livre vendredi dernier et je viens de le finir. Wow! J'ai le c\u00c5\u0093ur rempli d'\u00c3\u00a9motion et je me sens en m\u00c3\u00aame temps heureuse de voir que la soci\u00c3\u00a9t\u00c3\u00a9 a besoin de se rendre compte que tout n'est pas beau et parfait et que on doit r\u00c3\u00a9agir. Je n'ai rien v\u00c3\u00a9cu de se que tu as travers\u00c3\u00a9, je ne peux donc pas comprendre tout de ton point de vue, mais je suis contente d'avoir lu et prit connaissance d'une histoire vrai comme la tienne !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "M\u00c3\u00a9lina Mercier",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/melinamercier_1121269807885002",
+  "magic_words": [
+    
+  ]
+}

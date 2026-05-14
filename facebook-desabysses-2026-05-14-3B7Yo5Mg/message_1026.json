@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Mathy Labont\u00c3\u00a9"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1460896522342,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Mathy Labont\u00c3\u00a9",
+      "timestamp_ms": 1460896521812,
+      "content": "Coucou! J'esp\u00c3\u00a8re que tu vas bien ^^ \nOnt c'est rencontrer hier au SAlon hier \u00f3\u00be\u008c\u00b5 et j'ai parler du livre a mes amies fran\u00c3\u00a7aises en pr\u00c3\u00a9sentant ton livre!! As tu une date de sortie pour la france? Hihi elles ont h\u00c3\u00a2te de te d\u00c3\u00a9couvrir ;)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Mathy Labont\u00c3\u00a9",
+  "is_still_participant": false,
+  "thread_path": "inbox/mathylabonte_10207751100229780",
+  "magic_words": [
+    
+  ]
+}

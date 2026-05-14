@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "name": "Alain Gravel"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Alain Gravel",
+      "timestamp_ms": 1463437191176,
+      "content": "\u00f3\u00be\u008c\u00b5",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alain Gravel",
+      "timestamp_ms": 1463437191038,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463436977422,
+      "content": "C'est fait!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463436505110,
+      "content": "Oui, j'arrange \u00c3\u00a7a \u00c3\u00a0 l'instant! Merci!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463337957195,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alain Gravel",
+      "timestamp_ms": 1463337956559,
+      "content": "All\u00c3\u00b4 Arielle, le lien pour acheter ton livre fonctionne pas. \u00c3\u0087a dis ''arielle-desabysses.myshopify.com is currently unavailable.''",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Alain Gravel",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/alaingravel_10154143628080979",
+  "magic_words": [
+    
+  ]
+}

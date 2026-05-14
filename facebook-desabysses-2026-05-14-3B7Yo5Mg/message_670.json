@@ -1,0 +1,445 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1449094959194,
+      "content": "?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448731594568,
+      "content": "Hmmm un caf\u00c3\u00a9 alors?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448731566702,
+      "content": "Bien j'avais pens\u00c3\u00a9 vers 18h",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448731541780,
+      "content": "Inqui\u00c3\u00a8te toi pas je comprends je suis en fin de session lol",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448699504485,
+      "content": "Mais il y a de tout dans le Vieux! Caf\u00c3\u00a9, bar, resto...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448699479581,
+      "content": "\u00c3\u0087a d\u00c3\u00a9pend l'heure en fait!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448699466142,
+      "content": "D\u00c3\u00a9sol\u00c3\u00a9e pour mes d\u00c3\u00a9lais... Je suis tellement crev\u00c3\u00a9e... Tu ne pourrais m\u00c3\u00aame pas deviner le nombre d'heures que je fais par semaine lol...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448639896084,
+      "content": "T'as un endroit sp\u00c3\u00a9cifique pcq moi je connais fuckall Terrebonne \u00c3\u00a0 part le cegep XD",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448639851423,
+      "content": "Ouep",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448639829724,
+      "content": "OK so vieux Terrebonne sa te va?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448639753642,
+      "content": "J'habite \u00c3\u00a0 Terrebonne :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448639592954,
+      "content": "En passant je t'avais qu'on pouvait se rencontrer \u00c3\u00a0 mtl mais je sais m\u00c3\u00aame pas tu habite dans quel coin lol Quel coin te conviendrait le mieux pour qu'on se rencontre??",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448639526626,
+      "content": "Parfait :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448637831855,
+      "content": "??",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448426279568,
+      "content": "Hey salut :)! J'ai parl\u00c3\u00a9 \u00c3\u00a0 Marie eve et elle m'a dit qu'elle va essayer de prendre cong\u00c3\u00a9 pour le 6 elle va me revenir la dessus vendredi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448175364197,
+      "content": "!*",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448175361087,
+      "content": "Bref elle est super contente de pouvoir rencontrer l'auteure en personne :)!?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448175307568,
+      "content": "Elle lit plusieurs documents et roman sur ce sujet :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448175258641,
+      "content": "Oui vraiment c'est un sujet qui lui tient \u00c3\u00a0 coeur",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448175220012,
+      "content": "Elle y tient tant que \u00c3\u00a7a!?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448175201718,
+      "content": "lollll",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448090968127,
+      "content": "Ouin lol \u00c3\u00a7a va \u00c3\u00aatre un petit challenge  mais pour ma blonde \u00c3\u00a7a va valloir  la peine comme cadeau de f\u00c3\u00aate :)!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448090551872,
+      "content": "Si elle veut se rendre \u00c3\u00a0 mtl :P",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448090500513,
+      "content": "Donc \u00c3\u00a0 Montreal avec marie eve ? :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448090345938,
+      "content": "Peu importe! Si c'est dans ma ville et avec quelqu'un que je connais, je devrais me sentir bien :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448089184690,
+      "content": "Parfait alors lundi je lui demande si le 6 d\u00c3\u00a9cembre lui conviendrait on pourrait se rencontrer dans in Tim,  presse-cafe,  ou n'importe quel endroit qui te rend \u00c3\u00a0 l'aise :)!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448088976192,
+      "content": "Tant mieux! Elle me connait depuis 10 ans, donc je vais me sentir \u00c3\u00a0 l'aise si elle est l\u00c3\u00a0 :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448084407429,
+      "content": "Ahhh ben oui je pourrais la demander sans probl\u00c3\u00a8me je la connais m\u00c3\u00aame plus que tr\u00c3\u00a8s bien :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448082074033,
+      "content": "Et \u00c3\u00a7a me permettrait, en m\u00c3\u00aame temps, de la voir! \u00c3\u0087a fait un bout qu'on n'a pu se voir, elle avec ses horaires de fou, et moi aussi...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448081956029,
+      "content": "Mais, puisque tu es son ami Facebook (Facebook me l'a annonc\u00c3\u00a9 en d\u00c3\u00a9but de conversation lol), je suppose que tu la connais!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448081883514,
+      "content": "Elle doit sans doute se trouver dans quelques-uns de tes cours ou, du moins, vous devez vous conna\u00c3\u00aetre puisque vous faites la m\u00c3\u00aame technique \u00c3\u00a0 la m\u00c3\u00aame place m\u00c3\u00aame si vous n'\u00c3\u00aates peut-\u00c3\u00aatre pas de la m\u00c3\u00aame ann\u00c3\u00a9e",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448081804510,
+      "content": "Peux-tu alors stp inviter Marie-Eve Gervais? Je vais me sentir moins nerveuse si une de mes bonnes amies est pr\u00c3\u00a9sente :) (je souffre quand m\u00c3\u00aame d'un trouble d'anxi\u00c3\u00a9t\u00c3\u00a9 sociale lol)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448080098975,
+      "content": "Mais oui j'\u00c3\u00a9tudie en technique de travail social \u00c3\u00a0 ce cegep :)!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448080070474,
+      "content": "Ah je suis super content que t'accepte :)!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448080055885,
+      "content": "Yess",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448079827242,
+      "content": "C\u00c3\u00a9gep de Terrebonne?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448079784147,
+      "content": "vous \u00c3\u00a9tudiez ou?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448079756426,
+      "content": "oui \u00c3\u00a7a me va :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448078695228,
+      "content": "Et j'appr\u00c3\u00a9cie vraiment le temps que tu prend pour me r\u00c3\u00a9pondre :)!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448078669067,
+      "content": "OK est-ce que dimanche le 6 d\u00c3\u00a9cembre est une bonne date",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448078617901,
+      "content": "Je pense que plusieurs personnes de mon programme te connaissent m\u00c3\u00aame",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448078593700,
+      "content": "Oui je pense que nous avons un amis en commun et je te rassure je n'ai pas de mauvaise intentions",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448077205061,
+      "content": "\u00c3\u0080 titre informatif, je n'accepte pas souvent ce genre de demandes tr\u00c3\u00a8s souvent... Je ne suis pas parano, mais je suis tr\u00c3\u00a8s m\u00c3\u00a9fiante, surtout quand \u00c3\u00a7a ne vient pas d'organisme connu... Mais je peux voir que tu es un ami Facebook \u00c3\u00a0 un de mes amis de mon compte personnel...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448077024190,
+      "content": "Oui! Si on fixe une date \u00c3\u00a0 l'avance, je peux m'arranger pour n'accepter aucune promo \u00c3\u00a0 ce moment-l\u00c3\u00a0! Mais pas les jours de semaine, je travaille!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448072897171,
+      "content": "Cool j'appr\u00c3\u00a9cie est-ce que la premi\u00c3\u00a8re semaine de d\u00c3\u00a9cembre te conviendrait?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448072305321,
+      "content": "Je viens de sortir... en effet, 13h de job par jour, je suis br\u00c3\u00bbl\u00c3\u00a9e lol... mais je te promets de le signer et tenir une jasette avec vous!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448071620847,
+      "content": "?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1447987734303,
+      "content": "Ah lol bon voudrait-tu passer quand m\u00c3\u00aame pour signer son livre se serait une belle surprise je pense pour elle,  mais si tu va \u00c3\u00aatre trop fatigu\u00c3\u00a9 \u00c3\u00a7a peut aller \u00c3\u00a0 une autre journ\u00c3\u00a9e :)!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1447986756944,
+      "content": "Non lol je ferme rien, je prends mon manteau et bye",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1447986449203,
+      "content": "So tu fini a 21h mais le temps que tu parte c'est 21h30 genre?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1447985783816,
+      "content": "Je serais venue avec plaisir :(",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1447984968979,
+      "content": "Ahhh ouin c'est vrai",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1447983496371,
+      "content": "Je suis au Salon du livre jusqu'\u00c3\u00a0 21 h",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1447977528362,
+      "content": "Oui apr\u00c3\u00a8s 17h30",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1447977169115,
+      "content": "Ce samedi ci?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1447972790707,
+      "content": "Ce serait chez moi au 1579 rue Coubertin \u00c3\u00a0 boisbriand et je pourrais venir te chercher ou tu peux venir en auto c'est comme tu voudrais :)!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1447972744161,
+      "content": "J'aimerais savoir si de 1 tu est libre samedi 2 la raison je te demande cela c'est que ce week-end c'est la f\u00c3\u00aate \u00c3\u00a0 ma blonde et je lui fait un surprise party et vue que moi et elle \u00c3\u00a9tudions em travail social et qu'elle me parle souvent de ton livre (en fait toute ma cohorte en parle lol)  je me demandais si c'\u00c3\u00a9tait possible pour toi de venir lui signer un livre (dont je lui ai achet\u00c3\u00a9 en cadeau :))   Plein de bouffe et de personnes cool qui vont \u00c3\u00aatre l\u00c3\u00a0 et aimerais te voir. S'il faut que je paye \u00c3\u00a7a me d\u00c3\u00a9range pas, mais j'aimerais savoir si c'est possible \u00f3\u00be\u008d\u0092",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1447972473423,
+      "content": "Haha merveilleux \u00c3\u00a9coute j'aurais une question pour toi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1447970344424,
+      "content": "Aux derni\u00c3\u00a8res nouvelles oui :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1447970073412,
+      "content": "parle*",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1447970068086,
+      "content": "je par le bien \u00c3\u00a0 celle qui a \u00c3\u00a9cri le livre 14 ans et disparu?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/facebookuser_10153746747242328",
+  "magic_words": [
+    
+  ]
+}

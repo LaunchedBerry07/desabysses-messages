@@ -1,0 +1,50 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1482108456964,
+      "content": "Facebook user sent a link.",
+      "share": {
+        "link": "http://www.lecourrierdusud.ca/un-psychologue-fait-des-avances-a-une-patiente-adolescente/",
+        "share_text": "JUSTICE. Un psychologue de Longueuil qui a admis avoir fait des avances \u00c3\u00a0 une patiente de 15 ans n\u00e2\u0080\u0099aura finalement aucun casier judiciaire \u00c3\u00a0 l\u00e2\u0080\u0099expiration d\u00e2\u0080\u0099un engagement auquel il a souscrit devant la cour. Il sera toutefois radi\u00c3\u00a9 de son ordre professionnel pendant six mois. Andr\u00c3\u00a9 Faucon, ..."
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1482108415668,
+      "content": "En fait on je r\u00c3\u00a9alis\u00c3\u00a9 qu'on peut faire confiance \u00c3\u00a0 personne !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1482108391940,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1482108391238,
+      "content": "Salut ! \nPour faire bref ! Quand j'\u00c3\u00a9tais petite mon p\u00c3\u00a8re a abus\u00c3\u00a9 de moi . Donc , jai d\u00c3\u00a9cid\u00c3\u00a9 de suivre une th\u00c3\u00a9rapie avec un psychologue. Puis apr\u00c3\u00a8s environ 6 ou 7 mois de th\u00c3\u00a9rapie, en fait aujourd'hui , j'ai d\u00c3\u00a9couvert sur le net qu'il a essayer d'abuser d'une jeune patiente de 15 ans puis qu'il a \u00c3\u00a9t\u00c3\u00a9 radi\u00c3\u00a9e 6 mois .",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_10154933807767376",
+  "magic_words": [
+    
+  ]
+}

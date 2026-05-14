@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Natallie Mac"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463872893479,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Natallie Mac",
+      "timestamp_ms": 1463872892879,
+      "content": "J'ai achetee ton livre hier soir et j ai terminer de le lire ce matin! Un livre tres difficile a lire! Ta force est incroyable!\r\nJ suis si heureuse que Tu as travailler Fort pour te retrouver. Bravo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Natallie Mac",
+  "is_still_participant": false,
+  "thread_path": "inbox/natalliemac_10154062152195295",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Salom\u00c3\u00a9 Aubut"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1522100043862,
+      "content": "Si l'objet de votre message n\u00c3\u00a9cessite une r\u00c3\u00a9ponse plus rapide, ou si vous souhaitez obtenir des renseignements au sujet de mes conf\u00c3\u00a9rences ou obtenir une entrevue, veuillez m'envoyer un courriel \u00c3\u00a0 arielle@arielledesabysses.com.\nMerci!\nArielle Desabysses",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1522100042987,
+      "content": "Bonjour ,\nVotre message a bien \u00c3\u00a9t\u00c3\u00a9 re\u00c3\u00a7u. Une t\u00c3\u00a2che a \u00c3\u00a9t\u00c3\u00a9 cr\u00c3\u00a9\u00c3\u00a9e dans mon syst\u00c3\u00a8me de gestion; vous recevrez une r\u00c3\u00a9ponse d'ici 26 March / 08:24.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Salom\u00c3\u00a9 Aubut",
+      "timestamp_ms": 1521489302338,
+      "content": "Pas besoin de me r\u00c3\u00a9pondre \u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1521462265526,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Salom\u00c3\u00a9 Aubut",
+      "timestamp_ms": 1521462264946,
+      "content": "All\u00c3\u00b4! Juste un petit message pour te dire comment j'ai appr\u00c3\u00a9ci\u00c3\u00a9 ma lecture, je devrais plut\u00c3\u00b4t dire que j'ai d\u00c3\u00a9vor\u00c3\u00a9 ton livre!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Salom\u00c3\u00a9 Aubut",
+  "is_still_participant": false,
+  "thread_path": "inbox/salomeaubut_10155946398690255",
+  "magic_words": [
+    
+  ]
+}

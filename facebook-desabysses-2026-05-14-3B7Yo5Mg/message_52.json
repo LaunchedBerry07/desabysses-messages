@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Andie LM"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Andie LM",
+      "timestamp_ms": 1464372172788,
+      "content": "Merci de la r\u00c3\u00a9ponse. \nJ'ai bien h\u00c3\u00a2te de le lire \u00f3\u00be\u008c\u00b5\nBonne journ\u00c3\u00a9e aussi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464359633672,
+      "content": "Bonjour Andr\u00c3\u00a9anne,\n\nPuisque je ne suis pas une entreprise qui a un budget tout d\u00c3\u00a9di\u00c3\u00a9 aux livraisons, apr\u00c3\u00a8s un certain d\u00c3\u00a9lai, puisque les banques font des v\u00c3\u00a9rifications sur les paiements faits via Internet, le montant est pris de votre compte/carte, mais il y aussi un d\u00c3\u00a9lai pour que je re\u00c3\u00a7oive l\u00e2\u0080\u0099argent dans mon compte. Et ce montant vient d\u00e2\u0080\u0099\u00c3\u00aatre d\u00c3\u00a9pos\u00c3\u00a9 hier, ce qui veut dire que j\u00e2\u0080\u0099irai au bureau de poste cet apr\u00c3\u00a8s-midi ou demain (puisque mon bureau de poste ferme \u00c3\u00a0 18 h). Ensuite, la livraison devrait prendre environ trois jours ouverts. \n\nToutes mes excuses si cela vous semble long, mais je n\u00e2\u0080\u0099ai pas les moyens financiers pour pouvoir avancer l\u00e2\u0080\u0099argent pour toutes les livraisons.\n\nMerci de votre compr\u00c3\u00a9hension! Et en esp\u00c3\u00a9rant que le livre vous plaira!\n\nBonne journ\u00c3\u00a9e!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464284185058,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Andie LM",
+      "timestamp_ms": 1464284183670,
+      "content": "Bonjour\nJ'ai command\u00c3\u00a9 mon livre le 25 avril dernier\n  Je commence \u00c3\u00a0 trouver \u00c3\u00a7a pas mal long et a me poser des questions... Que se passe-t-il? C'est quand m\u00c3\u00aame du Qu\u00c3\u00a9bec au Qu\u00c3\u00a9bec ! Merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Andie LM",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/andielm_10153544698983639",
+  "magic_words": [
+    
+  ]
+}

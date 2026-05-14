@@ -1,0 +1,72 @@
+{
+  "participants": [
+    {
+      "name": "M\u00c3\u00a9lanie C\u00c3\u00b4t\u00c3\u00a9"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1461642032624,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/392309990866313.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9lanie C\u00c3\u00b4t\u00c3\u00a9",
+      "timestamp_ms": 1461641984912,
+      "content": "\u00f3\u00be\u00ae\u0097\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1461641939968,
+      "content": "Si vous l'achetez via ma page Facebook, merci de m'envoyer un bref message par la suite pour me parler un peu de vous (votre pass\u00c3\u00a9, votre pr\u00c3\u00a9sent, vos r\u00c3\u00aaves) afin que je puisse vous faire une d\u00c3\u00a9dicace personnalis\u00c3\u00a9e.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9lanie C\u00c3\u00b4t\u00c3\u00a9",
+      "timestamp_ms": 1461641873577,
+      "content": "Good je vais faire \u00c3\u00a7a! Merci! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1461641840993,
+      "content": "Vous pouvez vous le procurer dans les librairies, Costo, Jean Coutu, Renaud-Bray, Walmart, Archambault, etc., au prix de 19.95 $ plus taxes. Sinon, vous pouvez vous le procurer directement via ma page Facebook en cliquant sur \"Acheter\" en haut de la page, au prix de 15 $ sans taxe mais avec 10 $ de frais de livraison.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1461641466316,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9lanie C\u00c3\u00b4t\u00c3\u00a9",
+      "timestamp_ms": 1461641465740,
+      "content": "All\u00c3\u00b4! Je travaille dans un Cente jeunesse, ton livre m'interpelle, j'aimerais bien me le procurer svp?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "M\u00c3\u00a9lanie C\u00c3\u00b4t\u00c3\u00a9",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/melaniecote_10153652161733174",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Aude Lusignan"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1490314390482,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Aude Lusignan",
+      "timestamp_ms": 1490314390040,
+      "content": "salut ! j'ai lu ton livre 14 ans et port\u00c3\u00a9 disparue ! c'\u00c3\u00a9tait franchement le meilleure livre que j'ai lu! on vivait vraiment le moment comme si on \u00c3\u00a9tait le personnage principale. ce que j'ai particuli\u00c3\u00a8rement aim\u00c3\u00a9 c'est ta franchise tu a su appel\u00c3\u00a9 une pomme, une pomme.je ne peut penser a comment sa a \u00c3\u00a9t\u00c3\u00a9 dure de vivre ses moments mais surtout a la fin du livre tu semble pouvoir rem\u00c3\u00a9dier a la situation tu fait preuve d'un tel courage. Ma partie pr\u00c3\u00a9f\u00c3\u00a9rer du livre est la fin car honn\u00c3\u00aatement je ne sais pas comment tu as fait pour \u00c3\u00aatre aussi forte. c'est pourquoi tu es malgr\u00c3\u00a9 que je ne te connais pas mon mod\u00c3\u00a8le. je veut apprendre comme toi a \u00c3\u00aatre une fille, une femme forte et maitre de ses \u00c3\u00a9motions. Un gros bravo et bonne continuit\u00c3\u00a9 !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Aude Lusignan",
+  "is_still_participant": false,
+  "thread_path": "inbox/audelusignan_197281774099477",
+  "magic_words": [
+    
+  ]
+}

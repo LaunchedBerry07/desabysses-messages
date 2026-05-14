@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Jessy Asselin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444173756352,
+      "content": "Aaaaah! Les procrastineux!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jessy Asselin",
+      "timestamp_ms": 1443743832152,
+      "content": "Haha il \u00c3\u00a9tais encore dans les bo\u00c3\u00aetes je croit car il \u00c3\u00a9tais en commande et re\u00c3\u00a7u mais pas d\u00c3\u00a9baller",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443742300434,
+      "content": "\"Enfarge\"-toi pas dans le tapis! :P merci!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jessy Asselin",
+      "timestamp_ms": 1443575236036,
+      "content": "F\u00c3\u00a9licitation demain je court \u00c3\u00a0 la librairie",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jessy Asselin",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/jessyasselin_10153716607582022",
+  "magic_words": [
+    
+  ]
+}

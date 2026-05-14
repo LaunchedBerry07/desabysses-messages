@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Audrey Larin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444178308807,
+      "content": "Bonsoir Audrey! Je suis d\u00c3\u00a9sol\u00c3\u00a9e du d\u00c3\u00a9lai de ma r\u00c3\u00a9ponse, mais, seigneur, j'ai \u00c3\u00a9t\u00c3\u00a9 d\u00c3\u00a9pass\u00c3\u00a9e par les \u00c3\u00a9v\u00c3\u00a9nements lol... Vous pouvez vous le procurer dans presque toutes les librairies du Qu\u00c3\u00a9bec. En fait, avant de vous d\u00c3\u00a9placer, vous pouvez m\u00c3\u00aame faire une recherche sur le site Web de notre fournisseur \"Prologue\" en entrant votre code postal pour voir quelles sont les librairies de votre r\u00c3\u00a9gion et, ensuite, les contacter pour r\u00c3\u00a9server votre exemplaire. Sinon, vous pouvez aussi le trouver au Costco, Wal-Mart, Archambault, Renaud-Bray ou aussi sur le site Web des \u00c3\u0089ditions de Mortagne!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Audrey Larin",
+      "timestamp_ms": 1443494785895,
+      "content": "J'aimerais savoir o\u00c3\u00b9 que je peux me procurer ton livre \u00f3\u00be\u008c\u00b5 ?!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Audrey Larin",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/audreylarin_10203792119523790",
+  "magic_words": [
+    
+  ]
+}

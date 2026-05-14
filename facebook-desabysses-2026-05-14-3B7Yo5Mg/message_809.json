@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jennyguess St-Pierre"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456598780044,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jennyguess St-Pierre",
+      "timestamp_ms": 1456598779259,
+      "content": "Bonjour je viens de finir ton livre et je voudrais te dire que j'admire ton courage d'avoir \u00c3\u00a9crit ton histoire ...c'est le genre de livre que je veux faire lire \u00c3\u00a0 ma fille pour la sensibilis\u00c3\u00a9 ...je sais que sa ne changera Peut \u00c3\u00aatre rien mais je veux lui enseign\u00c3\u00a9 que le monde est pas parfait....j'ai aimer ton livre malgr\u00c3\u00a9 que je trouve \u00c3\u00a9pouvantable se que tu as pu vivre et je te souhaite de tout coeur d'\u00c3\u00aatre heureuse et de trouver l'amour.... Jai une penser pour tes parents j'imagine l'angoisse qu'il ont v\u00c3\u00a9cu ...\n\nJte souhaite beaucoup de succ\u00c3\u00a8s dans tes projets future et je suis sur que se livre va sensibiliser des ados et aider leur parents \u00c3\u00a0 mieu comprendre ..",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jennyguess St-Pierre",
+  "is_still_participant": false,
+  "thread_path": "inbox/jennyguessstpierre_10153361132532765",
+  "magic_words": [
+    
+  ]
+}

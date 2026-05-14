@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Antoine Racine"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446413472022,
+      "content": "Merci beaucoup Antoine! C'est tr\u00c3\u00a8s appr\u00c3\u00a9ci\u00c3\u00a9!!!! Oui, il faut absolument que les gens savent et s'ouvrent les yeux... Merci de votre soutien et votre compassion! Sinc\u00c3\u00a8rement!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Antoine Racine",
+      "timestamp_ms": 1444748406219,
+      "content": "bravo pour ton livre jai vu ton histoire a denis levesque , toute une aventure assez frustrant que tant de gens soit si mauvais et degeulasse tu dois partager ton histoire au plus de gens possible pour eviter que dautre fille vivre ceci bonne chance et sa prend beaucoup de courage pour parler de ce que tu a vecu toute mon admiration tu es une battante",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Antoine Racine",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/antoineracine_1277004195658706",
+  "magic_words": [
+    
+  ]
+}

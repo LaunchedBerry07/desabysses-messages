@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Marie-Claude Landry"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1462419346731,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-Claude Landry",
+      "timestamp_ms": 1462419346441,
+      "content": "Jai d\u00c3\u00a9but\u00c3\u00a9 la lecture de votre livre \u00c3\u00a0 19h environ... Je viens de le terminer! Je suis maman de deux petites filles. D\u00c3\u00a8s que je les ai tenues dans mes bras, je les ai bien s\u00c3\u00bbr aim\u00c3\u00a9es, mais j'ai commenc\u00c3\u00a9 \u00c3\u00a0 angoisser. Rien d'\u00c3\u00a9tonnant puisque je fais depuis de nombreuses ann\u00c3\u00a9es des attaques de panique! Mais bon, \u00c3\u00a7a c'est une toute autre histoire... Je vis dans un petit village de 3300 habitants, on se dit: \u00c3\u00a7a n'arrive qu'en ville, \u00c3\u00a7a ne peut pas nous arriver \u00c3\u00a0 nous! Et bien non, je ne crois pas! Bien que votre histoire ne m'a aucunement rassur\u00c3\u00a9e (rire), je crois qu'en tant que parents de futures adolescentes nous nous devons d'ouvrir les yeux sur les atrocit\u00c3\u00a9s du monde, la manipulation et les emb\u00c3\u00bbches qui se dresseront sur leur chemin! Bien-s\u00c3\u00bbr, il ne faut pas que voir le mal, mais seulement leur dire qu'il existe! Vous avez \u00c3\u00a9crit un ouvrage poignant et vous avez toute mon admiration! Finalement, j'ai ador\u00c3\u00a9 les derni\u00c3\u00a8res pages o\u00c3\u00b9 vous expliquez ce qu'est \u00c3\u008atre en amour! Si un jour, je d\u00c3\u00a9cidais de me marier, je n'h\u00c3\u00a9siterais pas, avec votre approbation, en utiliser quelques passages dans l'\u00c3\u00a9criture de mes v\u00c5\u0093ux ;) D'une maman de 31 ans",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-Claude Landry",
+  "is_still_participant": false,
+  "thread_path": "inbox/marieclaudelandry_10156932379495327",
+  "magic_words": [
+    
+  ]
+}

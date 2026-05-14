@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Justine Tanguay'xo"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Justine Tanguay'xo",
+      "timestamp_ms": 1457211066913,
+      "content": "Okay",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1457196333682,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Justine Tanguay'xo",
+      "timestamp_ms": 1457196332978,
+      "content": "Bonjour Arielle, je voulais seulement te dire \u00c3\u00a0 quel point ton livre \u00c3\u00a0 l'air \u00c3\u00a9mouvant ! Je n'ai pas les moyens de me l\u00c3\u00a2chet\u00c3\u00a9 , mais bient\u00c3\u00b4t !! J'ai aussi \u00c3\u00a9t\u00c3\u00a9 victime d'acte criminel, et je commence tous juste une th\u00c3\u00a9rapie !  Je voulais te dire \u00c3\u00a0 quel point je te trouve courageuse !! J'esp\u00c3\u00a8re que ton livre sera adapt\u00c3\u00a9 en Web s\u00c3\u00a9rie ! L\u00c3\u00a2che pas !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Justine Tanguay'xo",
+  "is_still_participant": false,
+  "thread_path": "inbox/justinetanguayxo_484036278453846",
+  "magic_words": [
+    
+  ]
+}

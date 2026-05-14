@@ -1,0 +1,81 @@
+{
+  "participants": [
+    {
+      "name": "Virginie Gaudreault"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Virginie Gaudreault",
+      "timestamp_ms": 1446418097934,
+      "content": "Ouin..:/",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446416466367,
+      "content": "Je ne sais pas... On n'en gu\u00c3\u00a9rit jamais compl\u00c3\u00a8tement... On apprend seulement \u00c3\u00a0 vivre avec tout \u00c3\u00a7a... L'\u00c3\u00aatre humain a une tr\u00c3\u00a8s bonne capacit\u00c3\u00a9 d'adaptation : regardons seulement ces personnes du tiers-monde qui vivent dans des conditions inhumaines, mais, pourtant, ils vivent quand m\u00c3\u00aame.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Virginie Gaudreault",
+      "timestamp_ms": 1444182318260,
+      "content": "Comment tu fais pour vivre avec tout \u00c3\u00a7a aujourd'hui ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Virginie Gaudreault",
+      "timestamp_ms": 1444182262133,
+      "content": "D'apr\u00c3\u00a8s moi tu vas n'avoir r\u00c3\u00a9veill\u00c3\u00a9e une coupe! :p",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444182225563,
+      "content": "C'est le but \u00c3\u00a0 atteindre : r\u00c3\u00a9veiller les gens, les sensibiliser et les conscientiser afin de pr\u00c3\u00a9venir!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Virginie Gaudreault",
+      "timestamp_ms": 1444180399381,
+      "content": "Desfois on banalise un peu \u00c3\u00a7a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Virginie Gaudreault",
+      "timestamp_ms": 1444180394190,
+      "content": "Ouais ben je pense que \u00c3\u00a7a va faire r\u00c3\u00a9aliser au gens que \u00c3\u00a7a peu arriv\u00c3\u00a9e m\u00c3\u00aame ici au Qu\u00c3\u00a9bec",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444179365710,
+      "content": "Oui, malheureusement... :( ... et malheureusement, \u00c3\u00a7a arrive aussi \u00c3\u00a0 beaucoup d'autres personnes...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Virginie Gaudreault",
+      "timestamp_ms": 1443482892181,
+      "content": "Trop fou ton histoire .. :/",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Virginie Gaudreault",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/virginiegaudreault_571117756372599",
+  "magic_words": [
+    
+  ]
+}

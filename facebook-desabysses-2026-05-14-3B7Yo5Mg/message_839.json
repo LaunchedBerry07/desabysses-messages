@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Josee Cloutier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1525311559256,
+      "content": "Si l'objet de votre message n\u00c3\u00a9cessite une r\u00c3\u00a9ponse plus rapide, ou si vous souhaitez obtenir des renseignements au sujet de mes conf\u00c3\u00a9rences ou obtenir une entrevue, veuillez m'envoyer un courriel \u00c3\u00a0 arielle@arielledesabysses.com.\nMerci!\nArielle Desabysses",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1525311558683,
+      "content": "Bonjour,\nVotre message a bien \u00c3\u00a9t\u00c3\u00a9 re\u00c3\u00a7u. Une t\u00c3\u00a2che a \u00c3\u00a9t\u00c3\u00a9 cr\u00c3\u00a9\u00c3\u00a9e dans mon syst\u00c3\u00a8me de gestion; vous recevrez une r\u00c3\u00a9ponse d'ici 9 May / 21:39.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1525311553773,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Josee Cloutier",
+      "timestamp_ms": 1525311553270,
+      "content": "Merci pour se livre vrais et intelligent j'ai 48 ans et j'ai eu une enfance particuli\u00c3\u00a8re     je voie d'ailleurs une psy pour sa ....mais j'ai pris conscience que dans mon malheur j'ai \u00c3\u00a9t\u00c3\u00a9 tres chanseuse de ne pas coul\u00c3\u00a9  dans se monde infernale...merci a toi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Josee Cloutier",
+  "is_still_participant": false,
+  "thread_path": "inbox/joseecloutier_2392969814062190",
+  "magic_words": [
+    
+  ]
+}

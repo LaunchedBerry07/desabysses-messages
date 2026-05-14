@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "St\u00c3\u00a9phane Lehouiller"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "St\u00c3\u00a9phane Lehouiller",
+      "timestamp_ms": 1453500127280,
+      "content": "Bonjour, je n'ai pas encore lu votre livre. J'ai 3 jeunes filles, 6, 8 et 9 ans. Je compte bien leur faire lire votre histoire, question pr\u00c3\u00a9vention.... Par contre, je pense qu'elles sont encore un peu jeunes.... Connaissant le contenu de votre livre, auriez vous un \u00c3\u00a2ge minimum \u00c3\u00a0 me conseiller? Je suis juste un papa un peu horrifi\u00c3\u00a9 devant tant de m\u00c3\u00a9chancet\u00c3\u00a9 , ici, chez nous au Quebec.... Merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "St\u00c3\u00a9phane Lehouiller",
+  "is_still_participant": false,
+  "thread_path": "inbox/stephanelehouiller_1105610176129830",
+  "magic_words": [
+    
+  ]
+}

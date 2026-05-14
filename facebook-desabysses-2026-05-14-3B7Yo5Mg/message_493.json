@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Da Vid \u00c3\u0080 Kim"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1542135214107,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Da Vid \u00c3\u0080 Kim",
+      "timestamp_ms": 1542135213655,
+      "content": "Allo, je m\u00e2\u0080\u0099appelle David et je suis papa de trois enfants dont deux filles de 8 et 5 ans. Je viens de lire un article de 2015 dans lequel tu avait donn\u00c3\u00a9 en entrevue. Je voulais simplement prendre le temps de te dire que ton histoire m\u00e2\u0080\u0099a beaucoup touch\u00c3\u00a9 et troubl\u00c3\u00a9. Je souhaite de tout c\u00c5\u0093ur que mes enfantspourront se confier si jamais elle se sentent prise dans un r\u00c3\u00a9seau comme tu d\u00c3\u00a9cris. \n\nMerci de partager ton pass\u00c3\u00a9 difficile. Je suis convaincu que tu inspires beaucoup de jeunes. \n\nBonne chance pour la suite de ta vie. Je te souhaite que du bonheur!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Da Vid \u00c3\u0080 Kim",
+  "is_still_participant": false,
+  "thread_path": "inbox/davidakim_10156817225175097",
+  "magic_words": [
+    
+  ]
+}

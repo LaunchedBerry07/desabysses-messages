@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Audrey Valli\u00c3\u00a8res"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1587506112613,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Audrey Valli\u00c3\u00a8res",
+      "timestamp_ms": 1587506112292,
+      "content": "Bonjour Arielle, \nJ'\u00c3\u00a9tais en train de travailler sur un sujet de sociologie et, en faisant mes recherches, je suis tomb\u00c3\u00a9e sur ton entrevue avec Denis Levesque. Cette entrevue m'a beaucoup \u00c3\u00a9mue. D'ailleurs, j'ai m\u00c3\u00aame envie de pleurer en songeant \u00c3\u00a0 tout ce que tu as pu vivre. J'esp\u00c3\u00a8re qu'aujourd'hui tu as une bonne vie et que tu as un bon r\u00c3\u00a9seau social. Je voulais te dire que je t'admire beaucoup d'avoir \u00c3\u00a9crit un livre sur ton v\u00c3\u00a9cu et d'avoir fait cette entrevue. \u00c3\u0087a demande beaucoup de courage !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Audrey Valli\u00c3\u00a8res",
+  "is_still_participant": false,
+  "thread_path": "inbox/audreyvallieres_10222230742615228",
+  "magic_words": [
+    
+  ]
+}

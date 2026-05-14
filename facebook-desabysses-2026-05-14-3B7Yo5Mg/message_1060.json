@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "M\u00c3\u00a8re Veilleuse"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1518234985936,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a8re Veilleuse",
+      "timestamp_ms": 1518234985648,
+      "content": "Je veux simplement te dire bravo. J\u00e2\u0080\u0099ai lu ton livre, je viens de voir ton entrevue \u00c3\u00a0 Denis Lesveques et je trouve que tu as raison d\u00e2\u0080\u0099\u00c3\u00aatre fi\u00c3\u00a8re! J\u00e2\u0080\u0099enseigne au secondaire \u00c3\u00a0 Longueuil et j\u00e2\u0080\u0099ai beaucoup de jeunes filles qui se font entra\u00c3\u00aener dans des milieux sombres. Je suis maman de deux jeunes adolescentes. Je te remercie d\u00e2\u0080\u0099avoir eu le courage d\u00e2\u0080\u0099\u00c3\u00a9crire ce livre et permettre \u00c3\u00a0 d\u00e2\u0080\u0099autres de ne pas vivre cet enfer. Xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "M\u00c3\u00a8re Veilleuse",
+  "is_still_participant": false,
+  "thread_path": "inbox/mereveilleuse_10156228106274048",
+  "magic_words": [
+    
+  ]
+}

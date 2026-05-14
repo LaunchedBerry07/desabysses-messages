@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Clara Guilloud"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Clara Guilloud",
+      "timestamp_ms": 1474202047085,
+      "content": "Merci d'avance Clara",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Clara Guilloud",
+      "timestamp_ms": 1474202025251,
+      "content": "je m'appelle Clara et j'habite en France, j'ai 14 ans et en aurais 15 le 24 octobre 2016. J'ai passer mon samedi entier \u00c3\u00a0 lire ton bouquin et beaucoup de se que tu as ressentit me parle. Cela fais 3 ans que j'ai changer de coll\u00c3\u00a8ge car j'\u00c3\u00a9tais harceler, je ne comprend pas encore tr\u00c3\u00a8s bien pourquoi mais malgr\u00c3\u00a9 mes entourage je me sentais terriblement seule. Il y a une ann\u00c3\u00a9e ou je ne ressentais plus rien et ou je me tailladais les veines. Puis j'ai changer de coll\u00c3\u00a8ge, je me suis reconstruite doucement puis depuis maintenant un ans je ne dialogue plus \u00c3\u00a9norm\u00c3\u00a9ment avec mes parents surtout mon p\u00c3\u00a8re avec qui je me prend la t\u00c3\u00aate tout les jours. Et \u00c3\u00a0 chaque fois je retrouve ce sentiment d'incompr\u00c3\u00a9hension et de solitude j'ai envie de dispara\u00c3\u00aetre loin deux et de tout le monde qui m'entoure. Je d\u00c3\u00a9teste \u00c3\u00aatre incomprise et non soutenue pour des choses aussi futile que cela. Et j'aimerais juste que cela s'arr\u00c3\u00aate. J'ai d\u00c3\u00a9j\u00c3\u00a0 penser \u00c3\u00a0 partir et \u00c3\u00a0 ne pas revenir  mais je ne l'ai encore jamais fais car je ne serrais pas ou aller. Alors je te demande si tu aurais des conseils s'il te plait je ne supporterais pas une autre dispute avec mes parents. R\u00c3\u00a9ponds moi stp",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1474200923416,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Clara Guilloud",
+      "timestamp_ms": 1474200922736,
+      "content": "Bonjour Arielle,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Clara Guilloud",
+  "is_still_participant": false,
+  "thread_path": "inbox/claraguilloud_165077517270361",
+  "magic_words": [
+    
+  ]
+}

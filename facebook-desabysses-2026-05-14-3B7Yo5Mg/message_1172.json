@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Sabrina Simard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1479860607261,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sabrina Simard",
+      "timestamp_ms": 1479860606726,
+      "content": "Bonsoir! Je viens de terminer 14 ans et port\u00c3\u00a9e disparue aujourd'hui. Vous m'avez fait d\u00c3\u00a9couvrir des choses dont j'ignorais! Je tiens \u00c3\u00a0 vous remercier de tout votre courage pour \u00c3\u00a9crire ce livre! Vous \u00c3\u00aates s\u00c3\u00bbrement une source de mod\u00c3\u00a8le pour les filles ou gar\u00c3\u00a7ons qui ont v\u00c3\u00a9cu les m\u00c3\u00aames choses que vous. Vous m'avez fait comprendre beaucoup de choses! Merci pour ce petit tr\u00c3\u00a9sor qu'est ce livre! Je le choisi instantann\u00c3\u00a9ment pour r\u00c3\u00a9aliser un expos\u00c3\u00a9 oral dans mon cours de fran\u00c3\u00a7ais! \nMerci et bonne soir\u00c3\u00a9e :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sabrina Simard",
+  "is_still_participant": false,
+  "thread_path": "inbox/sabrinasimard_1151301061625085",
+  "magic_words": [
+    
+  ]
+}

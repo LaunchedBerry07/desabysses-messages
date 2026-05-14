@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "In\u00c3\u00a8s Bellery"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1472244890692,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "In\u00c3\u00a8s Bellery",
+      "timestamp_ms": 1472244890032,
+      "content": "Bonjour,\nJe voulais d'abord vous  dire que je ne suis pas une grande lectrice mais je lis voter livre avec une rapidit\u00c3\u00a9 inou\u00c3\u00af. Et je trouve votre histoire assez incroyable et je pense que je suis fascin\u00c3\u00a9 par votre histoire car votre courage doit ette plus fort que votre mentale. Je n'habite pas du tout au Qu\u00c3\u00a9bec mais je crois \u00c3\u00a0 votre histoire. Mais j'ai une question qui me derange. Est ce que avec votre p\u00c3\u00a8re sa c'est arrang\u00c3\u00a9 au cours des ann\u00c3\u00a9es ?\nMerci si vous lisez mon message.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "In\u00c3\u00a8s Bellery",
+  "is_still_participant": false,
+  "thread_path": "inbox/inesbellery_1603659019932911",
+  "magic_words": [
+    
+  ]
+}

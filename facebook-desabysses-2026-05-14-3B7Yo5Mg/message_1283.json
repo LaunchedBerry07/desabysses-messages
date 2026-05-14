@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Virginie Bruneau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1478380585457,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Virginie Bruneau",
+      "timestamp_ms": 1478380584894,
+      "content": "Bonjour! Je me demande vraiment si tu vas me repondre, mais j'ai une pr\u00c3\u00a9sentation oral \u00c3\u00a0 faire en francais sur un roman, et j'ai choisis le tien! J'aimerais que tu m'en dise plus sur ta biographie, sur ce que tu fais pr\u00c3\u00a9sentement etc :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Virginie Bruneau",
+  "is_still_participant": false,
+  "thread_path": "inbox/virginiebruneau_1592408781066154",
+  "magic_words": [
+    
+  ]
+}

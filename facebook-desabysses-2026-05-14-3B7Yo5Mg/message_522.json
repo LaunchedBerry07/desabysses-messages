@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Mihai Kertesz"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Mihai Kertesz",
+      "timestamp_ms": 1444178005502,
+      "content": "Et ton couraje ausii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Mihai Kertesz",
+      "timestamp_ms": 1444177954971,
+      "content": "De rien j etais vraiment impresione par ton histore",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444177918198,
+      "content": "Merci beaucoup de votre soutien!!!! :D",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Mihai Kertesz",
+      "timestamp_ms": 1443495870624,
+      "content": "Felicitations pour ton couraje et ta force de sortir bravo !!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Mihai Kertesz",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/mihaikertesz_830460247066827",
+  "magic_words": [
+    
+  ]
+}

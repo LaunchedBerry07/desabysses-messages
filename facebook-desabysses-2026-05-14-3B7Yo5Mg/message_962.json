@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Manon Busquet"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1460135899083,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Manon Busquet",
+      "timestamp_ms": 1460135898019,
+      "content": "Bonsoir, est-ce que vous songez faire une s\u00c3\u00a9ance de d\u00c3\u00a9dicace dans le nord ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Manon Busquet",
+  "is_still_participant": false,
+  "thread_path": "inbox/manonbusquet_1617282038527203",
+  "magic_words": [
+    
+  ]
+}

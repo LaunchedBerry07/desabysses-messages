@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Marie-Eve Rocque"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Marie-Eve Rocque",
+      "timestamp_ms": 1449483515820,
+      "content": "You can now message and call each other and see info like Active Status and when you've read messages.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449455780275,
+      "content": "Bonjour Marie-Eve,\n\nPremi\u00c3\u00a8rement, je suis sinc\u00c3\u00a8rement d\u00c3\u00a9sol\u00c3\u00a9e et attrist\u00c3\u00a9e de savoir que vous avez un pass\u00c3\u00a9 difficile et sombre... Allez-vous mieux aujourd'hui?\n\nDeuxi\u00c3\u00a8mement, avez-vous une id\u00c3\u00a9e en particulier?\n\nDans tous les cas, je vous remercie de votre soutien et compassion! Prenez bien soin de vous :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-Eve Rocque",
+      "timestamp_ms": 1447343401233,
+      "content": "Salut \u00c3\u00a0 toi!\n\nJ'aimerais bcp pouvoir m'impliquer si je le peux pour d\u00c3\u00a9noncer les viol. Soit des rencontres dans des \u00c3\u00a9coles, des centres jeunesses, des organismes etc. Mon histoire se r\u00c3\u00a9sume \u00c3\u00a0 un viol avec mon ex conjoint manipulateur, j'irai pas dans les d\u00c3\u00a9tails pour te raconter mon histoire. Ce n'est rien \u00c3\u00a0 comparer \u00c3\u00a0 la tienne. Si je peux \u00c3\u00aatre utile j'aimerais beaucoup sensibiliser la population. \n\nMerci et bonne journ\u00c3\u00a9e \u00c3\u00a0 toi!\nMarie-Eve Rocque",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-Eve Rocque",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/marieeverocque_10153738577444914",
+  "magic_words": [
+    
+  ]
+}

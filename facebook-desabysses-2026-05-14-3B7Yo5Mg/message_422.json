@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Korinne Simard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444172596834,
+      "content": "Je suis sinc\u00c3\u00a8rement d\u00c3\u00a9sol\u00c3\u00a9e pour votre amie... J'aimerais tellement que ce ne soit pas r\u00c3\u00a9el tout \u00c3\u00a7a... Personne ne m\u00c3\u00a9rite de vivre ce genre d'\u00c3\u00a9v\u00c3\u00a9nements... Mais bravo \u00c3\u00a0 vous de sensibiliser vos enfants! C'est d\u00c3\u00a9j\u00c3\u00a0 un grand pas en avant! Et merci de votre soutien!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Korinne Simard",
+      "timestamp_ms": 1443983556966,
+      "content": "bonjour Arielle, je suis all\u00c3\u00a9 achet\u00c3\u00a9 ton livre vendredi (lavant dernier dans ma librairie!) . je nai pas vu ton entrevue jai entendu un commentaire a la radio et quelquea heures plus tard jetais a la librairie. je lai devor\u00c3\u00a9. ton histoire ma interpell\u00c3\u00a9e vu une amie qui sest retrouv\u00c3\u00a9e dans le meme genre de situation entre quebec et lintario mais des quelle reussissait a sen sortir a force de se sentir une moins que rien totalement devalorisee elle y retournait. on a rien pu faire pour elle elle est decedee il y a 12 ans du vih. jai un garcon de 12 ans et une fille de 10 ans a qui je nai pas manqu\u00c3\u00a9 de parler de mon amie et a qui je ne manquerai pas de raconter ton histoire pour ce quiveat de leur faire lire je crois quils sont encore trop jeune...  je te felicite de tout coeur davoir eu le courage de continuer a te battre et de nous avoir livr\u00c3\u00a9 cette histoire de ta vie qui jen suis certaine fera reflechir plusieurs jeunes filles qui auront ludee de fuguer.  encore bravo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Korinne Simard",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/korinnesimard_10156114957535564",
+  "magic_words": [
+    
+  ]
+}

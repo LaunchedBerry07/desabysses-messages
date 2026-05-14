@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Andr\u00c3\u00a9e L\u00c3\u00a9vesque"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Andr\u00c3\u00a9e L\u00c3\u00a9vesque",
+      "timestamp_ms": 1663293149204,
+      "content": "Tu n\u00e2\u0080\u0099es pas oblig\u00c3\u00a9 de me r\u00c3\u00a9pondre je voulais seulement te remercier \u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1663293072099,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Andr\u00c3\u00a9e L\u00c3\u00a9vesque",
+      "timestamp_ms": 1663293071634,
+      "content": "Bonsoir juste un petit mot pour te dire que j\u00e2\u0080\u0099ai lu ton livre dans mon vol direction R\u00c3\u00a9publique dominicaine et je l\u00e2\u0080\u0099ai d\u00c3\u00a9vor\u00c3\u00a9 en 4 heures pour la toute premi\u00c3\u00a8re fois de ma vie je n\u00e2\u0080\u0099ai pas eu le temps d\u00e2\u0080\u0099avoir peur tellement j\u00e2\u0080\u0099\u00c3\u00a9tais prise dans ma\nLecture ! Je tiens \u00c3\u00a0 te dire bravo, bravo pour ta pers\u00c3\u00a9v\u00c3\u00a9rance malgr\u00c3\u00a9 tout les dangers que tu as v\u00c3\u00a9cus et tu es un bel espoir pour d\u00e2\u0080\u0099autres jeunes filles ! Bonne continuit\u00c3\u00a9 \u00c3\u00a0 toi et merci de t\u00e2\u0080\u0099\u00c3\u00aatre livr\u00c3\u00a9 autant ! En passant l\u00e2\u0080\u0099h\u00c3\u00b4tesse de l\u00e2\u0080\u0099air avait pris ton livre en photo pour se le procurer mais \u00c3\u00a9tant donn\u00c3\u00a9 que je l\u00e2\u0080\u0099avais termin\u00c3\u00a9 je lui ai donn\u00c3\u00a9 en lui souhaitant une bonne lecture ! Comme on dit \u00c2\u00ab\u00c2\u00a0donner au suivant\u00c2\u00a0\u00c2\u00bb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Andr\u00c3\u00a9e L\u00c3\u00a9vesque",
+  "is_still_participant": false,
+  "thread_path": "inbox/andreelevesque_5426685830778232",
+  "magic_words": [
+    
+  ]
+}

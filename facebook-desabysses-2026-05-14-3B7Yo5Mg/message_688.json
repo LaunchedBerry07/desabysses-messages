@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1450193599707,
+      "content": "Je viens de finir ton livre. Je l'ai ador\u00c3\u00a9e! Je le ferai lire \u00c3\u00a0 ma fille lorsqu'elle aura 14 ans....... Bonne chance pour le futur!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_10153822826548748",
+  "magic_words": [
+    
+  ]
+}

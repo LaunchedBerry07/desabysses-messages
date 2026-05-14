@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Patrice Roy"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Patrice Roy",
+      "timestamp_ms": 1452407427303,
+      "content": "Oui merci vous aussi prenez soin de vous !! Mettez toutes les chances de votre c\u00c3\u00b4t\u00c3\u00a9 pour avoir la meilleure vie possible !! Vous allez y arriver !! ;)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452406698183,
+      "content": "Je vous remercie sinc\u00c3\u00a8rement de vos beaux mots d'encouragement! \u00c3\u0087a fait chaud au coeur! Prenez soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patrice Roy",
+      "timestamp_ms": 1452376080661,
+      "content": "Salut !! Je m'appelle Patrice, j'ai 16 ans et j'ai lu votre livre en 2 semaines seulement !! Toutes mes f\u00c3\u00a9licitations pour votre r\u00c3\u00a9alisation et chapeau pour avoir surv\u00c3\u00a9cu a toutes ces atrocit\u00c3\u00a9s !! ;)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Patrice Roy",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/patriceroy_742370305896061",
+  "magic_words": [
+    
+  ]
+}

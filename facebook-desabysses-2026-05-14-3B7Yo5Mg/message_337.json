@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Caroline Langlois"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1571255712896,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Caroline Langlois",
+      "timestamp_ms": 1571255712357,
+      "content": "Bonjour Arielle, \n\nMon nom est Caroline Langlois, recherchiste chez Attraction Images. Je travaille sur la s\u00c3\u00a9rie documentaire O\u00c3\u00b9 es-tu? anim\u00c3\u00a9e par Marie-Claude. Nous nous penchons pr\u00c3\u00a9sentement sur des cas de disparitions r\u00c3\u00a9solus. \n\nIl s\u00e2\u0080\u0099agirait d\u00e2\u0080\u0099un honneur pour notre \u00c3\u00a9quipe de s\u00e2\u0080\u0099entretenir avec vous. Auriez-vous la gentillesse de me dire \u00c3\u00a0 quel num\u00c3\u00a9ro je peux vous joindre ? Au plaisir de vous expliquer le tout de vive voix. \n\n\u00c3\u0080 bient\u00c3\u00b4t! \n\nCAROLINE LANGLOIS\nRECHERCHISTE\n\nC: 514-578-8323\ncarolanglois2015@gmail.com \n\n200-5455, AVENUE DE GASP\u00c3\u0089\nMONTR\u00c3\u0089AL, QU\u00c3\u0089BEC H2T 3B3\n\nATTRACTIONIMAGES.CA",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Caroline Langlois",
+  "is_still_participant": false,
+  "thread_path": "inbox/carolinelanglois_10157820983711349",
+  "magic_words": [
+    
+  ]
+}

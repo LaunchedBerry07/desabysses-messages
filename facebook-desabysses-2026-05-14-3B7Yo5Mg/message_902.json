@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Kimmy Vigneault"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1625104272497,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kimmy Vigneault",
+      "timestamp_ms": 1625104272089,
+      "content": "Salut Arielle je tiens \u00c3\u00a0 te dire merci pour ce livre \u00c3\u00a7a fait 3 fois que je te lit et relit sentir qu\u00e2\u0080\u0099on est pas seul me fais du bien f\u00c3\u00a9licitation encore pour cette ouvrage m\u00c3\u00a9morable",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1454884482058,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kimmy Vigneault",
+      "timestamp_ms": 1454884481283,
+      "content": "Arielle ..... Te lire fu une revelation jespere que beaucoup de gens te liront tu ma fais le plus grand bien.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kimmy Vigneault",
+  "is_still_participant": false,
+  "thread_path": "inbox/kimmyvigneault_235535410113154",
+  "magic_words": [
+    
+  ]
+}

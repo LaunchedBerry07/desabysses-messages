@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Dania Lanoix"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1453942395493,
+      "content": "Merci beaucoup Diana!!! C'est tr\u00c3\u00a8s gentil!!! J'esp\u00c3\u00a8re \u00c3\u00a9galement pouvoir, de loin ou de pr\u00c3\u00a8s, changer quelque chose \u00c3\u00a0 tout \u00c3\u00a7a! Prends bien soin de toi! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dania Lanoix",
+      "timestamp_ms": 1453933884916,
+      "content": "Bonjours Arielle , je viens tout juste de finir de lire ton livre. Je suis vraiment sous le choc  de savoir que tout sa exsiste et que tant de jeunes filles subissent de telles atrocit\u00c3\u00a9s.J'ai 17 ans et je m'imagine pas vivre tout sa , alors a 14 ans j'imagine encore moins.Je te trouve tres forte et courageuse d'avoir traverser toutes ces epreuves et de vivre heureuses aujourd'hui. Passe une belle soiree , merci de ton implication et de l'aide que tu offre aux jeunes qui subissent cela.Meme si on sauve une seul persomne , on a la fierte d'avoir rendu la vie a quelqu'un.\n\nDania :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dania Lanoix",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/danialanoix_517243345115905",
+  "magic_words": [
+    
+  ]
+}

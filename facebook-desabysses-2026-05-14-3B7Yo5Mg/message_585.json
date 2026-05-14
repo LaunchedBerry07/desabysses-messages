@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Eric Gauthier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463536660330,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Eric Gauthier",
+      "timestamp_ms": 1463536659697,
+      "content": "Bonjour Isabelle, je m'appelle Eric       Gauthier .Je suis \u00c3\u00a0 la t\u00c3\u00aate d'une maison de jeune . Comme nous sommes en r\u00c3\u00a9gion les jeunes filles d'ici se croient \u00c3\u00a0 l'abri des histoires comme la tienne . Nous cherchons toujours des fa\u00c3\u00a7on de faire passer le message mais nous voyons bien que \u00c3\u00a7a ne passe pas bien venant de nous.Donnes tu des conf\u00c3\u00a9rences? Pouvons nous te recevoir chez nous?Ton histoire ce doit d'\u00c3\u00aatre racont\u00c3\u00a9e  aux jeunes.Nous serions honor\u00c3\u00a9s de t'accueillir chez nous.Aucun intervenants au monde peuvent passer le message comme toi.Dit moi ce que nous pouvons faire pour t'accueillir et nous le ferons.\n\nBonne soir\u00c3\u00a9e \u00c3\u00a0 toi.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Eric Gauthier",
+  "is_still_participant": false,
+  "thread_path": "inbox/ericgauthier_10208008543245916",
+  "magic_words": [
+    
+  ]
+}

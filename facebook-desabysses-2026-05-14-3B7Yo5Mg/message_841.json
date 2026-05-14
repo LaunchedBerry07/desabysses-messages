@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Jos\u00c3\u00a9e Dion"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Jos\u00c3\u00a9e Dion",
+      "timestamp_ms": 1450486355477,
+      "content": "bon temps des f\u00c3\u00aates a toi ma belle :D",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449981403235,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!!\n\nJ'esp\u00c3\u00a8re que mon livre vous aidera dans votre r\u00c3\u00b4le de parent!\n\nPrenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jos\u00c3\u00a9e Dion",
+      "timestamp_ms": 1447106075255,
+      "content": "Salut ma belle ,je suis a la fin de ton livre je suis maman d'un gar\u00c3\u00a7on de 16 ans et d'une fille qui aura 14 ans bient\u00c3\u00b4t ...je ne sais quoi te dire sauf merci de ton t\u00c3\u00a9moignage ,belle vie a toi je te souhaite le meilleur pour la suite et surtout du bonheur !!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jos\u00c3\u00a9e Dion",
+  "is_still_participant": false,
+  "thread_path": "inbox/joseedion_10208222897236983",
+  "magic_words": [
+    
+  ]
+}

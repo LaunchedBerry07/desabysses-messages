@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1463501678983,
+      "content": "Bonjour j'aimerais savoir .. J'habite au Saguenay , et je n'ai pas encore lue votre livre. Mais sur ta page els gens ont l'aire \u00c3\u00a0 dire que c'est vraiment bon. J'ai aussi lue un peux ce que tu avais v\u00c3\u00a9cue... C'est l'enfer tu est une femme tr\u00c3\u00a8s courageuse. Et surtout , je t'envoie pleins de positivites m\u00c3\u00aame si tu a l'aire d\u00c3\u00a9j\u00c3\u00a0 \u00c3\u00a0 l'\u00c3\u00aatre. Tu as l'aire d'une femme forte. Wow. Je tencourage dans tout ce que tu fais et aimerais savoir si ton livre est mis en vendes au Saguenay ou si non et si oui quelle est le titre ? Merci d'avance ma belle",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "filtered_threads/facebookuser_1706535626251421",
+  "magic_words": [
+    
+  ]
+}

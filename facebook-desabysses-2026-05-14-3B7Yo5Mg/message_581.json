@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Eric Chabot"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1652821543344,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Eric Chabot",
+      "timestamp_ms": 1652821542423,
+      "content": "Bonjour, juste un petit mot pour dire que je viens de terminer ton livre\nMerci pour cet excellent ouvrage j\u00e2\u0080\u0099ai appris beaucoup et \u00c3\u00a7a me servira s\u00c3\u00bbrement dans l\u00e2\u0080\u0099\u00c3\u00a9coute de mes 3 filles \nJe te souhaite beaucoup de bonheur \nKeep going \u00f0\u009f\u0092\u00aa\u00f0\u009f\u008f\u00bc\n\u00c3\u0089ric",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Eric Chabot",
+  "is_still_participant": false,
+  "thread_path": "inbox/ericchabot_10224359968498169",
+  "magic_words": [
+    
+  ]
+}

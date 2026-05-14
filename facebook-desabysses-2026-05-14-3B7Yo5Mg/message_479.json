@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Dan Tripledh"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1486169105189,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dan Tripledh",
+      "timestamp_ms": 1486169104404,
+      "content": "Salut \u00c3\u00a0 toi !!! \n\nJe t'\u00c3\u00a9crit simplement pour te dire que je je viens de terminer de lire ton livre !!!! \nJe suis un papa de 38 ans  et j'ai une fille, et je vais attendre qu'elle vieillisse un peu mais je vais faire lire ton livre \u00c3\u00a0 ma fille pour qu'elle prenne connaissance de toi et ton histoire si touchante et en m\u00c3\u00aame temps bouleversante !! \nJ'ai \u00c3\u00a9t\u00c3\u00a9 touch\u00c3\u00a9 et \u00c3\u00a9mu \u00c3\u00a9norm\u00c3\u00a9ment tout au long de ma lecture !! \nJe souhaite de tout mon c\u00c5\u0093ur que le reste de ta vie va t'apporter beaucoup de bonheur , de joie , d'amour !!! \n\nMalgr\u00c3\u00a9 que je t'ai jamais vu , je t'envoie un c\u00c3\u00a2lin rempli de compr\u00c3\u00a9hension et de r\u00c3\u00a9confort !!! \n\nDanny XX",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dan Tripledh",
+  "is_still_participant": false,
+  "thread_path": "inbox/dantripledh_10155107709397625",
+  "magic_words": [
+    
+  ]
+}

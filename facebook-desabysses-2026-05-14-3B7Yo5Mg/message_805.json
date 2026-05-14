@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jenna Larocque"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1513644640489,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jenna Larocque",
+      "timestamp_ms": 1513644639975,
+      "content": "Juste un message pour te dire que j'ai vraiment aim\u00c3\u00a9e ton livre je l'ai lue en \u00c3\u00a0 peine deux jours! C'est un livre qui pourrais tellement changer la visions des choses de plusieurs jeunes filles qui ne sont pas consciente des dangers d'une fugue et d'etre une jeune femme (proies id\u00c3\u00a9als d'hommes mechants). \u00c3\u0087a prouve aussi que si on veux, on peut passer \u00c3\u00a0 travers de n'importe quoi. Tu es une femme extremement forte, non seulement parce que tu as pass\u00c3\u00a9e au travers tout \u00c3\u00a7a mais surtout d'en parler aujourdhui. Et de t'aimer malgr\u00c3\u00a9 tout. Je me suis vue dans plusieurs comportements que tu as. Peu d'estime en soi-meme adolescente, seule, renferm\u00c3\u00a9e, t\u00c3\u00a9tue,... Ainsi que dans plusieurs comportements \u00c3\u00a0 la fin tel que tpl... Bref, ton livre m'a vraiment surpris et je le conseillerai a tout les lecteurs \u00f0\u009f\u0098\u0089",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jenna Larocque",
+  "is_still_participant": false,
+  "thread_path": "inbox/jennalarocque_10213031232962724",
+  "magic_words": [
+    
+  ]
+}

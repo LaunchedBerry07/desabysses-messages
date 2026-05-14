@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Val\u00c3\u00a9rie Lamoureux"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1479429348826,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Val\u00c3\u00a9rie Lamoureux",
+      "timestamp_ms": 1479429348331,
+      "content": "Je voulais simplement te remercier d'avoir pris le temps d'\u00c3\u00a9crire cette partie tragique de ta vie. De l'avoir partag\u00c3\u00a9 avec nous tes lecteurs j'ai appr\u00c3\u00a9ci\u00c3\u00a9e ton \u00c3\u00a9criture. J'esp\u00c3\u00a8re avoir la chance de relire un de tes roman continue vers cette belle lanc\u00c3\u00a9 ... tu es inspirante pour tous \nMerci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Val\u00c3\u00a9rie Lamoureux",
+  "is_still_participant": false,
+  "thread_path": "inbox/valerielamoureux_10154287145993640",
+  "magic_words": [
+    
+  ]
+}

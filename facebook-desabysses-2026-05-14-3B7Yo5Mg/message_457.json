@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Cyndi Duguay"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1542147747538,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Cyndi Duguay",
+      "timestamp_ms": 1542147747135,
+      "content": "All\u00c3\u00b4 ! Je tenais \u00c3\u00a0 t'\u00c3\u00a9crire j'ai acheter ton livre samedi et je viens de le terminer. Je l'ai tout simplement d\u00c3\u00a9vore. j'ai 29 ans je viens du Saguenay et ton histoire ma beaucoup touch\u00c3\u00a9e j'avais jamais attendue parle de toi auparavant mais maintenant que je tes googler je vais aller \u00c3\u00a9couter tes entrevue !! Tu as un chemin de vie incroyable moi qui pensais n'avoir v\u00c3\u00a9cue pas mal du haut de mes 29 ans maintenant je ne suis plus certaine \u00f0\u009f\u0098\u0085 bonne soir\u00c3\u00a9e a toi xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Cyndi Duguay",
+  "is_still_participant": false,
+  "thread_path": "inbox/cyndiduguay_2262719847337946",
+  "magic_words": [
+    
+  ]
+}

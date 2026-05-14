@@ -1,0 +1,44 @@
+{
+  "participants": [
+    {
+      "name": "Ja\u00c3\u00af Vince"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Ja\u00c3\u00af Vince",
+      "timestamp_ms": 1450727785439,
+      "content": "Ton livre change ma perception de la vie et je crois sinc\u00c3\u00a8rement que tu feras une diff\u00c3\u00a9rence dans ma vie professionnelle. Merci!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ja\u00c3\u00af Vince",
+      "timestamp_ms": 1450727717498,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/1064722366889230.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ja\u00c3\u00af Vince",
+      "timestamp_ms": 1450727694850,
+      "content": "C'est avec des larmes sur les joues que je termine ton livre. Je n'ai pas \u00c3\u00a9t\u00c3\u00a9 capable de m'arr\u00c3\u00aater. Je suis intervenante en d\u00c3\u00a9linquance au centre jeunesse de lanaudi\u00c3\u00a8re. Ton histoire me touche droit au coeur. Il me porte \u00c3\u00a0 me questionner sur les jeunes filles aupr\u00c3\u00a8s desquelles je travaille. (Unit\u00c3\u00a9 14-18 lpj). Oufff! Je ne sais pas au juste quoi te dire sauf wow! Bravo de garder espoir en la vie! Bravo pour ta douloureuse introspection et ta r\u00c3\u00a9silience. Je te souhaite une vie heureuse.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ja\u00c3\u00af Vince",
+  "is_still_participant": false,
+  "thread_path": "inbox/jaivince_10153116459661612",
+  "magic_words": [
+    
+  ]
+}

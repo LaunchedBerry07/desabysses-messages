@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Ka Mo"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1465488104863,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ka Mo",
+      "timestamp_ms": 1465488104343,
+      "content": "Bonjour Arielle, j'ai lue un article au sujet de ta descente aux enfer...cela m'a profond\u00c3\u00a9ment touch\u00c3\u00a9...j`admire ton courage d'\u00c3\u00a9crire \"tout haut\" ce que tu as v\u00c3\u00a9cue et ce que d'autres jeunes filles vivent...je suis flabergast\u00c3\u00a9e que des \u00c3\u00aatres humains (si ils en sont) fassent subir de telles tortures...encore bravo pour ton courage et ta r\u00c3\u00a9silience...\nj'ai un fils qui le mal de vivre, il consomme et se tient avec un gang marginal et d\u00c3\u00a9linquant...j'ai peur mais la seul chose que je peux lui apporter c mon amour  pour le soutenir...avec ton exp\u00c3\u00a9rience que peux tu me dire sur les adolescents gar\u00c3\u00a7ons marginaux...merci et bonne journ\u00c3\u00a9e \u00c3\u00a0 toi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ka Mo",
+  "is_still_participant": false,
+  "thread_path": "inbox/kamo_1213723738658039",
+  "magic_words": [
+    
+  ]
+}

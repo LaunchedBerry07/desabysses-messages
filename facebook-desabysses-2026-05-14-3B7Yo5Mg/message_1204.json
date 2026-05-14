@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Simon Robillard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Simon Robillard",
+      "timestamp_ms": 1490824029198,
+      "content": "okay \u00e2\u0098\u00ba",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1490823479083,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Simon Robillard",
+      "timestamp_ms": 1490823478458,
+      "content": "salut on fait un projet sur ton livre qui est vraiment bon en passant tous le monde parle de ton livre et jaimerais connaitre ta date de naissance svp",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Simon Robillard",
+  "is_still_participant": false,
+  "thread_path": "inbox/simonrobillard_1315402781878440",
+  "magic_words": [
+    
+  ]
+}

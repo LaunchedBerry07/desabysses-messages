@@ -1,0 +1,88 @@
+{
+  "participants": [
+    {
+      "name": "Joillier Sahar"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Joillier Sahar",
+      "timestamp_ms": 1464766823994,
+      "content": "Salut",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464766812064,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Joillier Sahar",
+      "timestamp_ms": 1464766811818,
+      "content": "Salut",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Joillier Sahar",
+      "timestamp_ms": 1464766806031,
+      "content": "You can now message and call each other and see info like Active Status and when you've read messages.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449027187150,
+      "content": "Vous  pouvez aller sur le site de notre fournisseur \"Prologue\" et y faire une recherche en entrant votre code postal. Il vous sortira une liste des librairie et boutiques de votre r\u00c3\u00a9gion. En g\u00c3\u00a9n\u00c3\u00a9ral, vous pouvez l'obtenir dans les archambault ou toutes autres librairies.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Joillier Sahar",
+      "timestamp_ms": 1446411581262,
+      "content": "J aimerais te conna\u00c3\u00aetre +si possible  merci j attend  de tes nouvelles",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Joillier Sahar",
+      "timestamp_ms": 1446411435714,
+      "content": "Salut ou je peut acheter  ton livre",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446411186749,
+      "content": "Merci de votre compassion et soutien! C'est tr\u00c3\u00a8s appr\u00c3\u00a9ci\u00c3\u00a9!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Joillier Sahar",
+      "timestamp_ms": 1446385807692,
+      "content": "Merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Joillier Sahar",
+      "timestamp_ms": 1446385426275,
+      "content": "Bonjour  arielle  moi yousef de Montr\u00c3\u00a9al  j \u00c3\u00a9t\u00c3\u00a9  tr\u00c3\u00a8s  touch\u00c3\u00a9 par  ton histoire  j aimerais bien te conna\u00c3\u00aetre merci  au plaisir de te  parler",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Joillier Sahar",
+  "is_still_participant": false,
+  "thread_path": "inbox/joilliersahar_1738759876345581",
+  "magic_words": [
+    
+  ]
+}

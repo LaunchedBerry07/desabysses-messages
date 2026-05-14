@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "St\u00c3\u00a9phanie Hotte"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446416795663,
+      "content": "Oui lol, j'en parle dans mon livre! Mais, oui, je vais mieux! Bon, ma vie n'est pas parfaite, je vis avec des s\u00c3\u00a9quelles... Mais c'est la vie, je suppose!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "St\u00c3\u00a9phanie Hotte",
+      "timestamp_ms": 1444177422510,
+      "content": "De comment tu vas aujourd'hui! \u00f3\u00be\u008c\u00b5 mais peut \u00c3\u00aatre que tu en parles dans ton livre!? Je me l'ach\u00c3\u00a8te jeudi! \u00f3\u00be\u008c\u00b3",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444176963346,
+      "content": "Bonsoir St\u00c3\u00a9phanie lol! Premi\u00c3\u00a8rement, merci de votre gentil message et de votre soutien!!! En effet, on m'a contact\u00c3\u00a9 tr\u00c3\u00a8s r\u00c3\u00a9cemment pour discuter de conf\u00c3\u00a9rences... On verra bien!!! Deuxi\u00c3\u00a8mement, vous tenir au courant de...? Je ne suis pas certaine de bien comprendre... D\u00c3\u00a9sol\u00c3\u00a9e!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "St\u00c3\u00a9phanie Hotte",
+      "timestamp_ms": 1443498184100,
+      "content": "(Oops, bonsoir!) \u00f3\u00be\u008d\u0095",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "St\u00c3\u00a9phanie Hotte",
+      "timestamp_ms": 1443498164312,
+      "content": "Je viens d'\u00c3\u00a9couter ton t\u00c3\u00a9moignage \u00c3\u00a0 Denis L\u00c3\u00a9vesque et ce fut extr\u00c3\u00aamement touchant. Tu es une femme tr\u00c3\u00a8s forte et a su trouver les bons mots pour sensibiliser les gens. Les \u00c3\u00a9coles secondaires devraient parler de toi pour aider les jeunes \u00c3\u00a0 penser \u00c3\u00a0 d'autres solutions que la fugue quand ca ne va pas... J'esp\u00c3\u00a8re vraiment que tu vas bien aujourd'hui! Vas-tu nous tenir inform\u00c3\u00a9? J'irai acheter ton livre c'est certain! Je te souhaite tout le bonheur du monde pour les ann\u00c3\u00a9es \u00c3\u00a0 venir! \u00f3\u00be\u008c\u00ac",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "St\u00c3\u00a9phanie Hotte",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/stephaniehotte_10156253752705438",
+  "magic_words": [
+    
+  ]
+}

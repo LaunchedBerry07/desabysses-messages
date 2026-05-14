@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Marie-Pier Bois"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1550504090059,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-Pier Bois",
+      "timestamp_ms": 1550504089397,
+      "content": "Bonjour madame Desabysses je viens de terminer votre ouvrage et je voulais vous felicite pour votre histoire et votre courage je suis certaine que votre livre va beaucoup aider plusieurs jeunes filles qui se sentent impuissantes. De plus, je voulais vous dire que je me suis reconnue dans votre chapitre lorsque vous nous parliez de votre trouble de personnalite limite. J'ai ete diagnostique tres tard dans ma vie d'adulte ( 27 ans) que j'avais le meme trouble que vous et je peux vous comprendre que ce n'est pas toujours evident de vivre avec cela mais je vous remercie car je vois qu'on peut vivre avec et avoir quand meme une belle vie. Je vous remercie et je vous souhaite tout plein de belle chose pour la suite.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-Pier Bois",
+  "is_still_participant": false,
+  "thread_path": "inbox/mariepierbois_2280205762304207",
+  "magic_words": [
+    
+  ]
+}

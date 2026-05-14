@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Karina Mathieu"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1488416802479,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Karina Mathieu",
+      "timestamp_ms": 1488416801516,
+      "content": "Salut j'ai lue ton livre et j'ai capoter!! Tout sque ta v\u00c3\u00a9cu c'est fou:oo ta r\u00c3\u00a9ussi \u00c3\u00a0 surmonter tout ces obstacle et de tenir ton boute peu importe squier arriver jte felicite et t'\u00c3\u00a9cris vraiment bien on rentre direct dans ton parcours quand qu'on le lis tu as beaucoup de potentiel continue d'\u00c3\u00a9crire:) jte souhaite une belle vie car tu en a vraiment de besoin avec tout ce que tu as v\u00c3\u00a9cue bonne soir\u00c3\u00a9e:)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Karina Mathieu",
+  "is_still_participant": false,
+  "thread_path": "inbox/karinamathieu_1377067435687701",
+  "magic_words": [
+    
+  ]
+}

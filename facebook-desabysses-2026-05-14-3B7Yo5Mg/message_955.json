@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Maggie Pageau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1611993699172,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Maggie Pageau",
+      "timestamp_ms": 1611993698807,
+      "content": "Salut :)\n\nJe voulais juste te mentionner que je viens de d\u00c3\u00a9vorer ton autobiographie.\nJ'ai trouv\u00c3\u00a9 que tu parvenais \u00c3\u00a0 mettre des mots francs et que tu as tellement bien expliqu\u00c3\u00a9 ton histoire, \u00c3\u00a7a aide vraiment \u00c3\u00a0 comprendre le ph\u00c3\u00a9nom\u00c3\u00a8ne de l'exploitation sexuelle. J'ai un dipl\u00c3\u00b4me en sexologie et j'ai un \u00c5\u0093il sur l'organisme P.I.A.M.P. depuis un moment et j'envisageais de m'y impliquer et ton livre vient de me donner le petit bout de motivation manquant :) \n\nmerci de nous partager ton histoire et je suis certaine que ton t\u00c3\u00a9moignage a un impact sur beaucoup de gens xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Maggie Pageau",
+  "is_still_participant": false,
+  "thread_path": "inbox/maggiepageau_3985184921500089",
+  "magic_words": [
+    
+  ]
+}

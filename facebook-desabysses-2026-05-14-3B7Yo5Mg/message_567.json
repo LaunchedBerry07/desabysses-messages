@@ -1,0 +1,58 @@
+{
+  "participants": [
+    {
+      "name": "\u00c3\u0089milie Caron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00c3\u0089milie Caron",
+      "timestamp_ms": 1457038104420,
+      "content": "Regarde!! C'est dans la revue cool!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1457038099514,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00c3\u0089milie Caron",
+      "timestamp_ms": 1457038095901,
+      "photos": [
+        {
+          "uri": "this_profile's_activity_across_facebook/messages/inbox/emiliecaron_972049742876838/photos/989352481146564.jpg",
+          "creation_timestamp": 1457038094
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455314847393,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00c3\u0089milie Caron",
+      "timestamp_ms": 1455314846898,
+      "content": "Allo Arielle! Je sais pas si tu te souvien, mais tu m'avais dit que tu vienderais \u00c3\u00a0 Qu\u00c3\u00a9bec bient\u00c3\u00b4t! Au salon du livre, mais c'est quel date? Merci :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00c3\u0089milie Caron",
+  "is_still_participant": false,
+  "thread_path": "inbox/emiliecaron_972049742876838",
+  "magic_words": [
+    
+  ]
+}

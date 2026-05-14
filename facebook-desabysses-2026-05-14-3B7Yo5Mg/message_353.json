@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Catherine Boulay"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1509573260110,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Catherine Boulay",
+      "timestamp_ms": 1509573259745,
+      "content": "Bonjour Arielle, je me permet de m'adresser \u00c3\u00a0 toi avec familiarit\u00c3\u00a9 car, venant de terminer de lire ton livre, je me sens pr\u00c3\u00a8s de toi, sans vraiment te conna\u00c3\u00aetre au fond. Ton histoire m'a beaucoup touch\u00c3\u00a9, perturb\u00c3\u00a9. Je me suis parfois reconnue jeune adolescente qui ne se sentais pas bien dans le nid familiale, bien que je n'ai pas mis v\u00c3\u00a9cu d'histoire d'horreur semblable. Je voulais simplement te dire que tout le long de ma lecture j'avais une pens\u00c3\u00a9e pour toi, je n'arrive pas \u00c3\u00a0 croire que tu as su passer \u00c3\u00a0 travers tant d'\u00c3\u00a9preuve. F\u00c3\u00a9licitations, bravo pour ton courage. Je te souhaite tout le bonheur possible.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Catherine Boulay",
+  "is_still_participant": false,
+  "thread_path": "inbox/catherineboulay_10155716919020833",
+  "magic_words": [
+    
+  ]
+}

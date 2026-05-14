@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jocelyn Trudel"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446410592258,
+      "content": "Vous pourrez conserver le livre et lui faire lire plus tard :) De plus, il y a une annexe compl\u00c3\u00a8te sur les ressources et organises pouvant venir en aide aux jeunes et aux parents! Merci de votre soutien!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jocelyn Trudel",
+      "timestamp_ms": 1446401985974,
+      "content": "Bonjour Arielle, je ne savais pas qui tu \u00c3\u00a9tais jusqu'\u00c3\u00a0 ce matin, en fouinant sur le site du Journal de Montr\u00c3\u00a9al ou j'ai lu l'article de Marie Poupart portant sur le trafic humain. J'ai \u00c3\u00a9t\u00c3\u00a9 bouleverser par ton t\u00c3\u00a9moignage et je te trouve des plus courageuse! je savais que le monde \u00c3\u00a9tais fou, mais toi, tu l'a d\u00c3\u00a9nonc\u00c3\u00a9 au grand jour, je te dit bravo! j'ai juste un enfant et c'est une fille, maintenant \u00c3\u00a2g\u00c3\u00a9e de 5 ans. Comme papa, il serait insupportable pour moi de la voir dans le malheur, je n'ai pas encore ton livre, je vais aller l'acheter pour t'encourager. J'ai \u00c3\u00a9galement visionn\u00c3\u00a9 la vid\u00c3\u00a9o de ton entrevue avec Gino Chouinard datant du 29 septembre dernier. Voila, bonne continuit\u00c3\u00a9 et bonne journ\u00c3\u00a9e! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jocelyn Trudel",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/jocelyntrudel_10206924220757530",
+  "magic_words": [
+    
+  ]
+}

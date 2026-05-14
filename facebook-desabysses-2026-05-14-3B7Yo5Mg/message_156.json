@@ -1,0 +1,36 @@
+{
+  "participants": [
+    {
+      "name": "Claudia Lavigueur"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449455385743,
+      "content": "Merci! C'est not\u00c3\u00a9!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Claudia Lavigueur",
+      "timestamp_ms": 1447397682684,
+      "content": "Bonjour Arielle, pour faire suite \u00c3\u00a0 ton message d'int\u00c3\u00a9r\u00c3\u00aat g\u00c3\u00a9n\u00c3\u00a9ral, pour les victimes d'agressions sexuelles et d'exploitations sexuelles, il existe les CALACS (Centre d'Aide et de Lutte contre les Agressions \u00c3\u00a0 Caract\u00c3\u00a8re Sexuel) un peu partout au Qu\u00c3\u00a9bec. Sur le site internet du regroupement des CALACS tu pourras trouver les liens pour tous les CALACS et ressources en agression sexuelle au Qu\u00c3\u00a9bec : www.rqcalacs.qc.ca !",
+      "share": {
+        "link": "http://www.rqcalacs.qc.ca/",
+        "share_text": "Centres d'aide et de lutte contre les agressions \u00c3\u00a0 caract\u00c3\u00a8re sexuel et la violence faite aux femmes. Trouvez le centre d'aide le plus proche de vous !"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Claudia Lavigueur",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/claudialavigueur_10156202585520092",
+  "magic_words": [
+    
+  ]
+}

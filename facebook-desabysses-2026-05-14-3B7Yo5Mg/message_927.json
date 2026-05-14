@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Lee Ann Duval"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Lee Ann Duval",
+      "timestamp_ms": 1453662510748,
+      "content": "salut, ou je pourrais trouvee ton livre?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Lee Ann Duval",
+  "is_still_participant": false,
+  "thread_path": "inbox/leeannduval_1041742155884227",
+  "magic_words": [
+    
+  ]
+}

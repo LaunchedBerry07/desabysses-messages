@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "M\u00c3\u00a9lanie Sauvageau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "M\u00c3\u00a9lanie Sauvageau",
+      "timestamp_ms": 1540526651120,
+      "content": "D'accord j'ai h\u00c3\u00a2te d'avoir de tes nouvelles. Et de pouvoir te poser tout mesquestions",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1540525437627,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9lanie Sauvageau",
+      "timestamp_ms": 1540525437306,
+      "content": "Salut arielle , jai ador\u00c3\u00a9 lire ton livre, Je me pr\u00c3\u00a9sente M\u00c3\u00a9lanie sauvageau. Est ce vraiment toi qui a v\u00c3\u00a9cu tout \u00c3\u00a7a ? D\u00c3\u00a9sol\u00c3\u00a9 detre indiscrete et j'ai h\u00c3\u00a2te d'avoir ta r\u00c3\u00a9ponses",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "M\u00c3\u00a9lanie Sauvageau",
+  "is_still_participant": false,
+  "thread_path": "inbox/melaniesauvageau_541942432896081",
+  "magic_words": [
+    
+  ]
+}

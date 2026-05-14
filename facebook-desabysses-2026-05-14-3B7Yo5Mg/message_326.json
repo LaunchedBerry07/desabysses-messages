@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "name": "Guy-Laine Joannette"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1447342342380,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/227878347358915.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Guy-Laine Joannette",
+      "timestamp_ms": 1447327042126,
+      "content": "http://www.lacles.org",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Guy-Laine Joannette",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/guylainejoannette_10156378961715438",
+  "magic_words": [
+    
+  ]
+}

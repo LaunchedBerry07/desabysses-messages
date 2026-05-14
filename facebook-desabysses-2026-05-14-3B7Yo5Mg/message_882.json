@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Karyne Robillard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1665710711185,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Karyne Robillard",
+      "timestamp_ms": 1665710710828,
+      "content": "Bonsoir Arielle, je viens te terminer ton livre et m\u00c3\u00aame si je n\u00e2\u0080\u0099ai pas du tout une histoire comme la tienne, je tiens \u00c3\u00a0 te remercier. Tu ouvres les yeux sur ce que l\u00e2\u0080\u0099on refuse de penser imaginable. Tu es une force incroyable d\u00e2\u0080\u0099avoir surv\u00c3\u00a9cu et surtout de partager ton histoire. Tu es courageuse. On a tous des d\u00c3\u00a9mons int\u00c3\u00a9rieurs. Merci tout simplement de nous ouvrir les yeux et de nous partager ton histoire difficile et en m\u00c3\u00aame temps empreinte de courage. Tu es une vraie belle personne, tu as du v\u00c3\u00a9cu et ton v\u00c3\u00a9cu t\u00e2\u0080\u0099as montr\u00c3\u00a9 des forces que tu n\u00e2\u0080\u0099aurais pu imaginer possible xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Karyne Robillard",
+  "is_still_participant": false,
+  "thread_path": "inbox/karynerobillard_10227508566730974",
+  "magic_words": [
+    
+  ]
+}

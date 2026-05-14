@@ -1,0 +1,95 @@
+{
+  "participants": [
+    {
+      "name": "Benoit Sng"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Benoit Sng",
+      "timestamp_ms": 1463520347595,
+      "content": "vous \u00c3\u00aates vraiment courageuse. j'esp\u00c3\u00a8re que votre vie se porte comme il le faut a pr\u00c3\u00a9sent. m\u00c3\u00aame si je sais qu'il restera toujours des s\u00c3\u00a9quelles malheureusement",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463520265800,
+      "content": "Malheureusement, c'est bien mon histoire... comme celle de plusieurs autres jeunes filles canadiennes... C'est une assez grande probl\u00c3\u00a9matique ici.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Benoit Sng",
+      "timestamp_ms": 1463519627123,
+      "content": "si c'est bien votre histoire que vous racontez je vous admire",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463518947729,
+      "content": "http://www.pressesdelacite.com/livre/documents/14-ans-et-portee-disparue-arielle-desabysses",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463518917371,
+      "content": "Pour le moment, il n'est pas encore disponible en France. Vous pouvez attendre que les Presses de la Cit\u00c3\u00a9 le sortent en librairie en ao\u00c3\u00bbt ou le commander du Canada.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463518832749,
+      "content": "D\u00c3\u00a9sol\u00c3\u00a9e! Vous avez \"rencontr\u00c3\u00a9\" mon message automatique :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Benoit Sng",
+      "timestamp_ms": 1462610688406,
+      "content": "je voulais savoir o\u00c3\u00b9 je pourrai trouver ton livre \u00c3\u00a0 Paris :/",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1462610654212,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Benoit Sng",
+      "timestamp_ms": 1462610653806,
+      "content": "bonjour !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Benoit Sng",
+      "timestamp_ms": 1446500408478,
+      "content": "J'esp\u00c3\u00a8re qu'un jour ses \" mauvaises personnes \" n'existera plus dans ce monde ...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Benoit Sng",
+      "timestamp_ms": 1446500212960,
+      "content": "J'aime beaucoup ton histoire . Tu es une fille courageuse. J'esp\u00c3\u00a8re que ta vie ce porte plus ou moin bien maintenant ! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Benoit Sng",
+  "is_still_participant": false,
+  "thread_path": "inbox/benoitsng_10206638061462006",
+  "magic_words": [
+    
+  ]
+}

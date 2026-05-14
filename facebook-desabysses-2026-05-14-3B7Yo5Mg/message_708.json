@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Francis Bernier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Francis Bernier",
+      "timestamp_ms": 1446519714268,
+      "content": "Ch\u00c3\u00a8re Arielle (peu importe ton nom, \u00c3\u00a7a n'est pas important), \u00c3\u00a7a me l\u00c3\u00a8ve le coeur de voir les commentaires des personnes sceptiques... Je veux seulement te souhaiter de r\u00c3\u00a9ussir ta gu\u00c3\u00a9rison et te f\u00c3\u00a9liciter de raconter ton histoire au grand jour. Je te souhaite sinc\u00c3\u00a8rement te trouver l'amour et la paix. Bon courage et longue vie heureuse \u00c3\u00a0 toi. Francis Bernier.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Francis Bernier",
+  "is_still_participant": false,
+  "thread_path": "inbox/francisbernier_10153728574284824",
+  "magic_words": [
+    
+  ]
+}

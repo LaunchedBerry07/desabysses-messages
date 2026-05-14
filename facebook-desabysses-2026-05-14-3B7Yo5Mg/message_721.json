@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Fred Gamache"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Fred Gamache",
+      "timestamp_ms": 1446583323113,
+      "content": "Un simple bonjour. Merci de partage cette histoire, la tienne. merci d'\u00c3\u00aatre qui tu es. J'esp\u00c3\u00a8re qu'aujourd'hui, malgr\u00c3\u00a9 les blessures, malgr\u00c3\u00a9 les cauchemars, malgr\u00c3\u00a9 tout, tu r\u00c3\u00a9ussis \u00c3\u00a0 te retrouver un peu. Je te partage quelques choses que j'ai publi\u00c3\u00a9 derni\u00c3\u00a8rement, apr\u00c3\u00a8s l'avoir lu. Je sais que garder le sourire est difficile, qu'il fait gris parfois, et plus souvent \u00c3\u00a0 ton tour, mais quelques part, il fait soleil, et c'est l\u00c3\u00a0 qu'on va. https://www.facebook.com/notes/fr%C3%A9d%C3%A9ric-gamache/lettre-dalbert-einstein-%C3%A0-sa-fille/10153565867655659",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fred Gamache",
+  "is_still_participant": false,
+  "thread_path": "inbox/fredgamache_1259367464089485",
+  "magic_words": [
+    
+  ]
+}

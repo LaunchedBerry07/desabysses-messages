@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Danielle B\u00c3\u00a9dard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456612132335,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Danielle B\u00c3\u00a9dard",
+      "timestamp_ms": 1456612131704,
+      "content": "Bonjour,  Je viens de voir votre entrevue \u00c3\u00a0 Deux hommes en or.  Chapeau jeune demoiselle.  Quel courage vous avez.  Soyez bonne pour vous car vous avez v\u00c3\u00a9cu beaucoup trop de drames pour votre jeune \u00c3\u00a2ge.  Je vous fais un \u00c3\u00a9norme calin xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Danielle B\u00c3\u00a9dard",
+  "is_still_participant": false,
+  "thread_path": "inbox/daniellebedard_1100878133265843",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "participants": [
+    {
+      "name": "Karina Lepage"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Karina Lepage",
+      "timestamp_ms": 1489068645424,
+      "content": "Ok merci beaucoup je vous recontacterai si n\u00c3\u00a9cessaire! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1489067634070,
+      "content": "Merci beaucoup pour ton soutien et tes gentils mots!!! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1489067606846,
+      "content": "Envoie-moi un courriel \u00c3\u00a0 l'adresse ci-dessus avec un peu plus de d\u00c3\u00a9tails sur tes attentes envers ma collaboration.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1489067453942,
+      "content": "Bon matin Karina!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1489028483725,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Karina Lepage",
+      "timestamp_ms": 1489028482431,
+      "content": "Bonsoir :) je suis une \u00c3\u00a9tudiante en sciences humaines au c\u00c3\u00a9gep de Granby, et dans le cadre de mon cours D'Int\u00c3\u00a9gration des Acquis en Sciences Humaines, je b\u00c3\u00a2tis une recherche en ce qui concerne la traite d'\u00c3\u00aatres humains au Qu\u00c3\u00a9bec. Ce ph\u00c3\u00a9nom\u00c3\u00a8ne est tr\u00c3\u00a8s peu discut\u00c3\u00a9 ici mais est bien connu partout ailleurs, et c'est notamment gr\u00c3\u00a2ce \u00c3\u00a0 vous qu'il commence \u00c3\u00a0 \u00c3\u00aatre pris en consid\u00c3\u00a9ration ici. De ce fait, pour les biens de ma recherche, je voulais savoir si vous \u00c3\u00a9tiez int\u00c3\u00a9ress\u00c3\u00a9e \u00c3\u00a0 collaborer. Rien n'est d\u00c3\u00a9fini encore, mais je serais int\u00c3\u00a9ress\u00c3\u00a9e si jamais votre aide pourrait m'\u00c3\u00aatre utile pour la r\u00c3\u00a9alisation de ce projet. Merci et je vous l\u00c3\u00a8ve mon chapeau. J'ai lu votre roman et vous m\u00c3\u00a9ritez le plus grand respect. En esp\u00c3\u00a9rant de vos nouvelles, merci au revoir!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Karina Lepage",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/karinalepage_423144188028855",
+  "magic_words": [
+    
+  ]
+}

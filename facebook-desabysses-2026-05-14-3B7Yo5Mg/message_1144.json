@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Perron Annick"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1520128757448,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Perron Annick",
+      "timestamp_ms": 1520128757064,
+      "content": "Bonsoir \nJe suis boulevers\u00c3\u00a9e.  J\u00e2\u0080\u0099ai d\u00c3\u00a9vor\u00c3\u00a9 votre livre... achet\u00c3\u00a9 ce matin et je viens de le terminer. Je m\u00e2\u0080\u0099imagine difficilement se sortir d\u00e2\u0080\u0099un tel enfer. Vous avez beaucoup de courage et de r\u00c3\u00a9silience. \n\nJe vais offrir votre roman \u00c3\u00a0 tout les gens de mon entourage ayant des enfants en \u00c3\u00a2ge de vous lire. \n\nBonne soir\u00c3\u00a9e \u00f0\u009f\u008c\u00b7",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Perron Annick",
+  "is_still_participant": false,
+  "thread_path": "inbox/perronannick_10156205839927328",
+  "magic_words": [
+    
+  ]
+}

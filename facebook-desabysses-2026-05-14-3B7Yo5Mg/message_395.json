@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Charles Roberge"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Charles Roberge",
+      "timestamp_ms": 1453391985113,
+      "content": "T'es une jeune femme g\u00c3\u00a9niale et inspirante",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Charles Roberge",
+      "timestamp_ms": 1453385643602,
+      "content": "Je te remercie en leur nom",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Charles Roberge",
+      "timestamp_ms": 1453385637821,
+      "content": "C'est g\u00c3\u00a9nial tout ce que tu fait pour ces jeunes femmes",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Charles Roberge",
+      "timestamp_ms": 1453385621146,
+      "content": "J'ai lu ton livre et je t'ai vu ce matin \u00c3\u00a0 la t\u00c3\u00a9l\u00c3\u00a9",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Charles Roberge",
+  "is_still_participant": false,
+  "thread_path": "inbox/charlesroberge_211446562536570",
+  "magic_words": [
+    
+  ]
+}

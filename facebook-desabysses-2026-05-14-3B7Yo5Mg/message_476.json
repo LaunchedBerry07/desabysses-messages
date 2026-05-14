@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Marjolaine Laurin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449455667297,
+      "content": "Merci beaucoup, Marjolaine, pour vos beaux mots et votre soutien! \u00c3\u0087a fait r\u00c3\u00a9ellement chaud au coeur!!! Prenez bien soin de vous et de votre petite famille! La vie est si courte et fragile... :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marjolaine Laurin",
+      "timestamp_ms": 1447347301611,
+      "content": "J'ai toujours pens\u00c3\u00a9 que ca n'arrivait qu'ailleurs, en m\u00c3\u00aame temps j'\u00c3\u00a9tais tr\u00c3\u00a8s consciente de la pr\u00c3\u00a9sence des gangs de rue dans mon quartier d'antan... Je dis d'antan car moi j'ai quitt\u00c3\u00a9 Mtl-Nord pour cette banlieue qui t'as jug\u00c3\u00a9e et qui ne t'as pas \u00c3\u00a9pargn\u00c3\u00a9e a ton retour, probablement que mon fils fr\u00c3\u00a9quentera la m\u00c3\u00aame \u00c3\u00a9cole secondaire que t'as fr\u00c3\u00a9quent\u00c3\u00a9, bref c'est quand j'ai vu le nom des rues sur la couverture de ton livre que j'ai r\u00c3\u00a9alis\u00c3\u00a9 que ca se passait ici pour vrai, l\u00c3\u00a0 o\u00c3\u00b9 j'ai grandit... Bref t'es forte de t'en \u00c3\u00aatre sortie et bravo pour ta nouvelle vie",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marjolaine Laurin",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/marjolainelaurin_10208303373686103",
+  "magic_words": [
+    
+  ]
+}

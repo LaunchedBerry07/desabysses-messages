@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Val\u00c3\u00a9rie Bouffard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1580003636176,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Val\u00c3\u00a9rie Bouffard",
+      "timestamp_ms": 1580003635457,
+      "content": "Ce n\u00e2\u0080\u0099est pas mon genre d\u00e2\u0080\u0099\u00c3\u00a9crire \u00c3\u00a0 des personnes inconnues mais WOOOW! J\u00e2\u0080\u0099ai termin\u00c3\u00a9 de lire ton livre en 2 jours tellement l\u00e2\u0080\u0099envie d\u00e2\u0080\u0099en savoir plus me rongeait. Je me pose tellement de questions sur ce qui est arriv\u00c3\u00a9 au personnes qui ont crois\u00c3\u00a9 ton chemin; que devient la petite \u00e2\u0080\u009cMelissa\u00e2\u0080\u009d et les autres filles dans la cave; que se passe t\u00e2\u0080\u0099il r\u00c3\u00a9ellement dans ma ville. Merci d\u00e2\u0080\u0099avoir su mettre des mots sur ce que plusieurs jeunes filles, femmes, hommes, comme toi ont subi et qu\u00e2\u0080\u0099il ne sont pas capable d\u00e2\u0080\u0099ext\u00c3\u00a9rioriser leur v\u00c3\u00a9cu encore. Toute mes f\u00c3\u00a9licitations \u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Val\u00c3\u00a9rie Bouffard",
+  "is_still_participant": false,
+  "thread_path": "inbox/valeriebouffard_10157857965117381",
+  "magic_words": [
+    
+  ]
+}

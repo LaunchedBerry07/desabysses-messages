@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Eric Faucher"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Eric Faucher",
+      "timestamp_ms": 1446516744243,
+      "content": "Bonjour Arrielle,\r\nJ'aimerais prendre quelque minute de votre temps pour vous f\u00c3\u00a9liciter d'avoir \u00c3\u00a9crie votre livre . Je ne l'ai pas lu , je viens de lire une article sur vous et votre livre . Vous pouvez \u00c3\u00aatre s\u00c3\u00bbr que je vais m'obliger \u00c3\u00a0 le lire . Probablement avec beaucoup de difficult\u00c3\u00a9,J'ai tellement honte d'\u00c3\u00aatre un homme quand je lis ce genre d'article. Je suis p\u00c3\u00a8re de deux filles et j'ai de la difficult\u00c3\u00a9 \u00c3\u00a0 croire ce que je viens de lire. Vous dites que vous culpabilisez avec le fait que vous ayez pas r\u00c3\u00a9ussi \u00c3\u00a0 sauver la petite fille de onze ans . J'ai moi m\u00c3\u00aame une fille de cette \u00c3\u00a2ge et croyez moi je m'aurais agenouill\u00c3\u00a9s devant vous pour vous remercier d'avoir au moins essay\u00c3\u00a9! Vous n'avez rien \u00c3\u00a0 vous reprocher , vous \u00c3\u00a9tiez quand m\u00c3\u00aame une enfant vous aussi . Je vous souhaite qu'un jour les cicatrices profondes que vous portez disparaisses peu \u00c3\u00a0 peu . Vous \u00c3\u00aates pas seulement une survivante mais aussi une battante et une gagnante. Vous avez toute mon admiration.\r\n\r\nEric Faucher",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Eric Faucher",
+  "is_still_participant": false,
+  "thread_path": "inbox/ericfaucher_1629670860630913",
+  "magic_words": [
+    
+  ]
+}

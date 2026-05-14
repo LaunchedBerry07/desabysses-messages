@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Laurence Imbeault"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Laurence Imbeault",
+      "timestamp_ms": 1491865931881,
+      "content": "En attendant ta reponse j'aimerai seulement te dire que ton livre m'illustre seulement un mot: Wow!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1491865802391,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Laurence Imbeault",
+      "timestamp_ms": 1491865801671,
+      "content": "bonjour, je fais une presentation orale, sur ton roman, qui ma vraiment accroch\u00c3\u00a9 tout au long de ma lecture, j'aimerai savoir ( si jamais tu repond a ce message) ques qui ta pouss\u00c3\u00a9 a ecrire ce livre inspire de fait vecu:)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Laurence Imbeault",
+  "is_still_participant": false,
+  "thread_path": "inbox/laurenceimbeault_1386845924712316",
+  "magic_words": [
+    
+  ]
+}

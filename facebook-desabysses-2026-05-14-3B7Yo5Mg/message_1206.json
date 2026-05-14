@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Sois Toi M\u00c3\u00aame"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sois Toi M\u00c3\u00aame",
+      "timestamp_ms": 1523199111856,
+      "content": "Okay merci beaucoup.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1523198922113,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sois Toi M\u00c3\u00aame",
+      "timestamp_ms": 1523198921697,
+      "content": "It is true,  you don't know me,  You have perfectly reason \nI'm a student and I'm a beginner in English learning then, \nI just send you the friend request because I want someone who can help me to grow up \u00f0\u009f\u0091\u0086 my English \u00f0\u009f\u0087\u00ac\u00f0\u009f\u0087\u00a7 learning trough the discussion.  \n\nI beg you  \u00f0\u009f\u0099\u008f \u00f0\u009f\u0099\u008f \nCan you  give this luck??",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sois Toi M\u00c3\u00aame",
+  "is_still_participant": false,
+  "thread_path": "inbox/soistoimeme_195703524541981",
+  "magic_words": [
+    
+  ]
+}

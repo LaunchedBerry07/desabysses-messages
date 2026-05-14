@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446474445999,
+      "content": "Coucou, je t'encourage si ta besoin de soutient  je suis la . et les cons qui t'embete ne les reponds pas ... car plus tu les reponds, plus ils vont tecrires. Ignore juste leurs messages .",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_1118074744893087",
+  "magic_words": [
+    
+  ]
+}

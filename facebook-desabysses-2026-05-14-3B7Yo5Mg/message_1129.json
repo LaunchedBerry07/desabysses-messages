@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Pascale Digg"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Pascale Digg",
+      "timestamp_ms": 1446583968688,
+      "content": "Je suis parent d'enfants abuser et je comprends parfaitement ta situation je n'ai pas lu ton livre mais j'ai lu le r\u00c3\u00a9sum\u00c3\u00a9 que tu as fait et  je te trouve tres courageuse de le partager car les enfants abuser reste avec des s\u00c3\u00a9quelles et crois moi je sais ce que tu vie.. Bonne chance a toi  je t'envoie plein onde positif.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pascale Digg",
+      "timestamp_ms": 1446583786191,
+      "content": "Bonjour Arielle,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Pascale Digg",
+  "is_still_participant": false,
+  "thread_path": "inbox/pascaledigg_1215137961835665",
+  "magic_words": [
+    
+  ]
+}

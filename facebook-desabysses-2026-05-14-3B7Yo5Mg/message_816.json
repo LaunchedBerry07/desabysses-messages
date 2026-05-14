@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jessie Lefebvre"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1519935667490,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jessie Lefebvre",
+      "timestamp_ms": 1519935667050,
+      "content": "Jai lue ton livre et Wow sa ma donner des frisson dans le dos...jai 28 ans et au secondaire y ses asser des choses dans ma tete mais jai pas ete a se stade lah mais ton histoire ma boulverser...jespere juste que mon feere se 17 ans et ma soeur de 15 ans ira pas jusqua lah",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jessie Lefebvre",
+  "is_still_participant": false,
+  "thread_path": "inbox/jessielefebvre_10156639126335656",
+  "magic_words": [
+    
+  ]
+}

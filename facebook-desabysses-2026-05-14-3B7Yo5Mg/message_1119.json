@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Olie Lacasse"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1468602304069,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Olie Lacasse",
+      "timestamp_ms": 1468602303316,
+      "content": "Bonjour Arielle ! Je viens tout juste de terminer la lecture de ton livre & je suis boulvers\u00c3\u00a9 et \u00c3\u00a0 la fois soulag\u00c3\u00a9 de voir qu'enfin des personnes pourront comprendre la r\u00c3\u00a9alit\u00c3\u00a9 de nos jours. Je suis intervenante dans un centre de r\u00c3\u00a9adaptation de la Maurice et du centre du Qu\u00c3\u00a9bec et je vais conseiller ton livre \u00c3\u00a0 beaucoup de nos jeunes filles. Merci pour avoir pris le courage de nous raconter ton histoire si touchante \u00e2\u009d\u00a4\u00ef\u00b8\u008f cela m'aidera grandement \u00c3\u00a0 comprendre plusieurs jeunes dans le cadre de mon travail! Fais nous signe si jamais tu veux te lancer dans les conf\u00c3\u00a9rences \u00e2\u0098\u00ba\u00ef\u00b8\u008f ce serait g\u00c3\u00a9nial !!!! Sur ce, continue de bien prendre soin de toi et de vivre dans le bonheur !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Olie Lacasse",
+  "is_still_participant": false,
+  "thread_path": "inbox/olielacasse_10209006331850955",
+  "magic_words": [
+    
+  ]
+}

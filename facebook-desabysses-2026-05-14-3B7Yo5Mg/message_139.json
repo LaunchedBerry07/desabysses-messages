@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Alekse Odette"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1507940263706,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alekse Odette",
+      "timestamp_ms": 1507940262661,
+      "content": "Bonjour Arielle. \nVotre biographie, je l'ai ador\u00c3\u00a9e. Mon professeur m'a conseill\u00c3\u00a9e de lire ce livre et elle avait raison. Je voulais juste vous \u00c3\u00a9crire un petit mot, pour vous dire \u00c3\u00a0 quel point que vous \u00c3\u00aates une femme incroyable, forte, rayonnante et vous avez tout mon respect pour ce que vous avez v\u00c3\u00a9cue. Je vous l\u00c3\u00a8ve mon chapeau pour avoir eu l'audace d'avoir partager une partie de votre vie avec nous! Sur ce, je ne croie pas d'avoir de r\u00c3\u00a9ponse, mais je voulais juste vous \u00c3\u00a9crire une petit quelque chose apr\u00c3\u00a8s avoir lu votre livre que je ne voie plus le monde qui vivent en difficult\u00c3\u00a9 dans les rues, de la m\u00c3\u00aame fa\u00c3\u00a7on qu'au paravant.\nAlexandra",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Alekse Odette",
+  "is_still_participant": false,
+  "thread_path": "inbox/alekseodette_714128922113165",
+  "magic_words": [
+    
+  ]
+}

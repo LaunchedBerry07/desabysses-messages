@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Momo Brou"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464358431382,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Momo Brou",
+      "timestamp_ms": 1464358430605,
+      "content": "Bonjour Arielle, \n\nSuite \u00c3\u00a0 la lecture du livre, que j'ai en passant d\u00c3\u00a9vor\u00c3\u00a9 en une seule journ\u00c3\u00a9e, j'aimerais savoir s'il y aura une version cin\u00c3\u00a9matographique du livre. J'ai vu une petite annonce pour le concours d'une web s\u00c3\u00a9rie mais je me demandais si c'\u00c3\u00a9tait plus concret aujourd'hui. Je meurs d'envie de faire lire le livre \u00c3\u00a0 tout mon entourage et aux jeunes surtout avec qui je travaille, mais ce n'est pas tout le monde qui aime lire. M\u00c3\u00aame moi, c'est la toute premi\u00c3\u00a8re fois que je termine un livre en ci peu de temps. D'habitude, je lis 1,2 ou 3 chapitre quand je suis courageuse et le livre s\u00c3\u00a8che sur ma table de chevet mais pas le tient! Et depuis que je l'ai termin\u00c3\u00a9 je suis en qu\u00c3\u00aate d'un autre livre que je pourrais d\u00c3\u00a9vorer, verser une larme ou m\u00c3\u00aame rire comme je l'ai fait avec 14 ans et port\u00c3\u00a9 disparu. Je croyais que je n'\u00c3\u00a9tais juste pas \"quelqu'un qui lisait des livres\" finalement, je me suis grandement tromp\u00c3\u00a9 \u00f3\u00be\u008d\u0087 merci de m'avoir fait vivre ce moment. Et bon bref pour une question c'\u00c3\u00a9tait long mais c'\u00c3\u00a9tait aussi plus fort que moi. Je vais presque me partir une conf\u00c3\u00a9rence pour mes ami(e)s tellement je veux qu'ils sachent ton histoire hahaha !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Momo Brou",
+  "is_still_participant": false,
+  "thread_path": "inbox/momobrou_10154279050694047",
+  "magic_words": [
+    
+  ]
+}

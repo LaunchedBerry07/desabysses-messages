@@ -1,0 +1,44 @@
+{
+  "participants": [
+    {
+      "name": "Marie-Eve Cyr"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Marie-Eve Cyr",
+      "timestamp_ms": 1445560774218,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1445556594266,
+      "content": "Bonsoir Marie-Emma! Oui, je devrais sans doute faire des conf\u00c3\u00a9rences sous peu! Je suis cens\u00c3\u00a9e en discuter plus s\u00c3\u00a9rieusement d\u00c3\u00a8s que la promotion de mon livre sera termin\u00c3\u00a9e! Je vous tiens au courant? Merci beaucoup de votre soutien!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-Eve Cyr",
+      "timestamp_ms": 1444956217620,
+      "content": "Bonjour, je n'ai pas encore lu ton livre, mais je travaille au centre jeunesse de Laval et j'ai fais la demande pour que celui-ci soit command\u00c3\u00a9. Nous devrions le recevoir sous peu. Je t\u00c3\u00a2te le terrain comme \u00c3\u00a7a, mais ne me questionnais si tu pourrais \u00c3\u00aatre disponible pour des conf\u00c3\u00a9rences. Merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-Eve Cyr",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/marieevecyr_10153005583255378",
+  "magic_words": [
+    
+  ]
+}

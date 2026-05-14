@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Dom Dom"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Dom Dom",
+      "timestamp_ms": 1453479365955,
+      "content": "Bonne chance et chapeau , je vais livre ton livre le plus rapidement possible ! Courage ;-)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dom Dom",
+  "is_still_participant": false,
+  "thread_path": "inbox/domdom_10207183400837846",
+  "magic_words": [
+    
+  ]
+}

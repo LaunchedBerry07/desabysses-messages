@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "M\u00c3\u00a9lissa Arseneault"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449454721546,
+      "content": "Merci beaucoup, M\u00c3\u00a9lissa, pour votre soutien!!!! C'est grandement appr\u00c3\u00a9ci\u00c3\u00a9! Prenez bien soin de vous et de vos proches :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9lissa Arseneault",
+      "timestamp_ms": 1447568583544,
+      "content": "Je viens de terminer ton livre et j'ai sincerement le coeur gros \u00c3\u00a0 lire ce que tu as pu vivre...bravo pour ton courage et je te souhaite que de belles ann\u00c3\u00a9es \u00c3\u00a0 venir!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "M\u00c3\u00a9lissa Arseneault",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/melissaarseneault_10156187531535612",
+  "magic_words": [
+    
+  ]
+}

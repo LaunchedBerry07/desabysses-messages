@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Gilles Gosselin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1519721529064,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Gilles Gosselin",
+      "timestamp_ms": 1519721528641,
+      "content": "Arielle,  une amie viens tout juste de me parler de ton histoire.  \u00c3\u0087a me tiens vraiment \u00c3\u00a0 coeur et j'aimerais aider \u00c3\u00a0 pr\u00c3\u00a9venir des situations comme la tienne.  Mon \u00c3\u00a9pouse Christiane et moi avons rencontr\u00c3\u00a9 notre d\u00c3\u00a9put\u00c3\u00a9 V\u00c3\u00a9ronique Tremblay derni\u00c3\u00a8rement et avons discut\u00c3\u00a9 pr\u00c3\u00a9cis\u00c3\u00a9ment de ce sujet et d'autres comme la violence conjugale etc.  Mme Tremblay devrait me contacter sous peu et nous allons nous r\u00c3\u00a9unir pour formuler un plan.  Je lui ai sugg\u00c3\u00a9r\u00c3\u00a9 quelques id\u00c3\u00a9es qu'elle va discuter avec ses coll\u00c3\u00a8gues.  Aussit\u00c3\u00b4t que j'ai de ses nouvelles je t'en fait part.                                                                     Gilles Gosselin                                                            Lac Delage, Cell: 418-803-8107",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Gilles Gosselin",
+  "is_still_participant": false,
+  "thread_path": "inbox/gillesgosselin_2041448189406150",
+  "magic_words": [
+    
+  ]
+}

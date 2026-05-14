@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Guylaine PL"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Guylaine PL",
+      "timestamp_ms": 1451449990508,
+      "content": "Bonjour, c'est la premi\u00c3\u00a8re fois que j'\u00c3\u00a9cris \u00c3\u00a0 une \u00c3\u00a9crivaine, mais je viens de lire votre roman et je suis boulevers\u00c3\u00a9e. Je voulais vous dire merci d'avoir partag\u00c3\u00a9 votre histoire. Je travaille avec des jeunes et je vais \u00c3\u00aatre plus attentive \u00c3\u00a0 leur d\u00c3\u00a9tresse. Je vous souhaite tout le bonheur du monde. Vous le m\u00c3\u00a9ritez\n Guylaine",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Guylaine PL",
+  "is_still_participant": false,
+  "thread_path": "inbox/guylainepl_10153875893521457",
+  "magic_words": [
+    
+  ]
+}

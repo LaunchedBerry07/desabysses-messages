@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Christine Lamarche"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1519934936731,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Christine Lamarche",
+      "timestamp_ms": 1519934936292,
+      "content": "Wow Arielle! Je viens de terminer la lecture de ton livre et je suis sans mot. Je n\u00e2\u0080\u0099ai pas lu un livre de A \u00c3\u00a0 Z depuis un moment. J\u00e2\u0080\u0099aime la lecture mais \u00c3\u00a7a m\u00e2\u0080\u0099endort... mais pas ton livre... Je l\u00e2\u0080\u0099ai d\u00c3\u00a9vor\u00c3\u00a9 et je suis sid\u00c3\u00a9r\u00c3\u00a9e! C\u00e2\u0080\u0099est tr\u00c3\u00a8s bien \u00c3\u00a9crit et je ne sais pas comment un \u00c3\u00aatre humain peut r\u00c3\u00a9sister \u00c3\u00a0 tant de violence? C\u00e2\u0080\u0099est difficile et facile \u00c3\u00a0 comprendre \u00c3\u00a0 la fois: l\u00e2\u0080\u0099instinct de survie! Je me suis reconnue en toi. Pas par ton v\u00c3\u00a9cu de fugueuse mais par ton v\u00c3\u00a9cu familial et ton p\u00c3\u00a8re contr\u00c3\u00b4lant et violent mais aussi par la description que tu fais de toi-m\u00c3\u00aame: une personne avec une forte personnalit\u00c3\u00a9, ent\u00c3\u00aat\u00c3\u00a9e, sensible, qui croit au prince charmant. Je retiens en particulier un passage qui me rejoint vraiment \u00c3\u00a0 la page 224: \u00c2\u00ab Mais je m\u00e2\u0080\u0099en fous, mon besoin d\u00e2\u0080\u0099aimer et d\u00e2\u0080\u0099\u00c3\u00aatre aim\u00c3\u00a9e est bien plus grand que ma peur d\u00e2\u0080\u0099avoir le coeur perc\u00c3\u00a9. \u00c2\u00bb Je salue ton courage ma belle! Tu es tr\u00c3\u00a8s inspirante. J\u00e2\u0080\u0099adorerais prendre un caf\u00c3\u00a9 avec toi et parler de la vie et de l\u00e2\u0080\u0099amour, philosopher... Prends soin de toi!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Christine Lamarche",
+  "is_still_participant": false,
+  "thread_path": "inbox/christinelamarche_10155759262786997",
+  "magic_words": [
+    
+  ]
+}

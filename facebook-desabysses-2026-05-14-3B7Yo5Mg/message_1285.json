@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Williams F. Baeta"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1517310868032,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Williams F. Baeta",
+      "timestamp_ms": 1517310867483,
+      "content": "Bonjour Arielle, je suis recherchiste \u00c3\u00a0 l\u00e2\u0080\u0099\u00c3\u00a9mission Le Qu\u00c3\u00a9bec Matin anim\u00c3\u00a9e par Julie Marcoux \u00c3\u00a0 LCN. Est-ce possible de parler avec vous ce matin en lien avec une sc\u00c3\u00a8ne de l\u00e2\u0080\u0099\u00c3\u00a9mission Fugueuse qui a suscit\u00c3\u00a9 beaucoup de r\u00c3\u00a9actions hier. Merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Williams F. Baeta",
+  "is_still_participant": false,
+  "thread_path": "inbox/williamsfbaeta_10160137693560413",
+  "magic_words": [
+    
+  ]
+}

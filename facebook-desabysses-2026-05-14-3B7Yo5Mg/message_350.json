@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Jean-Francois Boucher"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Jean-Francois Boucher",
+      "timestamp_ms": 1449032112967,
+      "content": "Les gens ont peur de ce qu ils ne comprennent pas et ils ne veulent pas voir les probl\u00c3\u00a8mes autour d eux",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449032020064,
+      "content": "Merci pour tes mots d'encouragement!\nEffectivement sa d\u00c3\u00a9range... mais que veux-tu, un jour les gens devrons s'ouvrir les yeux. :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jean-Francois Boucher",
+      "timestamp_ms": 1446441049663,
+      "content": "Bravo pour ton livre tu fais partie de mes Heros ....Continue de frapper ou sa d\u00c3\u00a9range.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jean-Francois Boucher",
+      "timestamp_ms": 1446440999943,
+      "content": "SAlut",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jean-Francois Boucher",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/jeanfrancoisboucher_10205650146748118",
+  "magic_words": [
+    
+  ]
+}

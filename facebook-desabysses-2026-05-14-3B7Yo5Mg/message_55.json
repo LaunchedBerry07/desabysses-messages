@@ -1,0 +1,51 @@
+{
+  "participants": [
+    {
+      "name": "Andr\u00c3\u00a9 Dontigny"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449433015346,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/126362044215259.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Andr\u00c3\u00a9 Dontigny",
+      "timestamp_ms": 1446464323034,
+      "content": "Mais de rien Arielle, rien de mieux que de rendre positif tout ce qui nous entoure et que l' on appr\u00c3\u00a9cie.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446411471915,
+      "content": "Awww merci beaucoup Andr\u00c3\u00a9! C'est tr\u00c3\u00a8s gentil! Merci de votre compassion et soutien!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Andr\u00c3\u00a9 Dontigny",
+      "timestamp_ms": 1446318459111,
+      "content": "Bonjour Arielle je viens tout juste de terminer votre livre.\n \u00c3\u0089tant une personne qui lis pas habituellement, j'ai d\u00c3\u00a9vorer votre histoire en 1 journ\u00c3\u00a9e et demi. Bravo pour la femme que vous \u00c3\u00aates devenue, et surtout d' avoir r\u00c3\u00a9aliser votre r\u00c3\u00aave.\nJe suis fi\u00c3\u00a8re de vous, regarder devant le meilleur vous attend.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Andr\u00c3\u00a9 Dontigny",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/andredontigny_10206254612498611",
+  "magic_words": [
+    
+  ]
+}

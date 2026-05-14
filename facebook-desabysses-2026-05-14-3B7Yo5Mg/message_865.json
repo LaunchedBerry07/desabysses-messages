@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Kaa SamDup"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464039326140,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kaa SamDup",
+      "timestamp_ms": 1464039325606,
+      "content": "Bonjour, \r\nhier soir, j'ai d\u00c3\u00a9but\u00c3\u00a9 ton livre et je n'ai pu m'emp\u00c3\u00aacher de le terminer. \r\nJe suis sans mot ... Ton histoire est si troublante et touchante. Moi qui habite en Gasp\u00c3\u00a9sie, un coin quand m\u00c3\u00aame assez tranquille, j'ai \u00c3\u00a9t\u00c3\u00a9 secou\u00c3\u00a9e de lire ton autobiographie. J'\u00c3\u00a9tais au courant de ce qui se passait au sein des gangs de rue mais pas \u00c3\u00a0 ce point l\u00c3\u00a0. Merci d'avoir partag\u00c3\u00a9 ton histoire .... Tu es une personne tr\u00c3\u00a8s courageuse et forte ...\r\nUn bel exemple pour certains jeunes .... Bravo !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kaa SamDup",
+  "is_still_participant": false,
+  "thread_path": "inbox/kaasamdup_10156911965220263",
+  "magic_words": [
+    
+  ]
+}

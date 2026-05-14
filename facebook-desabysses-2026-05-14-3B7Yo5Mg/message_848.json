@@ -1,0 +1,100 @@
+{
+  "participants": [
+    {
+      "name": "Journaliste Nathalie Vigneault Journaliste"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1454551894872,
+      "content": "Oui, je suis cens\u00c3\u00a9e en avoir une \u00c3\u00a0 l'Universit\u00c3\u00a9 Laval en avril, mais rien de confirm\u00c3\u00a9 encore. Sinon, je suis en train de m'associer avec deux organismes de bienfaisance pour justement donner des conf\u00c3\u00a9rences.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Journaliste Nathalie Vigneault Journaliste",
+      "timestamp_ms": 1454524573104,
+      "content": "Excellent, as-tu des projets de donner des conf\u00c3\u00a9rences sur le sujet?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1454524468384,
+      "content": "Oui, tr\u00c3\u00a8s bien! C'est m\u00c3\u00aame impressionnant!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Journaliste Nathalie Vigneault Journaliste",
+      "timestamp_ms": 1454523001565,
+      "content": "Je suis d\u00c3\u00a9sol\u00c3\u00a9e d'apprendre tout \u00c3\u00a7a. La vente de ton livre \u00c3\u00a7a va bien?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1454522949358,
+      "content": "Super fatigu\u00c3\u00a9e. Je viens de d\u00c3\u00a9missionner et de me s\u00c3\u00a9parer. Et toi?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Journaliste Nathalie Vigneault Journaliste",
+      "timestamp_ms": 1454522944905,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1454522894198,
+      "content": "Sa m\u00c3\u00a8re habite l\u00c3\u00a0! \u00c3\u0080 moins que c'est tout nouveau lol...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Journaliste Nathalie Vigneault Journaliste",
+      "timestamp_ms": 1454522723008,
+      "content": "Elle vient de La Plaine? Je ne savais pas! Ok merci pour ton aide! Sinon, tu vas bien?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1454522541739,
+      "content": "M\u00c3\u00a9lanie Carpentier, elle vient de La Plaine si j'ai bonne m\u00c3\u00a9moire. Elle est l'auteure de \"J'ai \u00c3\u00a9t\u00c3\u00a9 esclave sexuelle\".",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Journaliste Nathalie Vigneault Journaliste",
+      "timestamp_ms": 1454522436339,
+      "content": "Le th\u00c3\u00a8me de la traite des personnes est beaucoup dans l'actualit\u00c3\u00a9 ces jours-ci et je souhaiterais parler encore du sujet. Je me demandais si tu connaissais une autre personne qui a d\u00c3\u00a9j\u00c3\u00a0 \u00c3\u00a9t\u00c3\u00a9 recrut\u00c3\u00a9e par un gang de rue ou un prox\u00c3\u00a9n\u00c3\u00a8te et qui vient de la r\u00c3\u00a9gion? Peut-\u00c3\u00aatre as-tu re\u00c3\u00a7u un t\u00c3\u00a9moignage ? J'aimerais rencontrer cette personne si elle est ouverte \u00c3\u00a0 le faire. Ce pourrait \u00c3\u00aatre un article sous couvert d'anonymat aussi. Merci! Nathalie Vigneault 438-989-7988",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Journaliste Nathalie Vigneault Journaliste",
+      "timestamp_ms": 1454522261995,
+      "content": "Bonjour Arielle, je suis la journaliste que tu avais rencontr\u00c3\u00a9e \u00c3\u00a0 Terrebonne pour un entrevue au sujet de ton livre.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Journaliste Nathalie Vigneault Journaliste",
+  "is_still_participant": false,
+  "thread_path": "inbox/journalistenathalievigneaultjournaliste_991519260938972",
+  "magic_words": [
+    
+  ]
+}

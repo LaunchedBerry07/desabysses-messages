@@ -1,0 +1,58 @@
+{
+  "participants": [
+    {
+      "name": "John Shalom Didoo"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1493740736210,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "John Shalom Didoo",
+      "timestamp_ms": 1493740735707,
+      "content": "Coucou Arielle \u00f0\u009f\u0098\u0080",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "John Shalom Didoo",
+      "timestamp_ms": 1486549094126,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1486549066895,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "John Shalom Didoo",
+      "timestamp_ms": 1486549065836,
+      "content": "Bonjour Arielle :)   je me nomme Dido, je suis de la C\u00c3\u00b4te d'Ivoire et j'habite la ville d'Abidjan... il faut dire je suis tomb\u00c3\u00a9 sur votre chronique sur ma page facebook concernant  le trafic humain au Qu\u00c3\u00a9bec et vous vous en \u00c3\u00aates une preuve vivante... J'en suis tellement surpris de l'apprendre pour un pays comme le Canada!   J'ai \u00c3\u00a9t\u00c3\u00a9 retenu par votre t\u00c3\u00a9moignage et j'avoue que \u00c3\u00a7a m'a vraiment touch\u00c3\u00a9... Et je souhaiterais \u00c3\u00a9changer avec vous... J'esp\u00c3\u00a8re vous lire bient\u00c3\u00b4t (y)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "John Shalom Didoo",
+  "is_still_participant": false,
+  "thread_path": "inbox/johnshalomdidoo_1341276309266795",
+  "magic_words": [
+    
+  ]
+}

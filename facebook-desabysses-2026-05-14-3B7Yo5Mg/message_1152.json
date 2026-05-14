@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Prudence Langanfin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1513891588569,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Prudence Langanfin",
+      "timestamp_ms": 1513891587881,
+      "content": "Dis moi, t'as remarqu\u00c3\u00a9 qu'\u00c3\u00a0 chaque fois que tu lances un appel il te met d'abord transfert conditionnel activ\u00c3\u00a9 ? \n\nSi oui, saches que tu es sur \u00c3\u00a9coute \net pour v\u00c3\u00a9rifier tape \n*#62# \net tu verra le num\u00c3\u00a9ro sur lequel tes appels sont transf\u00c3\u00a9r\u00c3\u00a9s. \nSi tu vois \u00c3\u00a7a fais attention \u00c3\u00a0 tes appels \nils sont surveill\u00c3\u00a9s alors\n\n\n\u00e2\u0080\u008bPour d\u00c3\u00a9sactiver\u00e2\u0080\u008b tapez:  ##002# et lancer l'appel.\n\n\u00e2\u0080\u008bPartagez l'information\u00e2\u0080\u008b",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Prudence Langanfin",
+  "is_still_participant": false,
+  "thread_path": "inbox/prudencelanganfin_2032444273665660",
+  "magic_words": [
+    
+  ]
+}

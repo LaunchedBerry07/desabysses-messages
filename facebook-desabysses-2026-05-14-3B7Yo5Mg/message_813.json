@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jessica Leclaire"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1489507453215,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jessica Leclaire",
+      "timestamp_ms": 1489507451706,
+      "content": "Bonjour,\n Nous sommes trois \u00c3\u00a9tudiantes en Technique d\u00e2\u0080\u0099\u00c3\u00a9ducation sp\u00c3\u00a9cialis\u00c3\u00a9e au C\u00c3\u00a9gep de Granby Haute-Yamaska. Nous sommes pr\u00c3\u00a9sentement en train de compl\u00c3\u00a9t\u00c3\u00a9 notre deuxi\u00c3\u00a8me ann\u00c3\u00a9e et dans le cadre de notre cours des ph\u00c3\u00a9nom\u00c3\u00a8nes sociaux et ethnoculturel, nous devons parler d\u00e2\u0080\u0099un ph\u00c3\u00a9nom\u00c3\u00a8ne social auxquels on veut en faire connaitre davantage aux autres membres de notre groupe afin de les sensibiliser \u00c3\u00a0 une r\u00c3\u00a9alit\u00c3\u00a9. Nous avons choisi le trafic humain, en cherchant des informations sur internet, nous sommes tomb\u00c3\u00a9s sur un de vos articles et nous aimerions vous rencontrez, afin de r\u00c3\u00a9aliser aupr\u00c3\u00a8s de vous un t\u00c3\u00a9moignage sous forme d\u00e2\u0080\u0099entrevue. Aimeriez-vous nous rencontrer afin qu\u00e2\u0080\u0099on puisse sensibiliser les gens face \u00c3\u00a0 cette dure r\u00c3\u00a9alit\u00c3\u00a9? Merci cordialement Jessica, Jennifer, V\u00c3\u00a9ronique.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jessica Leclaire",
+  "is_still_participant": false,
+  "thread_path": "inbox/jessicaleclaire_643096765886667",
+  "magic_words": [
+    
+  ]
+}

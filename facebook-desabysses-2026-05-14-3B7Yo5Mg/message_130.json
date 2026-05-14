@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Catherine Girard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449431960908,
+      "content": "Merci beaucoup, Catherine! C'est tr\u00c3\u00a8s gentil!!! J'esp\u00c3\u00a8re que vous l'appr\u00c3\u00a9cierez! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Catherine Girard",
+      "timestamp_ms": 1446487267373,
+      "content": "J'ai lue ton article dans le journal de mtl et j'te trouve super courageuse d'etre encore la apres tous sa . J'ai hate de lire ton livre ;)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Catherine Girard",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/catherinegirard_974255465972784",
+  "magic_words": [
+    
+  ]
+}

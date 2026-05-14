@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Danie Levesque"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Danie Levesque",
+      "timestamp_ms": 1446410703296,
+      "content": "Merci; )",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446410197506,
+      "content": "Pour le Nouveau-Brunswick, je ne sais pas... Je vous sugg\u00c3\u00a8re d'aller sur le site de notre fournisseur \"Prologue\" et d'y faire une recherche en entrant votre code postal. Il vous sortira une liste des librairie et boutiques de votre r\u00c3\u00a9gion et, par la suite, vous n'aurez qu'\u00c3\u00a0 t\u00c3\u00a9l\u00c3\u00a9phoner \u00c3\u00a0 ces endroits pour savoir s'ils ont le livre en stock. Sinon, vous pouvez vous le faire livrer en l'achetant sur le site d'Archambault ou sur le site des \u00c3\u0089ditions de Mortagne.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Danie Levesque",
+      "timestamp_ms": 1446402420621,
+      "content": "Allo; )  jvien de voir ton histoire et jsrai vrm intteressser dachter ton livre mai jvien de campbelton au nouveau brunswick et jai aucune idee ou me le procurer; )  si tu peux me renseigner japprecirai; ) merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Danie Levesque",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/danielevesque_10153029753145964",
+  "magic_words": [
+    
+  ]
+}

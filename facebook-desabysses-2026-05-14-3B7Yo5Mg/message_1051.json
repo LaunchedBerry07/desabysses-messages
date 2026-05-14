@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Melissa Fortin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1503550239417,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Melissa Fortin",
+      "timestamp_ms": 1503550238050,
+      "content": "Je viens\u00e2\u0080\u008b tout juste de terminer ton livre et je me suis reconnu a la fin. Mon m\u00c3\u00a9decin crois que je suis tpl, je suis en attente au CLSC pour passer des tests, je suis pr\u00c3\u00a9sentement en arr\u00c3\u00aat maladie a cause de mon travail que je d\u00c3\u00a9teste et je suis en questionnement a savoir ou je vais dans la vie. Aussit\u00c3\u00b4t que ma vie va de travers j'ai des id\u00c3\u00a9es noires. Merci ton livre ma fait voir que je ne suis pas seule dans ma situation, cela m'a fait du bien de te lire. Merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Melissa Fortin",
+  "is_still_participant": false,
+  "thread_path": "inbox/melissafortin_1656898734371107",
+  "magic_words": [
+    
+  ]
+}

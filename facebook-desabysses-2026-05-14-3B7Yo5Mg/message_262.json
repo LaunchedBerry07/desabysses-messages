@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1463517656486,
+      "content": "Oui je sais Jsuis fragile de se coter la",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463517630177,
+      "content": "Oui, j'ai vu au fil des derniers mois que \u00c3\u00a7a sensibilisait et aidait un grand nombre de personnes, ce qui fait mon bonheur! Merci beaucoup pour votre message! Prenez soin de vous ; la vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463510004080,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1463510003465,
+      "content": "Salut Jai vu se qui t'es arriver et je suis emu je pensais pas qui avais sa pour de vrai au Qu\u00c3\u00a9bec sans blague mais au moins ta appris plein de chose que tu sais mtn que sa va aider plein de monde",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/facebookuser_1533205723652848",
+  "magic_words": [
+    
+  ]
+}

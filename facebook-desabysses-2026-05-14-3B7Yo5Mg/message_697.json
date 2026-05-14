@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446572474482,
+      "content": "desfois je me cherche une raison de vivre, mais c'est en voyant des gens comme toi que je retrouve la force de continuer, t'est un exemple pour vien du monde cro\u00c3\u00aet moi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446572263287,
+      "content": "continue de faire ce que tu fait, ignore les critiques n\u00c3\u00a9gatives et les maudits cave qui oense que t'as tout invent\u00c3\u00a9, jt'encourage dans ta cause, parce personne au monde m\u00c3\u00a9rite ce qui t'est arriv\u00c3\u00a9, reste tuff comme tu la probablement toujour \u00c3\u00a9t\u00c3\u00a9 et aie confiance en toi!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_10205441166888731",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Andr\u00c3\u00a9e-anne Desautels"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1484293105344,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Andr\u00c3\u00a9e-anne Desautels",
+      "timestamp_ms": 1484293104714,
+      "content": "J'ai passer ma nuit \u00c3\u00a0 lire ton livre... je suis simplement sans mots & je n'est fait que pleurer au tout long... j'ai une cousine qui a vecu sa r\u00c3\u00a9\u00c3\u00a7amment & honn\u00c3\u00aatement courage \u00c3\u00a0 toi \u00f0\u009f\u0098\u009e j'aimerais bien te rencontrer un jours.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Andr\u00c3\u00a9e-anne Desautels",
+  "is_still_participant": false,
+  "thread_path": "inbox/andreeannedesautels_226952167760419",
+  "magic_words": [
+    
+  ]
+}

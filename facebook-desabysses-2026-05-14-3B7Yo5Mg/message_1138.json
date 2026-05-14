@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Patricia Tremblay"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Patricia Tremblay",
+      "timestamp_ms": 1449993030904,
+      "content": "Mais ces choses la arrive seulement au autre",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patricia Tremblay",
+      "timestamp_ms": 1449992955846,
+      "content": "Je travaille pas au centre jeunesse ma fille y est parcequ'elle aimais pas l'\u00c3\u00a9cole elle allait pas il l'on mi au centre jeunesse pour lui donner une le\u00c3\u00a7on mais la bas elle a connue la drogue et le milieu de la prostitution beaucoup de fille font des fugue et finissent par se prostitu\u00c3\u00a9 ton exp\u00c3\u00a9rience pourrais tellement m\u00c3\u00a8tre en garde les jeunes filles m\u00c3\u00aame si les travailleur sociaux ou les parents leur parle des danger",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449982309936,
+      "content": "Bonjour Patricia,\n\nTravaillez-vous en centre jeunesse?\n\nEn fait, d\u00c3\u00a8s janvier, je me penche sur le \"montage\" d'une conf\u00c3\u00a9rence.\n\nMerci!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patricia Tremblay",
+      "timestamp_ms": 1446742256560,
+      "content": "Bonjour Arielle  \nHier je t'ai \u00c3\u00a9cout\u00c3\u00a9 a la radio bravo pour ton courage j'ai une fille de 14 ans elle me fait pens\u00c3\u00a9 a toi \nSais tu comment tu pourrais chang\u00c3\u00a9 la vie de plusieurs fille si tu allais seulement leur parler au centre jeunesse j'aimerais beaucoup que tu entr\u00c3\u00a9 en communication avec moi mais je comprend si cela est trop du \nPatricia Tremblay",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Patricia Tremblay",
+  "is_still_participant": false,
+  "thread_path": "inbox/patriciatremblay_404056993137507",
+  "magic_words": [
+    
+  ]
+}

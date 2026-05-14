@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1519675615272,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1519675614874,
+      "content": "Salut arielle , je viens  de finir ton livre et ca m\u00e2\u0080\u0099a toucher au plus haut point . Je pense que cest de la facon dont je me voie au travers de ton ecriture . Moi ce n\u00e2\u0080\u0099etais pas acause d\u00e2\u0080\u0099une fugue mais jai vecu des chose similaire et a la fin lorsque tu explique un peu le trouble de personnaliter limite jai compris . Moi aussi ayant ce diagnostique je suis confronter souvent par mes emotions ou la peur du rejet . Ton livre ma fait faire une propre introspection et je ne sais pas trop comment gerer cela . Tout comme toi je reve d\u00e2\u0080\u0099ecrire une biographie meme si je pourrai sans doute jamais . A 14 ans on s\u00e2\u0080\u0099identifie ou le monde bous identifie plus a une victime acause de l\u00e2\u0080\u0099age et de l\u00e2\u0080\u0099inoncence qui vient avec (si je peux dire ca comme cela ) mais si ca arrive a l\u00e2\u0080\u0099age adulte ,je crois quil y aurait plus de prejuger ou je ne sais trop . Bref ton livre est un petit diamant .",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_2189095831317869",
+  "magic_words": [
+    
+  ]
+}

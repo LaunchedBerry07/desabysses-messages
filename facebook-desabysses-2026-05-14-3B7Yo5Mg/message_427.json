@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Cindy B Tremblay"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1610151896777,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Cindy B Tremblay",
+      "timestamp_ms": 1610151896446,
+      "content": "Bonsoir Arielle\nJe viens de terminer la lecture de ton livre.... jai ador\u00c3\u00a9 ton \u00c3\u00a9criture...ton histoire ma.boulevers\u00c3\u00a9e...car \u00c3\u00a0 cet \u00c3\u00a2ge jaurais tres bien pu tomber dans cet enfer....et \u00c3\u00a9tant aujourhui maman de 2 belles filles...mon dieu que jai oeur de ce qui pourrait leur arriver dans ce monde remplinde pi\u00c3\u00a8ges et de d\u00c3\u00a9mons..... ma plus jeune fille sappelle...Ariel.... justement elle a des troubles tdah..impulsivit\u00c3\u00a9..trouble d'opposition avec provocation...troubles de modulation sensorielle....trouble dapprentissage grave....ton livre ma bcp touch\u00c3\u00a9...et jespere tlmt en tant que mere...pour eviter un parcours aussi difficile \u00c3\u00a0 kon Ariel....",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Cindy B Tremblay",
+  "is_still_participant": false,
+  "thread_path": "inbox/cindybtremblay_10164706153415394",
+  "magic_words": [
+    
+  ]
+}

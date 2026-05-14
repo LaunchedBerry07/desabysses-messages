@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jos\u00c3\u00a9e Laram\u00c3\u00a9e"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456170922526,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jos\u00c3\u00a9e Laram\u00c3\u00a9e",
+      "timestamp_ms": 1456170921805,
+      "content": "Bonjour Arielle, je suis Jos\u00c3\u00a9e laram\u00c3\u00a9e du CALACS francophone d'Ottawa j'aimerais savoir si ton v\u00c3\u00a9cu est en lien avec le recrutement sur internet et si je pourrais te parler? C'est en lien avec une conf\u00c3\u00a9rence dans le cadre de la semaine nationale des victimes d'actes criminels \u00c3\u00a0 Ottawa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jos\u00c3\u00a9e Laram\u00c3\u00a9e",
+  "is_still_participant": false,
+  "thread_path": "inbox/joseelaramee_965486160154459",
+  "magic_words": [
+    
+  ]
+}

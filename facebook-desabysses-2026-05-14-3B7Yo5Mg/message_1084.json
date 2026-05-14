@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Myl\u00c3\u00a8ne Valcourt"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1493605567274,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Myl\u00c3\u00a8ne Valcourt",
+      "timestamp_ms": 1493605566274,
+      "content": "Bonjour,\n\nSimplement dire que j'ai ador\u00c3\u00a9 ton livre! J'ai toujours un peu critiqu\u00c3\u00a9 les filles qui terminais dans la prostitution et autre parce que tout le monde \u00c3\u00a0 toujours critiqu\u00c3\u00a9 \u00c3\u00a7a dans les \u00c3\u00a9coles et autres et que je n'ai jamais connu d'autres opinion. Depuis que j'ai lu ton livre j'ai \u00c3\u00a9norm\u00c3\u00a9ment appris et j'ai de l'admiration pour les filles comme toi qui se sorte de cette dure \u00c3\u00a9preuve! Merci d'avoir \u00c3\u00a9crit ce livre tu m'a permis de m'instruire correctement et je supporterais les femmes en nous respectant! \u00f0\u009f\u008c\u00b9",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Myl\u00c3\u00a8ne Valcourt",
+  "is_still_participant": false,
+  "thread_path": "inbox/mylenevalcourt_10202758453679966",
+  "magic_words": [
+    
+  ]
+}

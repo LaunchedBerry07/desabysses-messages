@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Marie-Pier Houle"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1461530787437,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-Pier Houle",
+      "timestamp_ms": 1461530786784,
+      "content": "Bonjour Arielle, \nJe viens de finir de lire ton livre ! \nCe livre est venu me chercher au plus profond de moi, j'en ait m\u00c3\u00aame pleurer. Ce livre m\u00c3\u00a9rite d'\u00c3\u00aatre lu par tout le monde, il nous fait prendre conscience de biens des choses. Je n'ai pas l'habitude de lire car je d\u00c3\u00a9teste mais \u00c3\u00a7a fait 2 livres en une semaine que je lis sur des faits v\u00c3\u00a9cus, et j'ai accroch\u00c3\u00a9 du d\u00c3\u00a9but \u00c3\u00a0 la fin, je l'ai lu dans la m\u00c3\u00aame journ\u00c3\u00a9e en quelques heures seulement. \nJe voulais seulement t'\u00c3\u00a9crire un petit mot pour te dire que ton livre nous livre des messages qu'on ne prends pas conscience, je ne suis pas maman encore mais c'est dans nos plans \u00c3\u00a0 moi et mon copain, mais tous ce que tu as \u00c3\u00a9crit vont me servir pour mes enfants ! \nJe pr\u00c3\u00aaterai mon livre \u00c3\u00a0 mon entourage pour qu'ils puissent en prendre connaissance \u00f3\u00be\u008c\u00b5 \nJe te souhaite une belle journ\u00c3\u00a9e \nMarie-Pier !!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-Pier Houle",
+  "is_still_participant": false,
+  "thread_path": "inbox/mariepierhoule_10153668549148247",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Francois Caron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1467677080606,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Francois Caron",
+      "timestamp_ms": 1467677080116,
+      "content": "wow !! bravo ... tu est probablement rendu un model pour plusieurs petite fille !! j'ai lu ton livre la gorge serr\u00c3\u00a9e les yeux embrouiller et avec un certain d\u00c3\u00a9go\u00c3\u00bbt pour l\u00e2\u0080\u0099\u00c3\u00aatre humain .... tu \u00c3\u00a9crit vrmnt bien (franche juste et pr\u00c3\u00a9cise) pas de taponnage comme on dit ;) .. encore une fois bravo t une battante  . merci pour le partage",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Francois Caron",
+  "is_still_participant": false,
+  "thread_path": "inbox/francoiscaron_10209173003383383",
+  "magic_words": [
+    
+  ]
+}

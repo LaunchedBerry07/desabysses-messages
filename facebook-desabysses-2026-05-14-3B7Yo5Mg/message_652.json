@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Veronique Roussin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Veronique Roussin",
+      "timestamp_ms": 1449455872791,
+      "content": "deurien :) bonne soir\u00c3\u00a9e",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449455857335,
+      "content": "Merci beaucoup!!! C'est not\u00c3\u00a9! :D",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Veronique Roussin",
+      "timestamp_ms": 1447300567618,
+      "content": "Il y a la S,A,V,A,C pour aid\u00c3\u00a9 les gens qui souffre psycologiquement :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Veronique Roussin",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/veroniqueroussin_1073776089323581",
+  "magic_words": [
+    
+  ]
+}

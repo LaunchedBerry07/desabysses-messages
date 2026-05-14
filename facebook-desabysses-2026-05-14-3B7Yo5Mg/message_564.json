@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Patricia Vincent"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Patricia Vincent",
+      "timestamp_ms": 1446416014005,
+      "content": "Perfectoooo merci !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446410476093,
+      "content": "Passer par mes relationnistes! Je vous invite \u00c3\u00a0 leur envoyer une demande via courriel au : julie@communicationsjulielamoureux.com. Merci!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patricia Vincent",
+      "timestamp_ms": 1446402094960,
+      "content": "Merci ! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patricia Vincent",
+      "timestamp_ms": 1446402087008,
+      "content": "Bonjour Arielle, meilleur moyen pour vous contacter pour une demande d'entrevue ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Patricia Vincent",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/patriciavincent_10153605304921343",
+  "magic_words": [
+    
+  ]
+}

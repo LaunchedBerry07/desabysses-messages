@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Audrey Lebel"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1552946635138,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Audrey Lebel",
+      "timestamp_ms": 1552946634611,
+      "content": "Bonjour, je suis \u00c3\u00a9ducatrice sp\u00c3\u00a9cialis\u00c3\u00a9e a l \u00c3\u00a9cole Antoine de Saint-Exup\u00c3\u00a9ry a st L\u00c3\u00a9onard. \nJ aimerais savoir si vous \u00c3\u00aates int\u00c3\u00a9ress\u00c3\u00a9 par votre participation a une conf\u00c3\u00a9rence pour l an prochain. Nous n avons pas  de date arr\u00c3\u00aat\u00c3\u00a9 mais nous souhaiterions organiser quelque chose pour la pr\u00c3\u00a9vention de la prostitution juv\u00c3\u00a9nile car malheureusement \u00c3\u00a7a existe encore. Mon nom est Audrey Lebel.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Audrey Lebel",
+  "is_still_participant": false,
+  "thread_path": "inbox/audreylebel_10155906131371784",
+  "magic_words": [
+    
+  ]
+}

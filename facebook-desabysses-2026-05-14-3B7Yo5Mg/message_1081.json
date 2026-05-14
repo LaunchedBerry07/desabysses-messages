@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Myl\u00c3\u00a8ne Laram\u00c3\u00a9e"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Myl\u00c3\u00a8ne Laram\u00c3\u00a9e",
+      "timestamp_ms": 1457117881643,
+      "content": "merci pour tout!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1457117812977,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Myl\u00c3\u00a8ne Laram\u00c3\u00a9e",
+      "timestamp_ms": 1457117812065,
+      "content": "je suis touch\u00c3\u00a9e. Boulevers\u00c3\u00a9e. Je viens de terminer votre biographie et je n'ai que de bons mots \u00c3\u00a0 votre \u00c3\u00a9gard. Quel aplomb merci de nous faire cet immense partage. Vous avez toute une personnalit\u00c3\u00a9 admirable. \n\nJ'ai 2 filles. 3 ans et 13 mois. Et je ne fait que penser que je dois \u00c3\u00aatre outiller pour ne jamais que mes filles passent par des moments de d\u00c3\u00a9tresse aussi noirs. Votre livre m'aide \u00c3\u00a0 y voir plus clair.\n\nVous savez, j'habitais \u00c3\u00a0 rivi\u00c3\u00a8re des prairies \u00c3\u00a0 un certain moment donn\u00c3\u00a9. Je ne peux imaginer \u00c3\u00aatre pass\u00c3\u00a9 \u00c3\u00a0 c\u00c3\u00b4t\u00c3\u00a9 d'une maison o\u00c3\u00b9 vous vous trouviez, Toi et les autres. Je marche dans la rue et je ne peux imaginer qu'il se peut que, juste l\u00c3\u00a0 sous nos yeux, il se passe quelque chose... Ouf",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Myl\u00c3\u00a8ne Laram\u00c3\u00a9e",
+  "is_still_participant": false,
+  "thread_path": "inbox/mylenelaramee_10153844356090991",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Joanie Lapolice"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1539810278014,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Joanie Lapolice",
+      "timestamp_ms": 1539810277570,
+      "content": "Je viens de lire ton livre!! Oufff!! Difficile d'imaginer que l'on est au Qu\u00c3\u00a9bec!! Je me sens tellement impuissante face \u00c3\u00a0 ces jeunes filles... Bravo pour ton courage, ta r\u00c3\u00a9silience et ta d\u00c3\u00a9termination. Ce qui ne nous tue pas nous rend plus fort, je n'ose pas m imaginer comment tu dois \u00c3\u00aatre forte!! F\u00c3\u00a9licitations pour ta renaissance!!! Xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Joanie Lapolice",
+  "is_still_participant": false,
+  "thread_path": "inbox/joanielapolice_10155917527987951",
+  "magic_words": [
+    
+  ]
+}

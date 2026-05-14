@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Nad Poulin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1518377185453,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nad Poulin",
+      "timestamp_ms": 1518377185045,
+      "content": "Je suis impressionn\u00c3\u00a9 par ton courage et ta force de vouloir t\u00e2\u0080\u0099en sortir. J\u00e2\u0080\u0099ai v\u00c3\u00a9cu des abus en \u00c3\u00a9tant jeune mais rien de tel. Tu es un symbole de courage pour certain ados que je connaisse et pour ma fille. Tu devrais visiter des \u00c3\u00a9coles pour ce que tu es car divulguer ceci devant des gens et publier un livre y faut vouloir s\u00e2\u0080\u0099en sortir et \u00c3\u00aatre fi\u00c3\u00a8re de sois . Moi je te connais pas mais je suis fi\u00c3\u00a8re de ton courage c\u00e2\u0080\u0099est magnifique! Bravo continue \u00c3\u00a0 pers\u00c3\u00a9v\u00c3\u00a9rer",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nad Poulin",
+  "is_still_participant": false,
+  "thread_path": "inbox/nadpoulin_1706059099414098",
+  "magic_words": [
+    
+  ]
+}

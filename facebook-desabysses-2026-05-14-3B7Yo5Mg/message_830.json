@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Johanne Fleury"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Johanne Fleury",
+      "timestamp_ms": 1446540945368,
+      "content": "Je viens de terminer ton livre ! Je te souhaite le meilleur \u00c3\u00a0 venir. J esp\u00c3\u00a8re qu un jour tu rencontreras le vrai amour ...avec qui tu partageras le reste de ta vie ! J esp\u00c3\u00a8re que ce t\u00c3\u00a9moignage aidera les gens \u00c3\u00a0 r\u00c3\u00a9aliser qu ici aussi...nos jeunes ne sont \u00c3\u00a0 l abri de rien . Bonne chance pour ton avenir ! Xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Johanne Fleury",
+  "is_still_participant": false,
+  "thread_path": "inbox/johannefleury_10154303235413572",
+  "magic_words": [
+    
+  ]
+}

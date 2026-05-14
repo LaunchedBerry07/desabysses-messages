@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Nynon Di"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Nynon Di",
+      "timestamp_ms": 1446677417326,
+      "content": "Je viens d'\u00c3\u00a9couter ton t\u00c3\u00a9moignage \u00c3\u00a0 la radio et \u00c3\u00a7a m'a beaucoup touch\u00c3\u00a9. Ma fille adoptive de 16 ans, qui a une d\u00c3\u00a9ficience intellectuelle et d'autres probl\u00c3\u00a8mes li\u00c3\u00a9s \u00c3\u00a0 son diagnostique d'ANRA (anomalies neuro-d\u00c3\u00a9veloppementales li\u00c3\u00a9es \u00c3\u00a0 l'alcool) vit des difficult\u00c3\u00a9s graves en ce moment. Elle vole, se prostitue, ment, et m\u00c3\u00aame si nous avons des intervenants autour de nous, elle est d\u00c3\u00a9termin\u00c3\u00a9e \u00c3\u00a0 poursuivre sa descente vers le bas.\n\nJe me demandais s'il serait possible pour nous de t'entendre? Fais-tu des conf\u00c3\u00a9rences ou as-tu des apparitions t\u00c3\u00a9l\u00c3\u00a9vis\u00c3\u00a9es pr\u00c3\u00a9vues bient\u00c3\u00b4t? Je vais acheter ton livre mais ma fille a beaucoup de difficult\u00c3\u00a9 \u00c3\u00a0 lire alors pour elle cet outil n'est pas tr\u00c3\u00a8s pratique.\n\nJe te remercie \u00c3\u00a0 l'avance pour ton soutien, et bravo pour ton courage.\n\nNinon",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nynon Di",
+      "timestamp_ms": 1446677130063,
+      "content": "Bonjour Arielle,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nynon Di",
+  "is_still_participant": false,
+  "thread_path": "inbox/nynondi_10153177087920423",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446572899657,
+      "content": "Allo! Ou estce que je pourrait me procurer ton livre? Je vien de voir l'article dans le journal de mtl et ca m'a vraiment donn\u00c3\u00a9 envi d'en savoir plus sur ton histoire!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_1655000904779290",
+  "magic_words": [
+    
+  ]
+}

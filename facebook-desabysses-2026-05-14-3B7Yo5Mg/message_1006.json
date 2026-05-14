@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Marilou M. Chartrand"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463656329624,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marilou M. Chartrand",
+      "timestamp_ms": 1463656329056,
+      "content": "Bonjour Arielle, je viens de lire l'article du JdeM avec tous les commentaires et je tiens \u00c3\u00a0 te montrer mon support et respect. En lisant l'article, j'\u00c3\u00a9tais troubl\u00c3\u00a9e de tout ce que tu as v\u00c3\u00a9cu, et je n'arrive pas \u00c3\u00a0 croire que des gens puissent penser (et \u00c3\u00a9crire....) leurs commentaires n\u00c3\u00a9gatifs dans la bas de la page. C'est aberrant et l\u00c3\u00a2che de leur part. Continue ton beau travail et bravo pour ton livre. Bonne continuation ! \u00f3\u00be\u008c\u00b0",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marilou M. Chartrand",
+  "is_still_participant": false,
+  "thread_path": "inbox/mariloumchartrand_10156908255385521",
+  "magic_words": [
+    
+  ]
+}

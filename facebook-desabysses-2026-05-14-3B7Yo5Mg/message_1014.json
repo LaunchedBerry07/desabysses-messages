@@ -1,0 +1,49 @@
+{
+  "participants": [
+    {
+      "name": "Martine Charpentier-Bisson"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Martine Charpentier-Bisson",
+      "timestamp_ms": 1454271078018,
+      "photos": [
+        {
+          "uri": "this_profile's_activity_across_facebook/messages/inbox/martinecharpentierbisson_179915595706673/photos/179915709039995.jpg",
+          "creation_timestamp": 1454271076
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Martine Charpentier-Bisson",
+      "timestamp_ms": 1454271073141,
+      "photos": [
+        {
+          "uri": "this_profile's_activity_across_facebook/messages/inbox/martinecharpentierbisson_179915595706673/photos/179915679039998.jpg",
+          "creation_timestamp": 1454271071
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Martine Charpentier-Bisson",
+      "timestamp_ms": 1454271038384,
+      "content": "Comme elle est de la r\u00c3\u00a9gion tout comme toi peut \u00c3\u00aatre qu'un petit partage pourrait aider...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Martine Charpentier-Bisson",
+  "is_still_participant": false,
+  "thread_path": "inbox/martinecharpentierbisson_179915595706673",
+  "magic_words": [
+    
+  ]
+}

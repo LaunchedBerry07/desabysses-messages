@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Camille Martin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455127701073,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Camille Martin",
+      "timestamp_ms": 1455127700379,
+      "content": "Bonjour Arielle, je me nomme Camille Martin, auteure du livre \u00c2\u00abSoif d'int\u00c3\u00a9gration\u00c2\u00bb Un essai sociologique et spirituel portant sur le manque de valeurs dans notre soci\u00c3\u00a9t\u00c3\u00a9 reliant divers domaines, y compris la sexualit\u00c3\u00a9. Chapitre 4 ``Une jeunese assoiff\u00c3\u00a9e d'une sexualit\u00c3\u00a9 harmonieuse``. Je t'invite \u00c3\u00a0 consulter ma page facebook : Camille Martin Soif d'int\u00c3\u00a9gration et mon site web. Aussi, comme outils pour t'aider \u00c3\u00a0 soigner tes plaies, je te conseille fortement d'essayer le EMDR. Un outil th\u00c3\u00a9rapeutique tr\u00c3\u00a8s puissant et lib\u00c3\u00a9rateur auxquel j'ai moi-m\u00c3\u00aame beaucoup b\u00c3\u00a9n\u00c3\u00a9fici\u00c3\u00a9e et dont je t\u00c3\u00a9moigne dans mon livre. Enfin, je te remercie pour ton immense courage et ton souci de t\u00c3\u00a9moigner aupr\u00c3\u00a8s des autres pour une soci\u00c3\u00a9t\u00c3\u00a9 plus respectueuse au nom de toutes les femmes. Sant\u00c3\u00a9, gu\u00c3\u00a9rison, paix, bohneur et longue vie \u00c3\u00a0 toi :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Camille Martin",
+  "is_still_participant": false,
+  "thread_path": "inbox/camillemartin_10153618536846645",
+  "magic_words": [
+    
+  ]
+}

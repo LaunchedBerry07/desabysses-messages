@@ -1,0 +1,60 @@
+{
+  "participants": [
+    {
+      "name": "Fredouu Beelangeer"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Fredouu Beelangeer",
+      "timestamp_ms": 1444182595004,
+      "content": "Denis levesque",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444182565661,
+      "content": "Je ne sais pas... Vous parlez de quelle \u00c3\u00a9mission? Salut bonjour? Denis L\u00c3\u00a9vesque?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fredouu Beelangeer",
+      "timestamp_ms": 1444178224139,
+      "content": "A tele ya pas tout montrer je crois",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fredouu Beelangeer",
+      "timestamp_ms": 1444178202963,
+      "content": "Ta video a tele ;( je sais sa fait longtemps dsl jsuis un peu en retard mais bon je capote pour toi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444177953538,
+      "content": "Voir quoi?...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fredouu Beelangeer",
+      "timestamp_ms": 1443495594315,
+      "content": "Ohh mon dieu ari jvoix sa shiit \u00f3\u00be\u00b0\u00ae\u00f3\u00be\u00b0\u00ae\u00f3\u00be\u00b0\u00ae\u00f3\u00be\u00b0\u00ae\u00f3\u00be\u00b0\u00ae\u00f3\u00be\u00b0\u00ae",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fredouu Beelangeer",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/fredouubeelangeer_619504021524985",
+  "magic_words": [
+    
+  ]
+}

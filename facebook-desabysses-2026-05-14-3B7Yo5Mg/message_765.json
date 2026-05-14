@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Ines Enseignante"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1629305523802,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ines Enseignante",
+      "timestamp_ms": 1629305523198,
+      "content": "Bonjour Mme Desabysses. Je viens de lire votre livre 14 ans et port\u00c3\u00a9e disparue\u00e2\u0080\u00a6en deux traits! Un peu hier quand je l\u00e2\u0080\u0099ai re\u00c3\u00a7u par la poste jusqu\u00e2\u0080\u0099au coucher et du lev\u00c3\u00a9 ce matin jusqu\u00e2\u0080\u0099au tout dernier mot. Je tenais \u00c3\u00a0 vous remercier pour ce t\u00c3\u00a9moignage qui a certainement \u00c3\u00a9t\u00c3\u00a9 difficile \u00c3\u00a0 faire. Je suis probablement tr\u00c3\u00a8s maladroite et je m\u00e2\u0080\u0099excuse d\u00e2\u0080\u0099avance si je ne m\u00e2\u0080\u0099exprime pas ad\u00c3\u00a9quatement ou si mon message vous emm\u00c3\u00a8ne o\u00c3\u00b9 vous ne voudriez pas. Je tenais cependant \u00c3\u00a0 vous dire \u00c3\u00a0 quel point votre histoire m\u00e2\u0080\u0099a touch\u00c3\u00a9e et combien d\u00e2\u0080\u0099empathie j\u00e2\u0080\u0099ai ressenti en lisant chaque phrase. Je suis enseignante en 6e ann\u00c3\u00a9e et cela me prouve encore plus \u00c3\u00a0 quel point il faut \u00c3\u00aatre vigilante envers nos \u00c3\u00a9l\u00c3\u00a8ves et bienveillante. Bref, j\u00e2\u0080\u0099avais envie de prendre la petite Arielle dans mes bras et dire \u00c3\u00a0 la grande Arielle que je lui souhaite tout le bonheur du monde. \nJe vous souhaite plein de succ\u00c3\u00a8s dans vos prochaines \u00c3\u00a9critures.\nCordialement, In\u00c3\u00a8s.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ines Enseignante",
+  "is_still_participant": false,
+  "thread_path": "inbox/inesenseignante_1283873228699583",
+  "magic_words": [
+    
+  ]
+}

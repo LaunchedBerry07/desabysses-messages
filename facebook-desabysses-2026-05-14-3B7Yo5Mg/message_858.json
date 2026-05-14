@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Julie Paquin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1522100042771,
+      "content": "Si l'objet de votre message n\u00c3\u00a9cessite une r\u00c3\u00a9ponse plus rapide, ou si vous souhaitez obtenir des renseignements au sujet de mes conf\u00c3\u00a9rences ou obtenir une entrevue, veuillez m'envoyer un courriel \u00c3\u00a0 arielle@arielledesabysses.com.\nMerci!\nArielle Desabysses",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1522100042096,
+      "content": "Bonjour ,\nVotre message a bien \u00c3\u00a9t\u00c3\u00a9 re\u00c3\u00a7u. Une t\u00c3\u00a2che a \u00c3\u00a9t\u00c3\u00a9 cr\u00c3\u00a9\u00c3\u00a9e dans mon syst\u00c3\u00a8me de gestion; vous recevrez une r\u00c3\u00a9ponse d'ici 25 March / 17:29.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Julie Paquin",
+      "timestamp_ms": 1521418842756,
+      "content": "Petit fait cocasse.... tu parles d'une intervenante au nom de Karine Beno\u00c3\u00aet..... imagine toi qu'une intervenante de la dpj porte se nom.... Je sais tr\u00c3\u00a8s que ce n'est pas elle.... mais j'ai quand m\u00c3\u00aame eu une petite pens\u00c3\u00a9e pour elle ! ;)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1521408588561,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Julie Paquin",
+      "timestamp_ms": 1521408588044,
+      "content": "Je viens de terminer la lecture de votre livre... ouf... j'ai du ferm\u00c3\u00a9 le livre a quelques reprises pour reprendre mes esprits.... bravo pour votre courage dans ces \u00c3\u00a9preuves.... belle vie a vous",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Julie Paquin",
+  "is_still_participant": false,
+  "thread_path": "inbox/juliepaquin_10211121777540363",
+  "magic_words": [
+    
+  ]
+}

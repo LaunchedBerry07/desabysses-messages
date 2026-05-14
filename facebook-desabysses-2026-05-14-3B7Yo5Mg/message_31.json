@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Alexandre Leblond"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Alexandre Leblond",
+      "timestamp_ms": 1446410418542,
+      "content": "Parfait!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446410406911,
+      "content": "Bonjour! Vous devez passer par mes relationnistes. Je vous invite \u00c3\u00a0 leur envoyer votre demande via courriel au : julie@communicationsjulielamoureux.com. Merci de votre int\u00c3\u00a9r\u00c3\u00aat!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alexandre Leblond",
+      "timestamp_ms": 1446410114056,
+      "content": "Bonjour madame Desabysses! Je suis Alexandre Leblond de l'\u00c3\u00a9mission \"Moreault En Jase\" \u00c3\u00a0 CHOI-FM \u00c3\u00a0 Qu\u00c3\u00a9bec.\n\nNous serions int\u00c3\u00a9ress\u00c3\u00a9s \u00c3\u00a0 r\u00c3\u00a9aliser une entrevue avec vous demain matin \u00c3\u00a0 10h sur nos ondes afin de parler de votre histoire et de votre livre. Nous trouvons le tout tr\u00c3\u00a8s inspirant.\n\nSeriez-vous disponible?\n\nVous pouvez me r\u00c3\u00a9pondre ici ou me t\u00c3\u00a9l\u00c3\u00a9phoner au (418)570-7356!\n\nMerci et bonne journ\u00c3\u00a9e!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Alexandre Leblond",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/alexandreleblond_1158871130808726",
+  "magic_words": [
+    
+  ]
+}

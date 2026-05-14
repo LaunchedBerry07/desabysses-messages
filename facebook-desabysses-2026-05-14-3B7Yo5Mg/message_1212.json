@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Sophie Bergeron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1461338987316,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sophie Bergeron",
+      "timestamp_ms": 1461338986404,
+      "content": "Bonjour \u00c3\u00a0 toi Arielle,  j'ai achet\u00c3\u00a9 ton livre au salon du livre de qu\u00c3\u00a9bec samedi.  Je l'ai lu en 2 jours tellement j'ai ador\u00c3\u00a9.  Je voulais te partager toute ma gratitude envers ta force dont tu as et tu fais preuve aujourd'hui  ainsi que ton courage.  Ton livre sera une source d'\u00c3\u00a9ducation future pour nos enfants.  Ne l\u00c3\u00a2che pas et j'ai tr\u00c3\u00a8s h\u00c3\u00a2te de voir l'adaptation pour la web s\u00c3\u00a9rie.  Je ne peux pas croire qu'il y est encore en 2016 des gens qui te juge ou qui ne te crois pas \u00c3\u00a7 est inhumain tant qu'\u00c3\u00a0 moi.  Je ne te connais pas mais je suis fi\u00c3\u00a8re de toi de tout ce que tu a accomplie bravo !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sophie Bergeron",
+  "is_still_participant": false,
+  "thread_path": "inbox/sophiebergeron_10154849763663677",
+  "magic_words": [
+    
+  ]
+}

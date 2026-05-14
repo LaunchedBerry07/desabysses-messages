@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "M\u00c3\u00a9lina Gu\u00c3\u00a9rard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "M\u00c3\u00a9lina Gu\u00c3\u00a9rard",
+      "timestamp_ms": 1453583994221,
+      "content": "Miss-Madou G-t  sur facebook",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1453570725817,
+      "content": "C'est quoi son nom?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9lina Gu\u00c3\u00a9rard",
+      "timestamp_ms": 1453568745793,
+      "content": "Elle vient de me dire qu'elle t'a d\u00c3\u00a9j\u00c3\u00a0 \u00c3\u00a9crit dans le pass\u00c3\u00a9 apr\u00c3\u00a8s t'avoir vu par Denis L\u00c3\u00a9vesque!!!! Le monde est petit",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9lina Gu\u00c3\u00a9rard",
+      "timestamp_ms": 1453568666596,
+      "content": "Merci infiniment",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9lina Gu\u00c3\u00a9rard",
+      "timestamp_ms": 1453568664286,
+      "content": "Bonjour, j'aurais besoin d'aide. Ma petite soeur de 16 ans souffre du trouble de la personnalit\u00c3\u00a9 limite. Elle est pr\u00c3\u00a9sentement en centre jeunesse, depuis un an environ. Aujourd'hui, elle m'a \u00c3\u00a9crit qu'elle avait besoin de libert\u00c3\u00a9, qu'elle voulait fuguer. Elle l'avait d\u00c3\u00a9j\u00c3\u00a0 fait dans le pass\u00c3\u00a9 sauf que l\u00c3\u00a0, elle parlait de partir jusqu'\u00c3\u00a0 ses 18  ans. Elle n'est ni bien au centre, ni chez ma m\u00c3\u00a8re. Comment agir, quoi dire, pour ne pas qu'elle se r\u00c3\u00a9tracte? Je lui ai parl\u00c3\u00a9 de ton livre, de ton v\u00c3\u00a9cu. De ce qu'elle allait manquer, de ce qui pourrait lui arriver... As-tu des ressources \u00c3\u00a0 me proposer? Puis-je la mettre en contact avec toi?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "M\u00c3\u00a9lina Gu\u00c3\u00a9rard",
+  "is_still_participant": false,
+  "thread_path": "inbox/melinaguerard_1679412575681780",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Dany Lessard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446437720354,
+      "content": "Merci! Vous aussi :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dany Lessard",
+      "timestamp_ms": 1446434108932,
+      "content": "Prenez soin de vous mademoiselle",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dany Lessard",
+      "timestamp_ms": 1446434067105,
+      "content": "je crois aussi que le nombre d'idiots augmente tranquillement lol :) malheureusement ;)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446432933177,
+      "content": "Mon dieu... Il me semble que le nombre d'idiots a augment\u00c3\u00a9 depuis que les r\u00c3\u00a9seaux sociaux et les forums existent lolll... Ou bien on y a juste plus acc\u00c3\u00a8s... C'est d\u00c3\u00a9solant pour notre soci\u00c3\u00a9t\u00c3\u00a9... Mais merci beaucoup \u00c3\u00a0 vous! \u00c3\u0087a n'a pas \u00c3\u00a9t\u00c3\u00a9 une journ\u00c3\u00a9e facile... \u00c3\u0087a fait chaud au coeur!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dany Lessard",
+      "timestamp_ms": 1446431179780,
+      "content": "Salut Arielle. Moi ton histoire j'y crois et je t'encourage dans ta nouvelle vie. C'est bien d'en parler et de d\u00c3\u00a9noncer \u00c3\u00a7a. Laisse faire les idiots qui vivent sur une autre plan\u00c3\u00a8te car il y en a beaucoup, et continue d'avancer. Je te souhaite le bonheur et la paix dans ton coeur. J'esp\u00c3\u00a8re que tu puisse devenir plus forte que tu ne l'as jamais \u00c3\u00a9t\u00c3\u00a9 et en parfaite sant\u00c3\u00a9. Merci :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dany Lessard",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/danylessard_1161384927205886",
+  "magic_words": [
+    
+  ]
+}

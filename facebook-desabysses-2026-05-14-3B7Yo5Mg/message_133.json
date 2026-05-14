@@ -1,0 +1,86 @@
+{
+  "participants": [
+    {
+      "name": "Alain Emond"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Alain Emond",
+      "timestamp_ms": 1455047356672,
+      "content": "Alain sent an attachment.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455047254042,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alain Emond",
+      "timestamp_ms": 1455047253565,
+      "content": "Allo,je t'envoie ce lien...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alain Emond",
+      "timestamp_ms": 1446471449528,
+      "content": "Je vient de lire ton dernier statut ce matin,ne l\u00c3\u00a2che surtout pas,tu sait sur les r\u00c3\u00a9seaux sociaux y a des gens qui sont m\u00c3\u00a9chant,passe par dessus ca,appr\u00c3\u00aat avoir pass\u00c3\u00a9 par ce que tu a v\u00c3\u00a9cu ces derniers ann\u00c3\u00a9es,je suit sur que tu est capable..\nJe t'encourage \u00c3\u00a0 continuer...\n\u00f3\u00be\u00ae\u0097\u00f0\u009f\u008f\u00bd",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alain Emond",
+      "timestamp_ms": 1446466934726,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446437780541,
+      "content": "Oui, je le souhaite de tout mon coeur aussi! Personne ne devrait vivre \u00c3\u00a7a... Merci beaucoup de votre soutien et compassion!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alain Emond",
+      "timestamp_ms": 1446434088857,
+      "content": "En esp\u00c3\u00a9rant que ton livre aide \u00c3\u00a0 diminuer de tel situations,autant du c\u00c3\u00b4t\u00c3\u00a9 des parents que des ados....!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446433528807,
+      "content": "Malheureusement, je ne crois que \u00c3\u00a7a s'arr\u00c3\u00aatera un jour...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alain Emond",
+      "timestamp_ms": 1446422377664,
+      "content": "Ben oui,j'avait vue ton entrevue avec Gino a Salut Bonjour,je vais surement all\u00c3\u00a9 voir pour ton livre,je trouve \u00c3\u00a7a plate,en 2015 avoir encore de pareil histoires....",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Alain Emond",
+  "is_still_participant": false,
+  "thread_path": "inbox/alainemond_1293972593961716",
+  "magic_words": [
+    
+  ]
+}

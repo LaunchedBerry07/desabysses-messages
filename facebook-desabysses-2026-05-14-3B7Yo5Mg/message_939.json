@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Lorlen Leveille"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1474917985489,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Lorlen Leveille",
+      "timestamp_ms": 1474917984886,
+      "content": "Bonjour Arielle, je suis \u00c3\u00a9tudiante en intervention en d\u00c3\u00a9linquance. Je fais pr\u00c3\u00a9sentement une projet de pr\u00c3\u00a9vention au sujet de la prostitution. Nous voulons adresser notre projet \u00c3\u00a0 un groupe d'adolescentes qui pourraient \u00c3\u00aatre \u00c3\u00a0 risque d'introduire cette probl\u00c3\u00a9matique. \nNous avons pens\u00c3\u00a9 de parler de vous et votre livre. Nous aurions aussi aim\u00c3\u00a9es avoir un petit partage de votre part sur les risques des gangs de rues et de la prostitution. \nCe reportage pourrait \u00c3\u00aatre en vid\u00c3\u00a9o de quelques minutes en direct ou enregistr\u00c3\u00a9 en avance ou en personne.\nNous aimerions savoir si notre projet pourrait vous int\u00c3\u00a9resser?\nMerci, \nBonne journ\u00c3\u00a9e,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Lorlen Leveille",
+  "is_still_participant": false,
+  "thread_path": "inbox/lorlenleveille_10210896517028974",
+  "magic_words": [
+    
+  ]
+}

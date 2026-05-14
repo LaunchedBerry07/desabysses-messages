@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Magalie Chauvin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Magalie Chauvin",
+      "timestamp_ms": 1454516854798,
+      "content": "Bonjour madame Desabysses, je suis Magalie Chauvin chef-recherchiste \u00c3\u00a0 l'\u00c3\u00a9mission Deux hommes en or anim\u00c3\u00a9e par Patrick Lagac\u00c3\u00a9 et Jean-Philippe Wauthier. J'aimerais beaucoup vous parler de vive voix concernant les diff\u00c3\u00a9rentes disparitions de jeunes filles. Vous pouvez me joindre au 450 701-5589. Merci et au plaisir,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Magalie Chauvin",
+  "is_still_participant": false,
+  "thread_path": "inbox/magaliechauvin_10153242631031587",
+  "magic_words": [
+    
+  ]
+}

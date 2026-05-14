@@ -1,0 +1,88 @@
+{
+  "participants": [
+    {
+      "name": "Jean-francois Dodge"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Jean-francois Dodge",
+      "timestamp_ms": 1772131524116,
+      "content": "??",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1772125793833,
+      "content": "\u00f0\u009f\u0099\u0084 Mauvais canal de communication.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jean-francois Dodge",
+      "timestamp_ms": 1772125020565,
+      "content": "Es tu celibataire",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1772124930663,
+      "content": "En quoi est-ce que je peux t'aider?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jean-francois Dodge",
+      "timestamp_ms": 1772124568208,
+      "content": "Non mais jaimerais je peux",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1772124419123,
+      "content": "Je vais comme tous les hivers : je tra\u00c3\u00aene de la patte. \u00f0\u009f\u0098\u0085 Et toi? On se conna\u00c3\u00aet?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jean-francois Dodge",
+      "timestamp_ms": 1772124156143,
+      "content": "Comment tu va",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1772123734298,
+      "content": "Bonjour \u00f0\u009f\u0099\u0082",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1770565629044,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jean-francois Dodge",
+      "timestamp_ms": 1770565626379,
+      "content": "Allo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jean-francois Dodge",
+  "is_still_participant": false,
+  "thread_path": "filtered_threads/jeanfrancoisdodge_10238186987866724",
+  "magic_words": [
+    
+  ]
+}

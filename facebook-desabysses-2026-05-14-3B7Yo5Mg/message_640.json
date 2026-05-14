@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Tite Blondine"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446416023300,
+      "content": "Bonjour Cathy! Oui, un projet de conf\u00c3\u00a9rence est sur la table. Je vais m'y pencher plus s\u00c3\u00a9rieusement d\u00c3\u00a8s que la promo sera termin\u00c3\u00a9e! Je vais vous tenir au courant! Un GROS merci de votre soutien! Je suis sinc\u00c3\u00a8rement heureuse de savoir que mon livre puisse redonner espoir \u00c3\u00a0 plusieurs personnes!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Tite Blondine",
+      "timestamp_ms": 1444218206339,
+      "content": "Bonjour a toi j'ai lu ton livre  en une nuit Merci d'avoir partager ton v\u00c3\u00a9cu pas facile mais je voulais dire je suis infirmi\u00c3\u00a8re aux en sant\u00c3\u00a9 mentale et je vois des filles que lire ce livre leurs donnerais espoir j'ai d\u00c3\u00a9cid\u00c3\u00a9  d'acheter 10 livres  les livres ont parti vite et mais patientes mon remercier et j'ai vue une espoir dans leurs yeux gros merci tu devrais faire des conf\u00c3\u00a9rences pour rencontrer des jeunes ou sant\u00c3\u00a9 mental qu'on peut arriver au bout de nos r\u00c3\u00aaves et nos buts bonne journ\u00c3\u00a9e \u00c3\u00a0 toi moi je vais faire dodo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Tite Blondine",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/titeblondine_10153621881691308",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "name": "Nil Leblanc"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Nil Leblanc",
+      "timestamp_ms": 1450012959895,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nil Leblanc",
+      "timestamp_ms": 1450012939159,
+      "content": "Merci d'avoir r\u00c3\u00a9pondu , je rencontre prochainement  Claude Mathieu . Je lui transmet vos coordonn\u00c3\u00a9es !  En f\u00c3\u00a9vrier ou mars pour votre  conf\u00c3\u00a9rence c'est parfait  \u00c3\u00a7a pourrais \u00c3\u00aatre \u00c3\u00a0 St Hyacinthe  ...... Je vous reviens avec \u00c3\u00a7a..Merci .",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449982071508,
+      "content": "Bonjour,\n\nPremi\u00c3\u00a8rement, oui, une offre de conf\u00c3\u00a9rence s'en vient! Je me penche sur \u00c3\u00a7a d\u00c3\u00a8s janvier, donc, en principe, \u00c3\u00a0 partir de f\u00c3\u00a9vrier, je vais commencer \u00c3\u00a0 en faire.\n\nDeuxi\u00c3\u00a8mement, oui, vous avez raison! Pouvez-vous me fournir leurs coordonn\u00c3\u00a9es?\n\nMerci beaucoup de votre soutien!!!! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nil Leblanc",
+      "timestamp_ms": 1446781465010,
+      "content": "Ca serais super int\u00c3\u00a9ressant de faire conna\u00c3\u00aetre ton livre .......",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nil Leblanc",
+      "timestamp_ms": 1446781403507,
+      "content": "J'ai un ami qui est Aum\u00c3\u00b4nier M.Claude Mathieu. Ils s'occupent du trafic humain chez les camionneurs car ca prend de l'ampleur de plus en plus . Je cotise \u00c3\u00a0 sa fondation pour consentiser les gens",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nil Leblanc",
+      "timestamp_ms": 1446689805375,
+      "content": "Bonjour,\r\nJ'ai entendue parler de vous par Facebook j'aimerais savoir si vous faite des conf\u00c3\u00a9rences pour sensibiliser la population sur le trafic humain et sensibiliser les jeunes sur les cons\u00c3\u00a9quences des fugues ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nil Leblanc",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/nilleblanc_10203678652687216",
+  "magic_words": [
+    
+  ]
+}

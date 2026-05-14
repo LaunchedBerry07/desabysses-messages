@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Gab Lpm"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Gab Lpm",
+      "timestamp_ms": 1453643080780,
+      "content": "Bravo pour ton livre. Plusieurs s'y retrouveront et auront une longueur d'avance pour prendre les bon choix.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Gab Lpm",
+  "is_still_participant": false,
+  "thread_path": "inbox/gablpm_1762781853949930",
+  "magic_words": [
+    
+  ]
+}

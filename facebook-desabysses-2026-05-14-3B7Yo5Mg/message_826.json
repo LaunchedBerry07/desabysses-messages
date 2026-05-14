@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Joannie Lauzon"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463540631581,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Joannie Lauzon",
+      "timestamp_ms": 1463540631163,
+      "content": "Bonsoir Arielle, Je viens de terminer ton roman et \u00c3\u00a0 la fin tu as dit; pour tous commentaires, cous pouvez m'\u00c3\u00a9crire, etc... Je voulais donc prendre un instant pour te dire WOW! C'est vraiment triste tout cela!!! Tu es une femme brave c'est fou. J'en est eu des frissons et les larmes aux yeux tellement que j'ai \u00c3\u00a9t\u00c3\u00a9 touch\u00c3\u00a9e... Tu es une femme tr\u00c3\u00a8s courageuse d'avoir publi\u00c3\u00a9 ce livre! Chapeau Arielle merci de faire peur de cette histoire et aussi ... Tu nous fais r\u00c3\u00a9fl\u00c3\u00a9chir sur la vie merci beaucoup\n\nJoannie",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Joannie Lauzon",
+  "is_still_participant": false,
+  "thread_path": "inbox/joannielauzon_724545527687230",
+  "magic_words": [
+    
+  ]
+}

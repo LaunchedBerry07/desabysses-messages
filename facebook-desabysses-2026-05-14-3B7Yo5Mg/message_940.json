@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Louis-David Jutras"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455045597657,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Louis-David Jutras",
+      "timestamp_ms": 1455045597076,
+      "content": "Bonjour Arielle, j'ai vu votre entrevue \u00c3\u00a0 \"2 hommes en or\" et je dois dire que ton histoire m'a beaucoup touch\u00c3\u00a9 et surtout, inspir\u00c3\u00a9.  J'aimerais transposer ton trajet en S\u00c3\u00a9rie Originale pour les m\u00c3\u00a9dias num\u00c3\u00a9riques.  Je suis auteur r\u00c3\u00a9alisateur qui a \u00c3\u00a9t\u00c3\u00a9 nomin\u00c3\u00a9 2 ann\u00c3\u00a9es de suite aux G\u00c3\u00a9meaux en 2014-2015 dans la cat\u00c3\u00a9gorie m\u00c3\u00a9dias num\u00c3\u00a9riques et je trouve qu'il y a beaucoup de richesse sc\u00c3\u00a9naristique et visuelle derri\u00c3\u00a8re ton histoire.  Je ne sais pas si c'est quelque chose qui pourrait t'int\u00c3\u00a9resser ? Si c'est le cas, nous pourrions se donner rendez-vous pour en discuter d'avantage. J'attends de tes nouvelles.  Merci pour ton temps.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Louis-David Jutras",
+  "is_still_participant": false,
+  "thread_path": "inbox/louisdavidjutras_10153756688170255",
+  "magic_words": [
+    
+  ]
+}

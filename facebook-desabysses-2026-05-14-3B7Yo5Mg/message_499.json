@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "David Leroux"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "David Leroux",
+      "timestamp_ms": 1446571927651,
+      "content": "Mademoiselle, vous \u00c3\u00aates forte, inspirante et brillante. Je suis horrifi\u00c3\u00a9 de lire les stupides cochonneries que certains vous envoient. Vous avez tout mon support.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "David Leroux",
+  "is_still_participant": false,
+  "thread_path": "inbox/davidleroux_10153531968945589",
+  "magic_words": [
+    
+  ]
+}

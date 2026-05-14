@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452406791072,
+      "content": "Je vous remercie sinc\u00c3\u00a8rement de vos beaux mots d'encouragement! \u00c3\u0087a fait chaud au coeur! Prenez soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1452129665207,
+      "content": "bonjour,ma mere m'a conseiller de lire votre livre et il ma beaucoup toucher et aider...vous etes une femme remarquable,merci beaucoup xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/facebookuser_1006163316110501",
+  "magic_words": [
+    
+  ]
+}

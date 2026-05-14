@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Kristell Van Doorselaere"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1486414297776,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kristell Van Doorselaere",
+      "timestamp_ms": 1486414297033,
+      "content": "Bonsoir je m'appelle kristell et j'ai lu votre livre \"14 ans et port\u00c3\u00a9e diparue\" et je voulais vous dire que ca ma beaucoup touch\u00c3\u00a9e et aussi que je vous trouve tr\u00c3\u00a8s courageuse. Et j'aimerais aussi savoir si Desabysses est votre vrai nom",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kristell Van Doorselaere",
+  "is_still_participant": false,
+  "thread_path": "inbox/kristellvandoorselaere_148491085658374",
+  "magic_words": [
+    
+  ]
+}

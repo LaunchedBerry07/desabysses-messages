@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446605169891,
+      "content": "Salut si tu veux apprendre comment te nettoyer \u00c3\u00a9nerg\u00c3\u00a9tiquement, je peux te le montrer.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/facebookuser_1082480671774679",
+  "magic_words": [
+    
+  ]
+}

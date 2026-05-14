@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Kim Lavallee"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1458610392728,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kim Lavallee",
+      "timestamp_ms": 1458610392305,
+      "content": "?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kim Lavallee",
+      "timestamp_ms": 1458179502014,
+      "content": "Bonne chance et bonne carri\u00c3\u00a8re!!\u00f3\u00be\u00ae\u0097\u00f3\u00be\u008d\u0087\u00f3\u00be\u008c\u00b5\u00e2\u009c\u008c\u00ef\u00b8\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1458179420951,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kim Lavallee",
+      "timestamp_ms": 1458179420370,
+      "content": "Salut Ben j'ai 13 ans pi je suis entrain de lire ton livre 14 et porter disparu il est superbe il est vraiment bon je les presque fini mes je voulais te dire que ta \u00c3\u00a9crit un superbe livre et que je te souhaite du boheur et tout !!! \u00f3\u00be\u008c\u00b5\u00f0\u009f\u0099\u0082\u00e2\u009c\u008c\u00ef\u00b8\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kim Lavallee",
+  "is_still_participant": false,
+  "thread_path": "inbox/kimlavallee_2012242589000926",
+  "magic_words": [
+    
+  ]
+}

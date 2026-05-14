@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Angela Simatos"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1467488496155,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Angela Simatos",
+      "timestamp_ms": 1467488494771,
+      "content": "Bonjour Arielle, Je suis travailleuse sociale \u00c3\u00a0 montr\u00c3\u00a9al pour le prog. CAFE (crise-ado-famille-enfance) Je travaille principalement aupr\u00c3\u00a8s des ado et leurs parents qui vivent des difficult\u00c3\u00a9s relationnelles et psychosociaux. J'avais fait un d\u00c3\u00a9fi avec une jeune que chacune on lirait ton livre et on en discuterait la semaine. prochaine. Sa m\u00c3\u00a8re ma d'ailleurs dit qu'elle l'avait lu en 2 jours. Je souhaitais te remercie d'avoir partag\u00c3\u00a9 ton histoire d\u00c3\u00a9chirante mais \u00c3\u00b4 combien importante pour sensibiliser de nombreuses jeunes filles \u00c3\u00a0 la r\u00c3\u00a9alit\u00c3\u00a9 de la rue et des fugues. Merci de raconter ton histoire et de souligner l'importance d'aller chercher de l'aide et des services. On est l\u00c3\u00a0 pour \u00c3\u00a7a ; )  Je continuerai dans le cadre de mes suivis de partager ton livre avec les jeunes. En tout sinc\u00c3\u00a9rit\u00c3\u00a9, Angela Simatos, TS.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Angela Simatos",
+  "is_still_participant": false,
+  "thread_path": "inbox/angelasimatos_10154319093861528",
+  "magic_words": [
+    
+  ]
+}

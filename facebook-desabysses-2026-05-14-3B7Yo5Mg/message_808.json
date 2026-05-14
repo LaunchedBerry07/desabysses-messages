@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jenny Guernouille Trep"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1486785838578,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jenny Guernouille Trep",
+      "timestamp_ms": 1486785837971,
+      "content": "Salut jvoulais juste te dire que jai lue ton livre et que sa ma vraiment toucher jme suis retrouver dedans avc ce que jai vecu dans mon adolescence avc mon pere et tous.... Javais un peu limpressions de me descrire an le lisent tu est une fille vrm forte avc bcp de courages cest fous comme sa ma toucher et ma permis de me comprendre un peu plus avc les choix que jai fait mon comportement et tous ... Merci bcp davoir partager ton histoires avc nous \u00e2\u009d\u00a4",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jenny Guernouille Trep",
+  "is_still_participant": false,
+  "thread_path": "inbox/jennyguernouilletrep_768008633376126",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Audrey Daoust L'\u00c3\u00a9cuyer"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444175078860,
+      "content": "Oui! Dans les librairies, mais aussi au Costco, Archambault, Renaud-Bray, Wal-Mart, et aussi directement chez les \u00c3\u0089ditions de Mortagne! Merci de votre soutien!!!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Audrey Daoust L'\u00c3\u00a9cuyer",
+      "timestamp_ms": 1443532339418,
+      "content": "J'aimerais savoir ton livre est tu disponible partout !!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Audrey Daoust L'\u00c3\u00a9cuyer",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/audreydaoustlecuyer_493644744143355",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Lau Rent"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Lau Rent",
+      "timestamp_ms": 1446647652788,
+      "content": "Salut! J'ai juste 2 questions vite fait si tu as le temps d'y r\u00c3\u00a9pondre (j'ai pas encore lu le livre au cas tu en parle dedans)\n\n- Ta pas peur de te faire retrouver par les gangs de rues en passant aux nouvelles et publier ton livre ?\n\n- Esceque la police \u00c3\u00a0 agis et est retourner pour faire des arrestations aux place o\u00c3\u00b9 tu \u00c3\u00a9tait emprisonner ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Lau Rent",
+  "is_still_participant": false,
+  "thread_path": "inbox/laurent_10156174551645316",
+  "magic_words": [
+    
+  ]
+}

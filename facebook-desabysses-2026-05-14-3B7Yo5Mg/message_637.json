@@ -1,0 +1,67 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1455384150581,
+      "content": "Voici l'histoire d'une amie tres proche de moi, c'est un temoignage de Ca m\u00c3\u00a8re car Jessica \u00c3\u00a0 succomb\u00c3\u00a9 a une overdose... Contrairement \u00c3\u00a0 ce que \u00c3\u00a7a mere crois jessica n'est pas retourn\u00c3\u00a9 labas parcequ'elle en avait envie, ils avait menacer de faire du mal a sa famille et a son fils, ils lui on fait faire une overdose \u00f3\u00be\u008c\u00a3  j'esp\u00c3\u00a8re que les jeunes filles auront plus de sensibilisation dans les \u00c3\u00a9coles",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455383907075,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1455383905961,
+      "content": "http://www.tvanouvelles.ca/2016/02/12/les-gangs-de-rue-ont-eu-la-peau-de-sa-fille",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1452978348429,
+      "content": "Oui elle est revenu vivre au saguenay et elle a consult\u00c3\u00a9 un psychologue, elle a appris a vivre avec avec les ann\u00c3\u00a9es \u00f3\u00be\u008c\u00a3 merci de votre r\u00c3\u00a9ponse, prenez soins de vous vous aussi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1452978199239,
+      "content": "You can now message and call each other and see info like Active Status and when you've read messages.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452971717530,
+      "content": "Oui, malheureusement, ce ne sont pas tous les policiers qui sont r\u00c3\u00a9ellement l\u00c3\u00a0 pour nous aider... Je suis sinc\u00c3\u00a8rement d\u00c3\u00a9sol\u00c3\u00a9e pour votre amie... J'esp\u00c3\u00a8re qu'elle a appris \u00c3\u00a0 vivre avec son pass\u00c3\u00a9... C'est extr\u00c3\u00aamement dur, mais c'est possible... Merci pour vos beaux mots! Prenez bien soin de vous! La vie est courte et fragile.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1452828302566,
+      "content": "Bonjours Arielle, je viens de terminer ton livre et sa ma beaucoup touch\u00c3\u00a9, tu es une femme forte, continue de te battre !!! Une amie \u00c3\u00a0 moi \u00c3\u00a0 \u00c3\u00a9t\u00c3\u00a9 viol\u00c3\u00a9 par 6 hommes de gagne de rue, les policiers n'ont rien fait, sous pr\u00c3\u00a9texte qu'il y a des gens \u00c3\u00a0 laquel ils ne doivent pas se m\u00c3\u00aaler..... Degueulasse, tu peux \u00c3\u00aatre fi\u00c3\u00a8re de la femme forte que tu es, bonne nuit xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_574047879414890",
+  "magic_words": [
+    
+  ]
+}

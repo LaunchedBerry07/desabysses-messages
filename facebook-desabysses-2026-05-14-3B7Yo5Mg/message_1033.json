@@ -1,0 +1,51 @@
+{
+  "participants": [
+    {
+      "name": "Maya Hamel"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Maya Hamel",
+      "timestamp_ms": 1452971629394,
+      "content": "Merci et ce n'est vraiment pas ta fault",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452971407308,
+      "content": "Bonjour Maya! Tu peux aller l'\u00c3\u00a9changer au magasin, c'est une erreur de l'imprimeur... Je suis d\u00c3\u00a9sol\u00c3\u00a9e de cet inconv\u00c3\u00a9nient!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Maya Hamel",
+      "timestamp_ms": 1452956331762,
+      "content": "Bonjour j'ai beaucoup aimer votre livre et je suis d\u00c3\u00a9soler de ce que tu a v\u00c3\u00a9cu, je voulais juste savoir si ton livre on pouvais l'avoir sur Internet parce que je la acheter au wall art et apr\u00c3\u00a8s le chapitre 11 les derni\u00c3\u00a8re page recommence au chapitre 10 alors j'ai pas pus lire la fin merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Maya Hamel",
+      "timestamp_ms": 1452956324694,
+      "photos": [
+        {
+          "uri": "this_profile's_activity_across_facebook/messages/inbox/mayahamel_10209070256293428/photos/10209070256093423.jpg",
+          "creation_timestamp": 1452956323
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Maya Hamel",
+  "is_still_participant": false,
+  "thread_path": "inbox/mayahamel_10209070256293428",
+  "magic_words": [
+    
+  ]
+}

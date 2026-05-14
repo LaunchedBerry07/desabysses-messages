@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Morin Claud"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Morin Claud",
+      "timestamp_ms": 1444174805808,
+      "content": "Merci \u00c3\u00a0 vous pour votre livre.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444172210600,
+      "content": "Non, effectivement... Je pleurais souvent sur mon clavier... Mais \u00c3\u00a7a m'a fait un grand bien! J'ai appris \u00c3\u00a0 me conna\u00c3\u00aetre davantage! Et je crois que c'est l'un des plus beaux cadeaux qu'on peut s'offrir \u00c3\u00a0 soi-m\u00c3\u00aame... Et, en effet, cela serait une bonne id\u00c3\u00a9e d'en discuter avec vos adolescents. Il ne faut pas fuguer... Et il ne faut pas, non plus, faire confiance \u00c3\u00a0 tout le monde... Restez toujours ouverte \u00c3\u00a0 leurs signes de d\u00c3\u00a9tresse! Merci beaucoup!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Morin Claud",
+      "timestamp_ms": 1444017671944,
+      "content": "Merci pour ton livre, je suis maman de 2 ados 16 et 14 ans. Je vais discuter avec eux de ton livre. Ca pas d\u00c3\u00bb \u00c3\u00aatre facile \u00c3\u00a0 \u00c3\u00a9crire.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Morin Claud",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/morinclaud_1140294529331623",
+  "magic_words": [
+    
+  ]
+}

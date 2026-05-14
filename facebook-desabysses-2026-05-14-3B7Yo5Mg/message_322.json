@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Guillaume Caron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449032105717,
+      "content": "Merci beaucoup de tes mots d'encouragements, \u00c3\u00a7a me fais chaud au c\u00c5\u0093ur. :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Guillaume Caron",
+      "timestamp_ms": 1446444441791,
+      "content": "Beaucoup de gens vivent du malheur des autres et ces gens son malsain ! De mon coter je peu te dire que ma fils d'actualit\u00c3\u00a9 \u00c3\u00a9tait rempli de fille qui disai vouloir ton livres ... continue et reste forte et positive mlle",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Guillaume Caron",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/guillaumecaron_10207338940364487",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Marie-Julie Hamel"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Marie-Julie Hamel",
+      "timestamp_ms": 1451451404018,
+      "content": "Allo Arielle, \nJe viens de finir ton livre. Tu \u00c3\u00a9cris tr\u00c3\u00a8s bien. Ton histoire me touche beaucoup.  Je me reconnais un peu dans ta personne, mais j'ai aucunement v\u00c3\u00a9cu ton drame. Je passerais une journ\u00c3\u00a9e \u00c3\u00a0 te poser milles et une question (j'imagine que je ne suis pas la seule ). \nJe te souhaite de mordre dans la vie et d'\u00c3\u00aatre fid\u00c3\u00a8le \u00c3\u00a0 toi m\u00c3\u00aame. \nJe m'excuse pour l'heure. \nBonne ann\u00c3\u00a9e 2016!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443742144839,
+      "content": "Merci \u00c3\u00a0 vous d'\u00c3\u00aatre ouverte d'esprit!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-Julie Hamel",
+      "timestamp_ms": 1443638608630,
+      "content": "Merci beaucoup de prendre le temps de me r\u00c3\u00a9pondre.  J'appr\u00c3\u00a9cie! Je te souhaite \u00c3\u00a0 toi et ta famille de pouvoir retrouver la paix le plus possible.  Je vais lire ton livre c'est certain.  Merci de partager ton v\u00c3\u00a9cu.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443638321338,
+      "content": "Pour prot\u00c3\u00a9ger ma vie priv\u00c3\u00a9e et celle de ma famille. On a d\u00c3\u00a9j\u00c3\u00a0 \u00c3\u00a9t\u00c3\u00a9 suffisamment la cible de m\u00c3\u00a9pris. Je veux pouvoir aider les gens, mais sans mettre ma famille dans une situation d\u00c3\u00a9licate. Merci beaucoup :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-Julie Hamel",
+      "timestamp_ms": 1443634055695,
+      "content": "Bonjour Arielle,\nJ'ai \u00c3\u00a9t\u00c3\u00a9 tr\u00c3\u00a8s touch\u00c3\u00a9 par votre passage \u00c3\u00a0 Salut Bonjour. J'aimerais vous poser une petite question. Je vous la pose en priv\u00c3\u00a9e par respect, car mon but n'est aucunement de vous confronter. Pourquoi avoir un nom d'artiste pour raconter une histoire vrai?  J'esp\u00c3\u00a8re ne pas vous offenser. Je vous souhaite beaucoup de succ\u00c3\u00a8s avec votre livre et il est certain qu'il va aider plus d'une personne.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-Julie Hamel",
+  "is_still_participant": false,
+  "thread_path": "inbox/mariejuliehamel_10153566141382254",
+  "magic_words": [
+    
+  ]
+}

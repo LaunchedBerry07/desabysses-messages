@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Caroline Payeur"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456090665109,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Caroline Payeur",
+      "timestamp_ms": 1456090664660,
+      "content": "je vien de terminer votre livre et je suis admirative devant votre force d'avoir continuer apres toutes ses epreuves merci mille fois de m'avoir montrer que je pouvais faire de meme continuer votre excellent travail dans la sensibilisation de ce que trop de personnes que je connais on vecu ou vive encore merci vous etes une femme forte et maintenant un de mes models",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Caroline Payeur",
+  "is_still_participant": false,
+  "thread_path": "inbox/carolinepayeur_10207300970775035",
+  "magic_words": [
+    
+  ]
+}

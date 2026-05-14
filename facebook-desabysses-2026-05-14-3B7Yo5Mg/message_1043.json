@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Melanie Roberge"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1553172647083,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Melanie Roberge",
+      "timestamp_ms": 1553172646531,
+      "content": "Bonjour Arielle ,\nHier j\u00e2\u0080\u0099ai lu ce qui t\u00e2\u0080\u0099ai arriv\u00c3\u00a9 \u00c3\u00a0 14 ans . \u00c3\u0087a m\u00e2\u0080\u0099a tellement fait mal j\u00e2\u0080\u0099ai pas pu dormir...\nJe te trouve forte je t\u00e2\u0080\u0099admire beaucoup tu as eu de la chance de pouvoir te sauver ..\nJ\u00e2\u0080\u0099esp\u00c3\u00a8re maintenant que tu vie en paix toujours avec c\u00e2\u0080\u0099est cicatrices .... \nje peu pas croire que cela excite pauvre petite fille qu\u00e2\u0080\u0099elles sont prises entre les mains de ces hommes malade...\nNous sommes impuissant cette enfer ..\nMais parlons-en \nMerci de partager j\u00e2\u0080\u0099esp\u00c3\u00a8re cela va aider plusieurs ado \u00c3\u00a0 rester \u00c3\u00a0 la maison malgr\u00c3\u00a9 les conflit et parents \u00c3\u00a0 comprendre ces ado ..\nMerci !! Plus  respect pour toi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Melanie Roberge",
+  "is_still_participant": false,
+  "thread_path": "inbox/melanieroberge_10217022929220752",
+  "magic_words": [
+    
+  ]
+}

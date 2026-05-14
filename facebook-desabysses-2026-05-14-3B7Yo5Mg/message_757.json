@@ -1,0 +1,72 @@
+{
+  "participants": [
+    {
+      "name": "Hugo Berthiaume"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1487943572233,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hugo Berthiaume",
+      "timestamp_ms": 1487943571853,
+      "content": "belle photo de profil, dommage que l on ne puisse liker 2 fois!!!!!  tas l air bien.  bonne journ\u00c3\u00a9e!.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hugo Berthiaume",
+      "timestamp_ms": 1449439556008,
+      "content": ";)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449435951689,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/126362044215259.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hugo Berthiaume",
+      "timestamp_ms": 1449432513837,
+      "content": "bonne chance et je te souhaite sincerement le plus de succes possible dans ta vie ,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449429297962,
+      "content": "Merci beaucoup Hugo!! C'est grandement appr\u00c3\u00a9ci\u00c3\u00a9! La compassion et le soutien, \u00c3\u00a7a fait toujours chaud au coeur! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hugo Berthiaume",
+      "timestamp_ms": 1446626043440,
+      "content": "bonjour mademoiselle arielle, c est ben beau poster tout c est preuve,il a personne qui va dire le contraire que la prostitution n existe pas.je suis pas un cave je sais bien que ca existe et en plus des mineurs qui sont emprisonner la dedans j y croie aussi. moi ce que j aimerais c est voir l article de cette evasion et de la fusillade avec la jeune de 11 ans que tu as decrit dans le journal de montreal.mais bref, je n ai pas lu ton livre mais je te leve quand meme mon chapeau pour faire ce que tu fais. respect!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Hugo Berthiaume",
+  "is_still_participant": false,
+  "thread_path": "inbox/hugoberthiaume_984048381636252",
+  "magic_words": [
+    
+  ]
+}

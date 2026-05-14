@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Oluyemi Emmanuel"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1776346356440,
+      "content": "Bonjour,\n\nJe suis actuellement d\u00c3\u00a9connect\u00c3\u00a9e, en mode zen. \u00f0\u009f\u00aa\u00b7\n\nTon message sera trait\u00c3\u00a9 \u00c3\u00a0 mon retour en ligne \u00e2\u0080\u0094 d'ici 3 \u00c3\u00a0 5 jours.\n\nAu plaisir ! \u00e2\u009c\u00a8\n\n***\n\n\u00e2\u009a\u00a0\u00ef\u00b8\u008f Si tu es en situation de danger, s'il te pla\u00c3\u00aet, parle \u00c3\u00a0 un professionnel. Ta vie compte \u00e2\u0080\u0094 tu comptes.\n\nSOS Violence conjugale : 1 800 363-9010\n\nInfo-Social : 811, option 2\n\nPr\u00c3\u00a9vention du suicide : 1 866 277-3553",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Oluyemi Emmanuel",
+      "timestamp_ms": 1776346352458,
+      "content": "Hello, Arielle Desabysses!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Oluyemi Emmanuel",
+  "is_still_participant": false,
+  "thread_path": "filtered_threads/oluyemiemmanuel_122144852426988380",
+  "magic_words": [
+    
+  ]
+}

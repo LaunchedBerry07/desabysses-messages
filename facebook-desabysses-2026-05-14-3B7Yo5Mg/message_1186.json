@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Sandy Boucher"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sandy Boucher",
+      "timestamp_ms": 1446756190834,
+      "content": "On a exactement le m\u00c3\u00aame \u00c3\u00a2ge. Moi aussi \u00c3\u00a7a \u00c3\u00a9t\u00c3\u00a9 rough dans ma famille. \u00c3\u0080 place, je prenais du speed 6 jours sur 7 pour plus rien sentir. C'est pas aussi heavy que toi, mais si plusieurs disent que ton livre c'est de la bullshit, moi je te crois.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sandy Boucher",
+      "timestamp_ms": 1446751771419,
+      "content": "Bravo pour ton livre et ton courage.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sandy Boucher",
+      "timestamp_ms": 1446751755736,
+      "content": "Bonjour Arielle,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sandy Boucher",
+  "is_still_participant": false,
+  "thread_path": "inbox/sandyboucher_10153631413041351",
+  "magic_words": [
+    
+  ]
+}

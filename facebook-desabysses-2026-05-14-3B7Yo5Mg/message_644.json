@@ -1,0 +1,67 @@
+{
+  "participants": [
+    {
+      "name": "Val\u00c3\u00a9rie Bourque"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463532086338,
+      "content": "oooh! Non, je n'ai re\u00c3\u00a7u aucun courriel encore...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Val\u00c3\u00a9rie Bourque",
+      "timestamp_ms": 1463530150249,
+      "content": "Je t'ai rejointe par Hotmail finalement.  c'est moi qui travaille avec Anne-Catherine!  Est-ce que mon \u00c3\u00a9l\u00c3\u00a8ve (Maria-Kim) t'a \u00c3\u00a9crit finalement?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463519405838,
+      "content": "Bonjour Val\u00c3\u00a9rie :) (d\u00c3\u00a9sol\u00c3\u00a9e, c'\u00c3\u00a9tait mes messages automatiques)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1462379602162,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Val\u00c3\u00a9rie Bourque",
+      "timestamp_ms": 1462379601808,
+      "content": "Bonjour Arielle",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1462149789065,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Val\u00c3\u00a9rie Bourque",
+      "timestamp_ms": 1462149788386,
+      "content": "Bonjour Arielle,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Val\u00c3\u00a9rie Bourque",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/valeriebourque_10153666402858269",
+  "magic_words": [
+    
+  ]
+}

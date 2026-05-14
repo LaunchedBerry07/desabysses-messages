@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Emillie Ruotal"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449033725596,
+      "content": "Un \u00c3\u00a9norme merci pour tes bon mots et merci d'\u00c3\u00aatre venu m'encourager au Salon du livre. Effectivement, je suis consciente que mon histoire n'est pas facile \u00c3\u00a0 lire... En esp\u00c3\u00a9rant ne pas t'avoir trop traumatis\u00c3\u00a9 ;) Il faut que le choses changes! au plaisir!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Emillie Ruotal",
+      "timestamp_ms": 1448855574283,
+      "content": "Salut \u00c3\u00a0 toi! J'ai \u00c3\u00a9t\u00c3\u00a9 au salon du livre et j'ai achet\u00c3\u00a9 ton livre. Tu \u00c3\u00a9tais pr\u00c3\u00a9sente et j'en ai profit\u00c3\u00a9 pour que tu me le d\u00c3\u00a9dicaces. Je voulais te dire que ton histoire m'a marqu\u00c3\u00a9e, traumatis\u00c3\u00a9e, mais je n'ai pas pu arr\u00c3\u00aater de lire. Je ne pouvais pas ignorer ce qui est arriv\u00c3\u00a9. Malgr\u00c3\u00a9 tout tu t'en es sortie, \u00c3\u00a9corch\u00c3\u00a9e par ton pass\u00c3\u00a9, mais tu es encore l\u00c3\u00a0. Je te trouve forte et ce fut un honneur de te rencontrer. :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Emillie Ruotal",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/emillieruotal_886141408136808",
+  "magic_words": [
+    
+  ]
+}

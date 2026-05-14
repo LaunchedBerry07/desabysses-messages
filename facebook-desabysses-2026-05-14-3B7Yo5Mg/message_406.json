@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Karinne Depatie"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Karinne Depatie",
+      "timestamp_ms": 1444174656646,
+      "content": "\u00f3\u00be\u008c\u00b5",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444174437701,
+      "content": "Merci beaucoup Karinne!!!! C'est grandement appr\u00c3\u00a9ci\u00c3\u00a9!!! J'esp\u00c3\u00a8re aussi que \u00c3\u00a7a conscientisera et sensibilisera beaucoup de personnes!!! En tout cas, merci de votre soutien! Et je vous souhaite \u00c3\u00a9galement une merveilleuse vie :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Karinne Depatie",
+      "timestamp_ms": 1443536357747,
+      "content": "Bonjour arielle je voulais juste te dire a quel point je suis de tout coeur avec toi...tu es un exemple de courage pour des milliers de filles et j espere que les parents et enfants liront ton livre et en prendront pleinement conscience et agiront en cons\u00c3\u00a9quence. ...merci mille fois de partager ton histoire avec mous et encore une fois.....bravo bravo et bravo....j espere que ta vie presente et futur te r\u00c3\u00a9serve du bons et du positif...laches pas . Gros gros calin",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Karinne Depatie",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/karinnedepatie_1123878310959086",
+  "magic_words": [
+    
+  ]
+}

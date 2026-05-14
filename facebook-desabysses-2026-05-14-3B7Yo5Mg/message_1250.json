@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Tiffany Rose"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Tiffany Rose",
+      "timestamp_ms": 1454460221914,
+      "content": "Comment tu as fais pour trouver la force et le courage de te sortir de tout ca",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Tiffany Rose",
+  "is_still_participant": false,
+  "thread_path": "inbox/tiffanyrose_206318399720230",
+  "magic_words": [
+    
+  ]
+}

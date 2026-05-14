@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Laurence Langlois-Pratte"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Laurence Langlois-Pratte",
+      "timestamp_ms": 1454456826994,
+      "content": "http://www.journaldemontreal.com/2016/02/02/laval-une-ado-de-14-ans-portee-disparue",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Laurence Langlois-Pratte",
+  "is_still_participant": false,
+  "thread_path": "inbox/laurencelangloispratte_10153570725019051",
+  "magic_words": [
+    
+  ]
+}

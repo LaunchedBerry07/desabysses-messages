@@ -1,0 +1,74 @@
+{
+  "participants": [
+    {
+      "name": "Emgi Bert"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Emgi Bert",
+      "timestamp_ms": 1454729235258,
+      "content": "xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Emgi Bert",
+      "timestamp_ms": 1454729233828,
+      "content": "si je peux t'aider en quoi que ce soit.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Emgi Bert",
+      "timestamp_ms": 1454729216535,
+      "content": "et le plus important c'est que tu n'en doute pas...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Emgi Bert",
+      "timestamp_ms": 1454729192517,
+      "content": "tu es probablement une fille merveilleuse et forte....",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Emgi Bert",
+      "timestamp_ms": 1454729157145,
+      "content": "je t'aurais serr\u00c3\u00a9 dans mes bras en te voyant \u00c3\u00a0 la t\u00c3\u00a9t\u00c3\u00a9",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Emgi Bert",
+      "timestamp_ms": 1454729121047,
+      "content": "toi, tu as retenu mon attention et tu m'a inspir\u00c3\u00a9 dans ce que je vie, ce que je suis.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Emgi Bert",
+      "timestamp_ms": 1454729083927,
+      "content": "a entendre......",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Emgi Bert",
+      "timestamp_ms": 1454729078138,
+      "content": "Bonsoir...quel courage! bravo tout d'abord d'avoir eu le courage de tout ce que tu as fait....de tes 14 ans jusqu'\u00c3\u00a0 Maintenant. je sais qu'il y a beaucoup de travail \u00c3\u00a0 faire dans une vie et beaucoup de choses \u00c3\u00a0 voir et",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Emgi Bert",
+  "is_still_participant": false,
+  "thread_path": "inbox/emgibert_10154116642056996",
+  "magic_words": [
+    
+  ]
+}

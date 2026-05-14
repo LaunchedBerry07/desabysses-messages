@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1452479013523,
+      "content": "Salut jai lu ton livre et je me suis reconnue dans ton histoire. Jai toujours voulu \u00c3\u00a9crire un livre, je trouve que tu \u00c3\u00a9cris franchement .. Jai faite 7 mois de therapie il me reste deux mois a Portage. Jaimerais savoir tu es rendue a quel age aujourdhui",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/facebookuser_1663440600611812",
+  "magic_words": [
+    
+  ]
+}

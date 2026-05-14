@@ -1,0 +1,85 @@
+{
+  "participants": [
+    {
+      "name": "Magalie Julien"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Magalie Julien",
+      "timestamp_ms": 1525456829623,
+      "content": "Merci beaucoup si vous r\u00c3\u00a9pondez \u00c3\u00a0 ces questions car je ne les ai pas trouver",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Magalie Julien",
+      "timestamp_ms": 1525456800513,
+      "content": "Si vous avez le temps, voici les informations qu\u00e2\u0080\u0099il me manque sur vous: votre lieu et date de naissance",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Magalie Julien",
+      "timestamp_ms": 1525453035312,
+      "content": "???",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Magalie Julien",
+      "timestamp_ms": 1525452844492,
+      "content": "*mes",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Magalie Julien",
+      "timestamp_ms": 1525452832053,
+      "content": "Ok merci mais est-ce que je peux vous posez mais questions tout de suite sur Facebook?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1525452694919,
+      "content": "Si l'objet de votre message n\u00c3\u00a9cessite une r\u00c3\u00a9ponse plus rapide, ou si vous souhaitez obtenir des renseignements au sujet de mes conf\u00c3\u00a9rences ou obtenir une entrevue, veuillez m'envoyer un courriel \u00c3\u00a0 arielle@arielledesabysses.com.\nMerci!\nArielle Desabysses",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1525452694516,
+      "content": "Bonjour,\nVotre message a bien \u00c3\u00a9t\u00c3\u00a9 re\u00c3\u00a7u. Une t\u00c3\u00a2che a \u00c3\u00a9t\u00c3\u00a9 cr\u00c3\u00a9\u00c3\u00a9e dans mon syst\u00c3\u00a8me de gestion; vous recevrez une r\u00c3\u00a9ponse d'ici 11 May / 12:51.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1525452688971,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Magalie Julien",
+      "timestamp_ms": 1525452688639,
+      "content": "Bonjour Arielle,\nJe m\u00e2\u0080\u0099appelle Magalie , j\u00e2\u0080\u0099ai 13 ans et je vais \u00c3\u00a0 l\u00e2\u0080\u0099\u00c3\u00a9cole marguerite bougeoys. Je vous ai \u00c3\u00a9crit il y quelques jours sur www.arielledesabysses.com mais vous ne m\u00e2\u0080\u0099avez toujours pas r\u00c3\u00a9pondue... s.v.p pouvez vous r\u00c3\u00a9pondre \u00c3\u00a0 mes questions car mon travaille est \u00c3\u00a0 remettre lundi...\n\nMerci",
+      "share": {
+        "link": "http://www.arielledesabysses.com/",
+        "share_text": "Services linguistiques et bureautiques Arielle Desabysses : r\u00c3\u00a9daction / writing, r\u00c3\u00a9vision / editing, traduction / translation, layout / mise en page.."
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Magalie Julien",
+  "is_still_participant": false,
+  "thread_path": "inbox/magaliejulien_485700638499662",
+  "magic_words": [
+    
+  ]
+}

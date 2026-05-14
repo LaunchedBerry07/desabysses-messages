@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "S\u00c3\u00a9bastien-John Bruneau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "S\u00c3\u00a9bastien-John Bruneau",
+      "timestamp_ms": 1449067530040,
+      "content": "comme je disait a suzie tanto",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449029335953,
+      "content": "Effectivement, tout ce passe dans l'ombre, sinon \u00c3\u00a7a ne se passerais pas. merci encore :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "S\u00c3\u00a9bastien-John Bruneau",
+      "timestamp_ms": 1446413453649,
+      "content": "j'ai habiter a mtl-nord et rdp dans ce temps la, c'est triste de savoir que sa se passai a cot\u00c3\u00a9 de chez nous et que jai jamais vue sa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446410613841,
+      "content": "Merci, c'est gentil :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "S\u00c3\u00a9bastien-John Bruneau",
+      "timestamp_ms": 1446401776544,
+      "content": "mes sympathie pour ton histoire",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "S\u00c3\u00a9bastien-John Bruneau",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/sebastienjohnbruneau_1081500591869773",
+  "magic_words": [
+    
+  ]
+}

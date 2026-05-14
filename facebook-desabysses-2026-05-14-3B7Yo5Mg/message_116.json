@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Brigitte Boucher"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452972919874,
+      "content": "Merci beaucoup, Brigitte! J'esp\u00c3\u00a8re aussi que mon livre pourra en aider plusieurs! Prenez bien soin de vous et de votre famille :) La vie est courte et fragile.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Brigitte Boucher",
+      "timestamp_ms": 1452730859574,
+      "content": "Bonjour arielle je viens de terminer ton livre et je suis sans mot.Cest \u00c3\u00a9pouvantable et ayant des ados on y pense et on veut pas que \u00c3\u00a7a leur arrive.Je suis vraiment content que vous s'en soyez sortie et je suis persuader que votre livre aidera d'autre adolescente.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Brigitte Boucher",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/brigitteboucher_10205990870838630",
+  "magic_words": [
+    
+  ]
+}

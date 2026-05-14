@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Aeshma Daeva"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1483222888800,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Aeshma Daeva",
+      "timestamp_ms": 1483222888441,
+      "content": "Joyeux No\u00c3\u00abl, bonne et heureuse ann\u00c3\u00a9e. Sant\u00c3\u00a9, bonheur, amour et amiti\u00c3\u00a9 en 2017. Mettre votre doigt sur le message pour le passer \u00c3\u00a0 vos proches.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1483115057964,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Aeshma Daeva",
+      "timestamp_ms": 1483115057546,
+      "content": "Bonjour Arielle! Je viens de terminer votre livre (qui soit dit en passant ne m'a pris qu'une nuit \u00c3\u00a0  lire) et j'esp\u00c3\u00a8re seulement que le temps r\u00c3\u00a9ussi \u00c3\u00a0 gu\u00c3\u00a9rir vos blessures doucement mais s\u00c3\u00bbrement... J'imagine qu'il restera toujours certaines cicatrices mais qu'\u00c3\u00a9ventuellement, cette personne sp\u00c3\u00a9ciale finira par arriver dans votre vie et y donner un nouveau souffle, une nouvelle vie... J'ai \u00c3\u00a9t\u00c3\u00a9e tr\u00c3\u00a8s touch\u00c3\u00a9e par les \u00c3\u00a9motions d\u00c3\u00a9crites dans votre livre car je m'y retrouvais un peu. Rien d'aussi grave que ce que vous avez v\u00c3\u00a9cu, mais c'\u00c3\u00a9tait un peu comme exorciser quelques mauvais souvenirs que de lire votre histoire... J'esp\u00c3\u00a8re sinc\u00c3\u00a8rement que vous trouverez le bonheur! \nD'une lectrice qui admire et f\u00c3\u00a9licite votre initiative et votre courage!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Aeshma Daeva",
+  "is_still_participant": false,
+  "thread_path": "inbox/aeshmadaeva_10158124176180121",
+  "magic_words": [
+    
+  ]
+}

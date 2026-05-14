@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Tamara Alteresco"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1492027516423,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Tamara Alteresco",
+      "timestamp_ms": 1492027515737,
+      "content": "bonjour arielle, j'espere que vous allez bien. Je suis journaliste a Radio canada et j'aimerais vous parler d'un reprtage que je pr\u00c3\u00a9pare au sujet de la traite des personnes. Est ce possible de vous joindre au telephone et si oui quand demain auriez vous le temps de me parler pour que je vous explique le contenu...merci, Tamara Alteresco",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Tamara Alteresco",
+  "is_still_participant": false,
+  "thread_path": "inbox/tamaraalteresco_10155071821360586",
+  "magic_words": [
+    
+  ]
+}

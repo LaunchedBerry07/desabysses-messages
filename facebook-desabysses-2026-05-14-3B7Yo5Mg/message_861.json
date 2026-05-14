@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Juliette Pigeon"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1575075987122,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Juliette Pigeon",
+      "timestamp_ms": 1575075986622,
+      "content": "Bonjour, j\u00e2\u0080\u0099ai enfin termin\u00c3\u00a9e de livre votre livre, j\u00e2\u0080\u0099ai rarement eu autant d\u00e2\u0080\u0099\u00c3\u00a9motions devant un livre. Votre livre m\u00e2\u0080\u0099a touch\u00c3\u00a9e \u00c3\u00a0 un plus au point. Je suis une jeune de 14 ans, et ce livre m\u00e2\u0080\u0099a ouvert l\u00e2\u0080\u0099esprit. J\u00e2\u0080\u0099ai pas eu la vie facile et j\u00e2\u0080\u0099ai penser plusieurs fois a n\u00e2\u0080\u0099en finir, bien que se sois bien diff\u00c3\u00a9rent de votre situation, je voulais vous faire pars que maintenant avoir finit votre livre. Je vois en vous une grande force et beaucoup de courage. Je m\u00e2\u0080\u0099imagine m\u00c3\u00aame pas \u00c3\u00a0 quelle point cela a du \u00c3\u00aatre dure. Vous \u00c3\u00aates une h\u00c3\u00a9ro\u00c3\u00afne pour moi. Votre livre \u00c3\u00a0 changer la fa\u00c3\u00a7on dont je voyais les choses. Et probablement la vision de plusieurs d\u00e2\u0080\u0099autres personnes. Je vous admires pour votre courage, votre foie et votre d\u00c3\u00a9termination. J\u00e2\u0080\u0099\u00c3\u00a8spere pour vous que vous vivez vraiment bien, et que votre pass\u00c3\u00a9 ne vous touche pas trop...Vous avez passer \u00c3\u00a0 travers des aventures dont personnes n\u00e2\u0080\u0099aurait voulu en sortir, sauf vous, vous avez choisi de continuer sans abandonner. Je vous souhaite une bonne continuation. Merci. \nJuliette :))",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Juliette Pigeon",
+  "is_still_participant": false,
+  "thread_path": "inbox/juliettepigeon_163891538017606",
+  "magic_words": [
+    
+  ]
+}

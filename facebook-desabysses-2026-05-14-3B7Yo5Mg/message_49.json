@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Amy Ethier-Bergeron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Amy Ethier-Bergeron",
+      "timestamp_ms": 1449435968016,
+      "content": "Cest pas grave. Merci toi aussi \u00e2\u0098\u00ba",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449435940219,
+      "content": "Awwwww je suis sinc\u00c3\u00a8rement d\u00c3\u00a9sol\u00c3\u00a9e!!!! Je me suis perdue dans tous ces messages... Merci de votre soutien! Prenez bien soin de vous!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amy Ethier-Bergeron",
+      "timestamp_ms": 1449432513169,
+      "content": "Oui. Mais ton entrevue aupr\u00c3\u00a8s du Journal de Montr\u00c3\u00a9al a port\u00c3\u00a9 fruit et nous as \u00c3\u00a9norm\u00c3\u00a9ment aid\u00c3\u00a9 dans nos analyses!! Merci quand m\u00c3\u00aame, j'ai l'intention de lire ton livre \u00f3\u00be\u008d\u0087",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449432450468,
+      "content": "J'ai \u00c3\u00a9t\u00c3\u00a9 surcharg\u00c3\u00a9e ces derniers mois... Suis-je trop tard pour vous aider?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amy Ethier-Bergeron",
+      "timestamp_ms": 1446474880137,
+      "content": "Bonjour! Je veux uniquement vous avertir que j'ai d\u00c3\u00a9j\u00c3\u00a0 communiqu\u00c3\u00a9 avec vous par gmail, mais je met toute les chances de mon c\u00c3\u00b4t\u00c3\u00a9 et je m'essaie par ici \u00c3\u00a9galement. Je suis \u00c3\u00a9tudiante au c\u00c3\u00a9gep et j'effectue une recherche sur le trafic humain dans le cadre de mon cour M\u00c3\u00a9thodes de recherche en sciences humaines. Mon \u00c3\u00a9quipe et moi serions extr\u00c3\u00aamement int\u00c3\u00a9ress\u00c3\u00a9 \u00c3\u00a0 vous recevoir pour une entrevue. Vous trouverez les d\u00c3\u00a9tails concernant l'entrevue dans le gmail que je vous ai envoy\u00c3\u00a9.\nMerci beaucoup.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Amy Ethier-Bergeron",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/amyethierbergeron_10208060536209897",
+  "magic_words": [
+    
+  ]
+}

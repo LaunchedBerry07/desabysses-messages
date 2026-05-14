@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1450178539303,
+      "content": "Je suis malade depuis 2 ans de toute sa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1450178503018,
+      "content": "Toute mes probl\u00c3\u00a8me son devenue des probl\u00c3\u00a8me de Santer d\u00c3\u00a9pression crise d'angoisse etc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449981147257,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! \n\nEst-ce que \u00c3\u00a7a va mieux aujourd'hui avec votre p\u00c3\u00a8re?\n\nPrenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449455182998,
+      "content": "Bonjour R\u00c3\u00a9becca,\n\nAujourd'hui, comment est votre relation avec votre p\u00c3\u00a8re?\n\nDans tous les cas, je vous remercie de votre soutien et compassion! \u00c3\u0087a fait vraiment chaud au coeur!\n\nPrenez bien soin de vous. La vie est courte et fragile. :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1447456733390,
+      "content": "Moi qui lit jamais ton histoire ma compl\u00c3\u00a8tement hypnotiser sans m\u00c3\u00aame pouvoir m'arr\u00c3\u00aater j'ai tout lu d'un coup j'avais l'impression de vivre les m\u00c3\u00aame sentiment que toi \u00c3\u00a0 mon adolescence moi et mon p\u00c3\u00a8re setais l'enfer et j'avais l'envie pr\u00c3\u00a9sente de lui faire face contre son agressivit\u00c3\u00a9 et seule moi n'avais pas l'aire de comprendre le pourquoi de son agressivit\u00c3\u00a9 envers moi brefr sa toucher",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_10153579402923463",
+  "magic_words": [
+    
+  ]
+}

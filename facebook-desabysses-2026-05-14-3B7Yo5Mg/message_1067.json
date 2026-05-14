@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Michelle Gervais"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Michelle Gervais",
+      "timestamp_ms": 1446501835736,
+      "content": "Bonjour, je dois admettre que je vous trouve tr\u00c3\u00a8s courageuse d'avoir partag\u00c3\u00a9 ce qu'aucun mot ne saurait d\u00c3\u00a9crite comme souffrance et atrocit\u00c3\u00a9 que vous avez v\u00c3\u00a9cu.  J'esp\u00c3\u00a8re que cela aura pour effet de sensibiliser les gens \u00c3\u00a0 ce qui se passe tout pr\u00c3\u00a8s de nous.. vous \u00c3\u00aates un mod\u00c3\u00a8le de pers\u00c3\u00a9v\u00c3\u00a9rance et de r\u00c3\u00a9silience.  Je vous souhaite tout ce qu'il y a de plus beaux et qui vous comble de tout ce dont vous avez besoin.  Michelle",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Michelle Gervais",
+  "is_still_participant": false,
+  "thread_path": "inbox/michellegervais_10153215246333861",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "Helena La Mer"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Helena La Mer",
+      "timestamp_ms": 1446488173563,
+      "content": "https://www.facebook.com/De-La-Rue-a-La-Mer-725404360904286/?fref=ts",
+      "share": {
+        "link": "https://facebook.com/100068444021232"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Helena La Mer",
+      "timestamp_ms": 1446488023963,
+      "content": "salut ,peux tu m,envoyer une demande jai vecu ca moi aussi merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Helena La Mer",
+  "is_still_participant": false,
+  "thread_path": "inbox/helenalamer_901254929956896",
+  "magic_words": [
+    
+  ]
+}

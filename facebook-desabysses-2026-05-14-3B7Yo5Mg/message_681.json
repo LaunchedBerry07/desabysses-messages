@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1484977742839,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1484977741898,
+      "content": "je vous respect beaucoup jais lue 4 fois votre livre vremain bon je suis en centre jeunesse depuis 5 ans et ses lenfere jais faite pleusire sejour dencardrement intensif et un sejour de 6 mois et pleusieure autre je me ment beaucoup beaucoup trop a danger la dpj detruit ma famille me detruit vous ette une exemple pour moi au a pas le meme genre de histoire mais tu est sorti vivante de ton long combat ton livre est telleemnt pronfonde jais faite pleusieure tentative de suicide tres dangereux que jais presque menvoler je me automutile enormement jais eu beucoup de point javale beaucoup de choses vise tres grosse lame battrie acide etc.. je me ment des choses dans le nez et je met des lame dans mon nez jais eu 2 operation jais faite des fugue a lecole je consommais beaucoup la dpj je suis tanner deux il me detruit il detruit ma famille jais vecu plusiuere agression et abus sexuel et beaucoup de intimidation a lecole je fait de grosse  crise de panique jais un trouble de lattachement un TPL trouble de laguage un trouble danxiete un trouble de compulsif jais pleusieure trouble mais mon plus grond trouble ses TPL TAG vous ette quellequn pour moi de gagnate je vous respect beaucoup",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_1840478606231973",
+  "magic_words": [
+    
+  ]
+}

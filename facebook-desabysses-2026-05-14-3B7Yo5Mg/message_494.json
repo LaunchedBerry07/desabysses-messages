@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Maude L\u00c3\u00a9veill\u00c3\u00a9-Percy"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443741809153,
+      "content": "Crois-moi, c'est pas toujours facile lol... Mais merci beaucoup pour tes beaux mots!!! C'est vraiment gentil!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Maude L\u00c3\u00a9veill\u00c3\u00a9-Percy",
+      "timestamp_ms": 1443673808950,
+      "content": "Ton t\u00c3\u00a9moignage m'a tellement \u00c3\u00a9mu... T'es une personne forte, sens\u00c3\u00a9e, et tellement charmante... Malgr\u00c3\u00a9 toutes les \u00c3\u00a9preuves, tu as su continuer et toujours avancer. Je te f\u00c3\u00a9licite! Des gens forts, et aussi courageux sont rare!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Maude L\u00c3\u00a9veill\u00c3\u00a9-Percy",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/maudeleveillepercy_10207810784284865",
+  "magic_words": [
+    
+  ]
+}

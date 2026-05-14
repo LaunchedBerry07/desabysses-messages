@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446741031928,
+      "content": "Je tennais \u00c3\u00a0 te dire que tu es une femme vraiment forte. Tu as plus de vies que qui compte de ton \u00c3\u00a2ge avec tous ce que tu as v\u00c3\u00a9cues. Je n'en revient pas!!!! F\u00c3\u00a9licitation pour ton courage et ta d\u00c3\u00a9termination \u00c3\u00a0 avancer . xxx\n\nj'aurais une petite question :) ou peut -on retrouver ton livre? Car au Wal-Mart et Costco , je ne l'ai pas vue. Merci :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_10208401616101870",
+  "magic_words": [
+    
+  ]
+}

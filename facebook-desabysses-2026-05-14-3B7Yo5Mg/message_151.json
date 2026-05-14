@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Alex Beerli"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Alex Beerli",
+      "timestamp_ms": 1453809002948,
+      "content": "Bonjour Arielle, je viens de lire votre article partag\u00c3\u00a9 par une amie via Facebook. Je suis choqu\u00c3\u00a9e de ce que vous avez d\u00c3\u00bb traverser mais je trouve que vous faites bien d'avoir \u00c3\u00a9crit un livre sur ce sujet. J'esp\u00c3\u00a8re pouvoir le trouver en France. Merci d'avoir partag\u00c3\u00a9 cette terrible \u00c3\u00a9preuve et permettre ainsi peut \u00c3\u00aatre de rendre les gens plus attentif \u00c3\u00a0 ce qui pourrait se passer...\nBon courage \u00c3\u00a0 vous pour la suite.\nSinc\u00c3\u00a8rement,\nAlexandra",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Alex Beerli",
+  "is_still_participant": false,
+  "thread_path": "inbox/alexbeerli_1050610255001889",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Magalie Poulin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Magalie Poulin",
+      "timestamp_ms": 1449114159544,
+      "content": "\u00c3\u00a7a fait plaisir :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Magalie Poulin",
+      "timestamp_ms": 1449114147497,
+      "content": "You can now message and call each other and see info like Active Status and when you've read messages.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449114114734,
+      "content": "Un gros merci pour tes mots d'encouragements. C'est tr\u00c3\u00a8s appr\u00c3\u00a9ci\u00c3\u00a9. :) Je vous souhaite aussi tout le bonheur du monde!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Magalie Poulin",
+      "timestamp_ms": 1448423632962,
+      "content": "Je voulais simplement te f\u00c3\u00a9liciter pour ton livre. Tu mentionnes que c'est un accomplissement pour toi d'avoir compl\u00c3\u00a9ter cette autobiographie et qu'en plus elle soit publi\u00c3\u00a9e. Ton histoire est troublante.. boulversante. Il est CERTAIN que je la partagerai avec mon entourage, car moi-m\u00c3\u00aame je n'\u00c3\u00a9tais pas au courant de toutes les cruaut\u00c3\u00a9s qui se commettent dans nos r\u00c3\u00a9gions..\nJe te f\u00c3\u00a9licite pour ton courage et ta volont\u00c3\u00a9 de continuer \u00c3\u00a0 avancer dans la vie. Je te souhaite que du bonheur pour les ann\u00c3\u00a9es \u00c3\u00a0 venir. \n\nMerci! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Magalie Poulin",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/magaliepoulin_10153157468250718",
+  "magic_words": [
+    
+  ]
+}

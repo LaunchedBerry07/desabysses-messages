@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Francois Bourassa"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1552921032202,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Francois Bourassa",
+      "timestamp_ms": 1552921031320,
+      "content": "Ta force repr\u00c3\u00a9sente le plus beau cadeau du ciel pour celles autour de toi Arielle.\nPas tr\u00c3\u00a8s original je sais mais les \"vraies choses\" m'int\u00c3\u00a9ressent avant tout.\nTe dire combien je suis fier de toi est la raison de mon message...for whatever that's worth.\n\nAussi, j'ai remarqu\u00c3\u00a9 que ton site n'\u00c3\u00a9tait pas h\u00c3\u00a9berg\u00c3\u00a9 pr\u00c3\u00a9sentement.\nC'est probablement qqch que tu aimerais j'imagine.\nSi tu veux, je pourrai voir \u00c3\u00a0 ce que tu puisses l'h\u00c3\u00a9berger au m\u00c3\u00aame endroit que moi aux US.\nIl t'en coutera environ $5/mois avec bande illimit\u00c3\u00a9e, toutes les adresses emails que tu as besoins et ton adresse web tel qu'elle est pr\u00c3\u00a9sentement.\nAucun frais de transfert.\n\nSi jamais \u00c3\u00a7a pourrait t'aider un peu ma belle. \n\nF\u00c3\u00a9licitation \u00c3\u00a0 toi et n'oublies surtout pas de te donner le droit d'\u00c3\u00aatre fatigu\u00c3\u00a9e toi aussi parfois \u00f0\u009f\u0098\u008e\n\nF",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Francois Bourassa",
+  "is_still_participant": false,
+  "thread_path": "inbox/francoisbourassa_2122945571122587",
+  "magic_words": [
+    
+  ]
+}

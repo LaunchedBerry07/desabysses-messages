@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Jade King"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449381259585,
+      "content": "La promo de mon livre est enfin termin\u00c3\u00a9e! Mercredi soir, est-ce trop tard pour vous?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jade King",
+      "timestamp_ms": 1448387101048,
+      "content": "Le travail est \u00c3\u00a0 remettre aux alentours du 15 d\u00c3\u00a9cembre (Avec les gr\u00c3\u00a8ves qu'il y a eu, c'est un peu flou) Ma disponibilit\u00c3\u00a9 sera ta disponibilit\u00c3\u00a9 !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1448082610966,
+      "content": "\u00c3\u0087a me ferait vraiment plaisir, mais, comme vous l'avez dit, mon horaire est quelque peu surcharg\u00c3\u00a9... Quelle est la date de remise de votre travail? Combien de temps disposons-nous pour avoir cet entretien?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jade King",
+      "timestamp_ms": 1447435039216,
+      "content": "Bonjour Arielle, nous sommes quatre \u00c3\u00a9tudiants en technique de travail social au C\u00c3\u00a9gep du Vieux-Montr\u00c3\u00a9al. Dans le cadre de notre cours de sensibilisation aux probl\u00c3\u00a8mes sociaux, nous faisons un travail sur la traite humaine et par heureux hasard, le jour o\u00c3\u00b9 on a re\u00c3\u00a7u le sujet je suis tomb\u00c3\u00a9e sur ton article dans le JDM et j'ai \u00c3\u00a9t\u00c3\u00a9 tr\u00c3\u00a8s touch\u00c3\u00a9s par ton histoire. J'en ai discut\u00c3\u00a9 avec mes coll\u00c3\u00a8gues et on appr\u00c3\u00a9cierait vraiment avoir une entrevue avec toi pour ajouter \u00c3\u00a0 notre travail. Je me doute bien que tu dois \u00c3\u00aatre tr\u00c3\u00a8s occup\u00c3\u00a9e mais \u00c3\u00a7a ferait vraiment notre bonheur d'entendre ton histoire de ta voix et la partager avec nos coll\u00c3\u00a8gues en TTS. Merci !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jade King",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/jadeking_982542481807197",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Andr\u00c3\u00a9anne C\u00c3\u00b4t\u00c3\u00a9"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1498844351406,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Andr\u00c3\u00a9anne C\u00c3\u00b4t\u00c3\u00a9",
+      "timestamp_ms": 1498844350017,
+      "content": "Je viens de termin\u00c3\u00a9 ton livre,  tu es vraiment une personne courageuse! J'ai pleur\u00c3\u00a9 une coupe de fois pendant ma lecture.. Tu m'as fait vivre pleins d'\u00c3\u00a9motion.. Surtout de la rage en vers l'humanit\u00c3\u00a9. De la rage en vers les adultes qui auraient d\u00c3\u00bb t'aider au lieu de t'enfoncer. Je te f\u00c3\u00a9licite d'avoir eu le courage de te sauver quand tu etais dans cette cave! \u00f0\u009f\u0092\u008b Tu es un inspiration et d'une grande intelligence! C'est pas tout le monde qui aurait eu du courage pour faire ce que tu as fait dans cette cave !!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Andr\u00c3\u00a9anne C\u00c3\u00b4t\u00c3\u00a9",
+  "is_still_participant": false,
+  "thread_path": "inbox/andreannecote_787203118116156",
+  "magic_words": [
+    
+  ]
+}

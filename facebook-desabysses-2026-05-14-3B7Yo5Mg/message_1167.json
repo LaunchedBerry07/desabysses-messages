@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Saadia Ouici"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Saadia Ouici",
+      "timestamp_ms": 1451184421754,
+      "content": "je viens tout juste de terminer la lecture de ton livre que j'ai acheter il y a 3jours.. Je suis totalement aneantis de voir ce qui a pu t'arriver mais jai d'un autre coter adorer la lecture que tu nous as offert.. Juste wow.. j'espere te relire!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Saadia Ouici",
+  "is_still_participant": false,
+  "thread_path": "inbox/saadiaouici_10153841116028588",
+  "magic_words": [
+    
+  ]
+}

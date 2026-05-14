@@ -1,0 +1,44 @@
+{
+  "participants": [
+    {
+      "name": "Genevi\u00c3\u00a8ve Gendron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Genevi\u00c3\u00a8ve Gendron",
+      "timestamp_ms": 1606055357441,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1606055333813,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Genevi\u00c3\u00a8ve Gendron",
+      "timestamp_ms": 1606055333310,
+      "content": "Bonjour Arielle j\u00e2\u0080\u0099ai lue un peux sur Facebook de ta fugue et le cauchemar que t\u00e2\u0080\u0099a d\u00c3\u00bb vivre. J\u00e2\u0080\u0099ai des frissons \nJ\u00e2\u0080\u0099aimerais avoir ton livre",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Genevi\u00c3\u00a8ve Gendron",
+  "is_still_participant": false,
+  "thread_path": "inbox/genevievegendron_10158734477430692",
+  "magic_words": [
+    
+  ]
+}

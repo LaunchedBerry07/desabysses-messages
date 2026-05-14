@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Lucie Tremblay"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Lucie Tremblay",
+      "timestamp_ms": 1455200316779,
+      "content": "PS je ne demande pas de r\u00c3\u00a9ponse...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455200294807,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Lucie Tremblay",
+      "timestamp_ms": 1455200293903,
+      "content": "Un petit mot pour remercier d'avoir  eu le courage de r\u00c3\u00a9v\u00c3\u00a9ler ton histoire si triste (triste est un euph\u00c3\u00a9misme) et te souhaiter bon courage chaque matin.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Lucie Tremblay",
+  "is_still_participant": false,
+  "thread_path": "inbox/lucietremblay_10153488634288920",
+  "magic_words": [
+    
+  ]
+}

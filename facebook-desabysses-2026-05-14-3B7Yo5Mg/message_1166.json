@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Roxanne Proulx"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1468368452201,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Roxanne Proulx",
+      "timestamp_ms": 1468368451713,
+      "content": "Plus t\u00c3\u00b4t aujourd'hui j'ai acheter ton livre. Je l'ai d\u00c3\u00a9j\u00c3\u00a0 terminer et sinc\u00c3\u00a8rement, je suis sans mot. Je ne comprends pas comment des \u00c3\u00aatres humains peuvent \u00c3\u00aatre aussi sans coeur. Tout au long de ma lecture, je me demandais comment quelqu'un pouvait supporter de tels atrocit\u00c3\u00a9s. Je ne sais vraiment pas ce que j'aurais fait, \u00c3\u00aatre \u00c3\u00a0 ta place. \u00c3\u0087a prouve qu'il y a toujours pire que sois. Merci d'avoir partager ton histoire pour que d'autres personnes, comme moi, puisse se rendent compte que les pires situations peuvent arriv\u00c3\u00a9es \u00c3\u00a0 n'importe qui, n'importe quand. Et, je ne comprends pas comment certaines personnes qui ont lu, ou pas, ton livre peuvent dire que tu as tout inventer! Sur ce, je te souhaite une bonne soir\u00c3\u00a9e et j'ai espoir que ton partage pourras aider d'autres personnes dans le besoin.\u00f3\u00be\u008c\u00b5",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Roxanne Proulx",
+  "is_still_participant": false,
+  "thread_path": "inbox/roxanneproulx_1581668092126720",
+  "magic_words": [
+    
+  ]
+}

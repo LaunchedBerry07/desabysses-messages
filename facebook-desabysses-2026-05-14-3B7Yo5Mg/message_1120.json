@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Olivia Nguonly"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1471009059764,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Olivia Nguonly",
+      "timestamp_ms": 1471009059493,
+      "content": "Bonjour, Je vous avais \u00c3\u00a9crit sur votre autre profil, mais je ne suis plus certaine qu'il soit actif, alors je vous envoie mon message ici...\n\u00c2\u00abBonjour Arielle, Je voulais simplement vous dire que j'en suis aux derni\u00c3\u00a8res pages de votre livre qui me perturbe au plus haut point... Physiquement, j'ai envie de crier, de pleurer et de me lancer dans une castration de masse et mentalement, j'ai des images inspir\u00c3\u00a9s de vos \u00c3\u00a9crits qui me hantent. J'aimerais tant faire quelque chose pour que cette violence faite aux femmes cesse et que plus jamais de jeunes filles n'aient \u00c3\u00a0 vivre ce que vous avez v\u00c3\u00a9cu, m\u00c3\u00aame si je sais que c'est impossible... Je n'ai qu'une envie depuis que j'ai lu votre livre: retrouver l'homme \u00c3\u00a0 l'oeil crev\u00c3\u00a9. Sans mauvais jeu de mots, il est certain que je garderai l'oeil ouvert toute ma vie. Ce serait compliqu\u00c3\u00a9 \u00c3\u00a0 raconter, mais depuis que je vous lis, plusieurs co\u00c3\u00afncidences en rapport \u00c3\u00a0 votre roman se sont produites dans ma vie et je ne sais trop comment les interpr\u00c3\u00a9ter. Bref, merci pour votre t\u00c3\u00a9moignage et je vous souhaite beaucoup de courage et d'amour dans votre nouvelle vie!\u00c2\u00bb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Olivia Nguonly",
+  "is_still_participant": false,
+  "thread_path": "inbox/olivianguonly_10154533322607147",
+  "magic_words": [
+    
+  ]
+}

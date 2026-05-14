@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Pamela NP"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1465217385728,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pamela NP",
+      "timestamp_ms": 1465217385163,
+      "content": "Salut arielle j'ai lus ton livre 14 ans et port\u00c3\u00a9e disparue et j'ai adorer je l'ai literalement d\u00c3\u00a9vorer,je me reconais beaucoup dans ton histoire et je t'encourage a continuer cette lutte contre le monde des gagnes de rues.la web serie est une merveilleuse idee tu pourrais meme faire un film.je ne peu cesser de me demander ce qui ces passer par la suite ,tout ces gens qui ton fait du mal durant cette fugue,autant garcon que fille,a tu porter pleinte ? Est tu deja retourne sur le site ou tout ces attriciter on eu lieux? Avec tout mon respect ,tu une une vrai heroine pour le quebec et plus encore",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Pamela NP",
+  "is_still_participant": false,
+  "thread_path": "inbox/pamelanp_1420171991333698",
+  "magic_words": [
+    
+  ]
+}

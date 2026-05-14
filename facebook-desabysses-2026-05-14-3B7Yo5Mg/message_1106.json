@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Nicole \u00c3\u0089lise Bergeron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Nicole \u00c3\u0089lise Bergeron",
+      "timestamp_ms": 1451428211422,
+      "content": "D\u00c3\u00a9sol\u00c3\u00a9e: 2016",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nicole \u00c3\u0089lise Bergeron",
+      "timestamp_ms": 1451428144051,
+      "content": "Bonjour, je viens de terminer votre livre et j'en suis encore toute retourn\u00c3\u00a9e. F\u00c3\u00a9licitations pour ce beau travail, vous \u00c3\u00a9crivez bien, c'est fluide et \u00c3\u00a7a se lit comme un \"thriller\".  Que de souffrance pour une toute jeune femme, c'est inimaginable.  Soyez fi\u00c3\u00a8re de vous.  J'ai bient\u00c3\u00b4t 65 ans et \u00c3\u00a0 l'\u00c3\u00a2ge de 15 ans (en 1966) j'ai fait une fugue d'une semaine avec une amie et nous avons \u00c3\u00a9t\u00c3\u00a9 retrouv\u00c3\u00a9es par la police.  Est-ce \u00c3\u00a0 dire qu'en 1966, les gagns de rue n'existaient pas et ce que nous avons v\u00c3\u00a9cues ne ressemblent en rien \u00c3\u00a0 votre histoire, en ce sens que ce n'\u00c3\u00a9tait pas aussi tragique mais oui, nous nous d\u00c3\u00a9placions sur le pouce et nous avons rencontr\u00c3\u00a9 des gens, des hommes en l'occurrence, plus que mal intentionn\u00c3\u00a9s.  Mais bon, nous avons eu la chance que la police nous retrouve, somme toute, rapidement.  Vous m'avez fait revivre cette p\u00c3\u00a9riode mais ce n'est pas n\u00c3\u00a9gatif.  Je vous souhaite une tr\u00c3\u00a8s bonne ann\u00c3\u00a9e 2015 ch\u00c3\u00a8re Dame.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nicole \u00c3\u0089lise Bergeron",
+  "is_still_participant": false,
+  "thread_path": "inbox/nicoleelisebergeron_10153430182038473",
+  "magic_words": [
+    
+  ]
+}

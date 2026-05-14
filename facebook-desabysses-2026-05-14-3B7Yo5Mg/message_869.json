@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Karen Barrette"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Karen Barrette",
+      "timestamp_ms": 1547937481307,
+      "content": "On a su ce soir qu\u00e2\u0080\u0099elle se prostitue et qu\u00e2\u0080\u0099elle est sur le point de partir pour Vancouver quoi faire ?? Elle est majeur la police nous disent qu\u00e2\u0080\u0099ils peuvent rien faire ...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1547935933214,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Karen Barrette",
+      "timestamp_ms": 1547935932780,
+      "content": "Bonjour Arielle, je t\u00e2\u0080\u0099\u00c3\u00a9cris ce soir car moi et ma famille nous sommes inquiets. Ma ni\u00c3\u00a8ce est actuellement sous l\u00e2\u0080\u0099emprise d\u00e2\u0080\u0099un gang de rue, elle fait des choses croches on est inquiet je sais pas quoi faire c\u00e2\u0080\u0099est la panique ici \u00f0\u009f\u0098\u00a2\n\nJ\u00e2\u0080\u0099ai besoin de conseil pour savoir quoi faire quoi lui dire ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Karen Barrette",
+  "is_still_participant": false,
+  "thread_path": "inbox/karenbarrette_10156147269120784",
+  "magic_words": [
+    
+  ]
+}

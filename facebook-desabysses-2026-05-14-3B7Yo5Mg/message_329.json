@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Carmen Dionne"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Carmen Dionne",
+      "timestamp_ms": 1449510434273,
+      "content": "Bonjour Arielle,  Je suis une femme fin quarantaine et apr\u00c3\u00a8s avoir vu ton entrevue \u00c3\u00a0 Denis Levesque j'ai vraiment eu le go\u00c3\u00bbt d'en connaitre plus sur ton histoire.  J'ai achet\u00c3\u00a9 ton livre et je l'ai d\u00c3\u00a9vor\u00c3\u00a9 un une seule journ\u00c3\u00a9e.  Premi\u00c3\u00a8rement il est tr\u00c3\u00a8s bien \u00c3\u00a9crit, belle description et  tu as le don d'\u00c3\u00a9crire tes sentiments, j'ai vers\u00c3\u00a9 des larmes d'ailleurs \u00c3\u00a0 plusieurs reprise durant ma lecture.  Je me permets de te dire que tu ne l'a vraiment pas eu facile dans ta vie et je ne crois pas que tu l'ai chercher mais j'ai trouv\u00c3\u00a9 que tu \u00c3\u00a9tais une personne vraiment vraiment mais vraiment forte, et c'est avec cette puissance de caract\u00c3\u00a8re qui a fait que tu t'en ai sortie.  F\u00c3\u00a9licitations pour ton livre, c'est bien d'en parler et de mettre les jeunes au courant de ton exp\u00c3\u00a9riences.  Merci de m'avoir partager une partie de ta vie et de ton coeur.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Carmen Dionne",
+  "is_still_participant": false,
+  "thread_path": "inbox/carmendionne_10205705571261757",
+  "magic_words": [
+    
+  ]
+}

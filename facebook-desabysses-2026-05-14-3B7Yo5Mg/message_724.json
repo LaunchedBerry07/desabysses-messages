@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Gab Bergevin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1773104380184,
+      "content": "Bonjour,\n\nCette messagerie est actuellement inactive.\n\nPour maintenir l'int\u00c3\u00a9grit\u00c3\u00a9 de mes fronti\u00c3\u00a8res, je me d\u00c3\u00a9connecte r\u00c3\u00a9guli\u00c3\u00a8rement de cette plateforme. Votre message ne sera trait\u00c3\u00a9 qu'\u00c3\u00a0 mon retour en ligne.\n\nAu plaisir ! \u00f0\u009f\u00a4\u008d\u00e2\u009c\u00a8\n\n\u00e2\u0080\u0094\n\nRappel strict : je ne suis pas une ressource d'intervention. Si votre s\u00c3\u00a9curit\u00c3\u00a9 est menac\u00c3\u00a9e, transf\u00c3\u00a9rez imm\u00c3\u00a9diatement la gestion de la crise aux professionnels :\n\nSOS Violence Conjugale : 1 800 363-9010\n\nInfo-Social : 811, option 2\n\nPr\u00c3\u00a9vention du suicide : 1 866 277-3553",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Gab Bergevin",
+      "timestamp_ms": 1773104377096,
+      "content": "Enfaite je suis au \u00c3\u00a9tudes et j\u00e2\u0080\u0099ai d\u00c3\u00a9cider de prendre ton roman pour un examen j\u00e2\u0080\u0099ai besoin d\u00e2\u0080\u0099une biographie mais malheureusement je ne trouve rien sur internet alors j\u00e2\u0080\u0099ai penser te contacter directement :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1773104239923,
+      "content": "Oui! Envoie-moi un message \u00c3\u00a0 l'adresse courriel : arielledesabysses@gmail.com",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Gab Bergevin",
+      "timestamp_ms": 1773104236171,
+      "content": "Est-ce que tu donnes des conf\u00c3\u00a9rences ou des entrevues?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Gab Bergevin",
+  "is_still_participant": false,
+  "thread_path": "inbox/gabbergevin_1469562781849295",
+  "magic_words": [
+    
+  ]
+}

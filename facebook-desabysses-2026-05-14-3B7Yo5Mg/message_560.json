@@ -1,0 +1,60 @@
+{
+  "participants": [
+    {
+      "name": "Patrice Duquette"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Patrice Duquette",
+      "timestamp_ms": 1451328701077,
+      "content": "Pourquoi?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patrice Duquette",
+      "timestamp_ms": 1451328655543,
+      "content": "You can now message and call each other and see info like Active Status and when you've read messages.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449983833110,
+      "content": "Merci?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patrice Duquette",
+      "timestamp_ms": 1446411328446,
+      "content": "Merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446411201001,
+      "content": "Bonjour!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patrice Duquette",
+      "timestamp_ms": 1446385534736,
+      "content": "Salut Arielle",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Patrice Duquette",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/patriceduquette_988808264511045",
+  "magic_words": [
+    
+  ]
+}

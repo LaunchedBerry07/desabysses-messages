@@ -1,0 +1,85 @@
+{
+  "participants": [
+    {
+      "name": "Patrick Harrisson"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463438160518,
+      "content": "Vous aussi :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patrick Harrisson",
+      "timestamp_ms": 1463437858666,
+      "content": "Bonne soiree",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463436994641,
+      "content": "Fait plaisir!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patrick Harrisson",
+      "timestamp_ms": 1463436532459,
+      "content": "Je l'ai vu au wal Mart a ma job \u00c3\u00a0 14$ merci de l'info",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463436449084,
+      "content": "Sinon, il me reste quelques exemplaires chez moi que je vend \u00c3\u00a0 15 $ (au lieu de 20 $), sans taxes (puisque je ne suis pas une librairie), mais avec 10 $ de frais de livraison. Incluant une d\u00c3\u00a9dicace. Merci!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463436377057,
+      "content": "Bonjour Patrick! Probablement que oui... Pour \u00c3\u00aatre certain, vous pouvez faire une recherche sur le site Internet de notre distributeur Prologue : http://www.prologue.ca/ou-trouver-les-livres.html\nVous devez simplement entrer votre code postal et cela vous sera indiqu\u00c3\u00a9 :)",
+      "share": {
+        "link": "http://www.prologue.ca/ou-trouver-les-livres.html",
+        "share_text": "Renseignez-vous aupr\u00c3\u00a8s de votre libraire-d\u00c3\u00a9taillant sur la possibilit\u00c3\u00a9 de commander ces produits. Les prix et statuts peuvent changer sans pr\u00c3\u00a9avis."
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patrick Harrisson",
+      "timestamp_ms": 1463359687574,
+      "content": "Bonne soir\u00c3\u00a9e \u00c3\u00a0 toi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463359670285,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patrick Harrisson",
+      "timestamp_ms": 1463359669731,
+      "content": "All\u00c3\u00b4 ton livre sera tu disponible \u00c3\u00a0 mes deux librairies de sept \u00c3\u00aeles ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Patrick Harrisson",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/patrickharrisson_953724778077323",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Julie Lam"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464636726790,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Julie Lam",
+      "timestamp_ms": 1464636725813,
+      "content": "Salut :) je viens de lire ton livre :) je suis tomb\u00c3\u00a9e dessus par hasard chez Walmart alors que j'avais du temps \u00c3\u00a0 perdre et je l'ai vu. Je \"souffre\" aussi du TPL et je me suis reconnue \u00c3\u00a0 plusieurs points dans ton livre. Sinc\u00c3\u00a8rement, f\u00c3\u00a9licitation, tu as su te sortir de cette gal\u00c3\u00a8re qu'a \u00c3\u00a9t\u00c3\u00a9 ton adolescence. J'esp\u00c3\u00a8re que tu te portes bien. Si tu fais d'autres livres, je suis preneuse \u00f3\u00be\u00b0\u0080\u00f3\u00be\u00b0\u0080\u00f3\u00be\u00b0\u0080\u00f3\u00be\u00b0\u0080",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Julie Lam",
+  "is_still_participant": false,
+  "thread_path": "inbox/julielam_10153652158017263",
+  "magic_words": [
+    
+  ]
+}

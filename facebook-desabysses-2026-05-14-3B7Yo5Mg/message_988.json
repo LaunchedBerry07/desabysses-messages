@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "name": "Marie-jos\u00c3\u00a9e Perron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Marie-jos\u00c3\u00a9e Perron",
+      "timestamp_ms": 1453079203112,
+      "files": [
+        {
+          "uri": "this_profile's_activity_across_facebook/messages/inbox/mariejoseeperron_10206778689799997/files/10206778690440013.docx",
+          "creation_timestamp": 1453079202
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-jos\u00c3\u00a9e Perron",
+      "timestamp_ms": 1453079192484,
+      "content": "Bonjour a tous \n\nAvec le grand succ\u00c3\u00a8s de l'an dernier pour la premi\u00c3\u00a8re \u00c3\u00a9dition, nous avons d\u00c3\u00a9cid\u00c3\u00a9 de faire notre deuxi\u00c3\u00a8me \u00c3\u00a9dition cette ann\u00c3\u00a9e.\n\nLe nom cette ann\u00c3\u00a9e sera le Festi-Livres finalement au\n lieu de La Journ\u00c3\u00a9e du petit lecteur. \n\nComme l'an dernier les auteur(es) de Roman Adulte, Roman Jeunesse, Aventure, B.D., Biographie, Merveilleux et Fantastique, Po\u00c3\u00a9sie, Conte, Science-Fiction etc... son les bienvenue\n\nCe sera un Samedi au lieu d'un Dimanches et les heures seront augmenter\n\nLa date est le Samedi 2 Juillet 2016\n au Camping La Rochelle \u00c3\u00a0 Trois-Rivi\u00c3\u00a8res secteur St-Louis de France \n C'est encore moi cette ann\u00c3\u00a9e qui s'occupe de l'activit\u00c3\u00a9 \n\nJe vous transfert la documentation ainsi que l'entente du Festi- Livres\n\nLes places sont limit\u00c3\u00a9e\n Ben h\u00c3\u00a2tes de vous revoir \n\nMarie-Jos\u00c3\u00a9e Perron \n loick3lily@outlook.com\n 819-537-9859\n\nEn esp\u00c3\u00a9rant de vous voir en grand nombre comme l'an dernier",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-jos\u00c3\u00a9e Perron",
+  "is_still_participant": false,
+  "thread_path": "inbox/mariejoseeperron_10206778689799997",
+  "magic_words": [
+    
+  ]
+}

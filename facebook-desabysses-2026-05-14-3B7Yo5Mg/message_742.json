@@ -1,0 +1,56 @@
+{
+  "participants": [
+    {
+      "name": "Gilles Fortier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Gilles Fortier",
+      "timestamp_ms": 1455332444306,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Gilles Fortier",
+      "timestamp_ms": 1455332442390,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455332409028,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Gilles Fortier",
+      "timestamp_ms": 1455332408534,
+      "content": "Bonjour Arielle,je viens \u00c3\u00a9couter ton t\u00c3\u00a9moignage et ca m'as beaucoup toucher!Bravo pour ton courage et ton livre car tu vas en aider plusieurs et sauver plusieurs \u00c3\u00a9galement!Ce qui m'as frapper a la fin c'est quand il t'as demander comment tu vas?Tu sais maintenant je fais des massages Reiki et je suis sur que ca te ferais un bien \u00c3\u00a9norme,c'est la gu\u00c3\u00a9rison de ame!Je ne me suis pas encore afficher sur le site parceque je le fais a temps partiel et si ca t'interesse je t'en offre un pour dte donner tout l'amour inconditionnel que tu m\u00c3\u00a9rites!Bonne soir\u00c3\u00a9e!Gilles",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Gilles Fortier",
+  "is_still_participant": false,
+  "thread_path": "inbox/gillesfortier_10156592951470061",
+  "magic_words": [
+    
+  ]
+}

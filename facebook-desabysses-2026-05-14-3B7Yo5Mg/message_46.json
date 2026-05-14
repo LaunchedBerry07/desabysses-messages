@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Amine Hob"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Amine Hob",
+      "timestamp_ms": 1446411256390,
+      "content": "Je t emprie :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446411149485,
+      "content": "Merci :) Oui, ma vie va mieux et j'ai des merveilleux proches qui prennent soin de moi! Merci beaucoup de votre compassion et de votre soutien!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amine Hob",
+      "timestamp_ms": 1446386029935,
+      "content": "J esp\u00c3\u00a8re pour toi un entourage qui prendra bien soin de toi, tu es belle, que ton compagnon sera un avenir beau ...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Amine Hob",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/aminehob_987335671305048",
+  "magic_words": [
+    
+  ]
+}

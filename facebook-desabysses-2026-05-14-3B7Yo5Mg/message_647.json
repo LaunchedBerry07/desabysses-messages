@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1496982840896,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1496982840523,
+      "content": "Salut . Je vien de terminer ton livre . Sa ma ramasser a 50 mille a lheure . Il m'est arriver sensiblement la meme chose sans le bout du traffic humain . Jai aussi un tpl et un tas . Par bout javais limpressiom de lire mon histoire. Sa ma fait du bien de voir que ya de lespoir apres moi qui voit toujours tout negatif et qui a peur du futur tout le temps . Merci d'avoir partag\u00c3\u00a9 ton histoire",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_672420262882551",
+  "magic_words": [
+    
+  ]
+}

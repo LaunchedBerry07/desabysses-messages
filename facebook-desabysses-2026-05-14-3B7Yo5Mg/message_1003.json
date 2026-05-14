@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Mariie Nolet"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Mariie Nolet",
+      "timestamp_ms": 1450847038312,
+      "content": "Bonsoir ou bonjour je ne sais plus trop lequel employer. Je viens de terminer la lecture de votre/ta ( je me sens un peu famili\u00c3\u00a8re apr\u00c3\u00a8s ces quelques pages) biographie. Je voulais vous dire quelques mots. J'admire votre force ou ent\u00c3\u00aatement \u00c3\u00a0 vous de voir. Ce livre est touchant et perturbant \u00c3\u00a0 la fois. Je suis heureuse que vous aillez eu le courage de partager cette histoire et je vous souhaite que du bonheur pour la suite. Merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Mariie Nolet",
+  "is_still_participant": false,
+  "thread_path": "inbox/mariienolet_1036714373051587",
+  "magic_words": [
+    
+  ]
+}

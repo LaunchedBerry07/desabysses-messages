@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Samara Rheault"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Samara Rheault",
+      "timestamp_ms": 1449985852065,
+      "content": "Merci beaucoup! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449981483040,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \n\nOui, il se vend presque partout! Toutes les librairies, Costco, Walmart, Archambault, Renaud-Bray, Jean Coutu, etc.\n\nPrenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Samara Rheault",
+      "timestamp_ms": 1447097947535,
+      "content": "Salut... Votre histoire m'a vraiment touch\u00c3\u00a9e, pis j'aimerais vraiment acheter votre livre, j'suis \u00c3\u00a0 Qu\u00c3\u00a9bec est ce qu'il est en vente quelque part dans le coin?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Samara Rheault",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/samararheault_870228353084933",
+  "magic_words": [
+    
+  ]
+}

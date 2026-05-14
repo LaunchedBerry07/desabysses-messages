@@ -1,0 +1,58 @@
+{
+  "participants": [
+    {
+      "name": "Jimbo James"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Jimbo James",
+      "timestamp_ms": 1449435127592,
+      "content": "Salut toi!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449431311834,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/126361874215276.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jimbo James",
+      "timestamp_ms": 1446603559248,
+      "content": ":-) Je vous souhaite sinc\u00c3\u00a8rement d'avoir une vie remplie de bonheur. :-)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446603150482,
+      "content": "Merci beaucoup! Je m'arme de courage, ne vous inqui\u00c3\u00a9tez pas! Pas le choix! Les d\u00c3\u00a9tracteurs, les prox\u00c3\u00a9n\u00c3\u00a8tes, les clients, etc. commencent \u00c3\u00a0 se lever... Merci sinc\u00c3\u00a8rement de votre soutien!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jimbo James",
+      "timestamp_ms": 1446601813034,
+      "content": "Bonsoir \u00c3\u00a0 vous,\n\nJe viens de voir votre entrevue avec Gino Chouinard et je voulais simplement vous souhaiter un bon courage ainsi qu'une bonne vie.\n\nPrenez soin de vous.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jimbo James",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/jimbojames_449025461949812",
+  "magic_words": [
+    
+  ]
+}

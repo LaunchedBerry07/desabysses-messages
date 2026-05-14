@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Julie Vaillancourt"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1490958214933,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Julie Vaillancourt",
+      "timestamp_ms": 1490958214512,
+      "content": "Bonjour Arielle, juste un petit mot pour te dire que  je viens de finir ton livre et il m'a sinc\u00c3\u00a8rement touch\u00c3\u00a9. Je suis d\u00c3\u00a9sol\u00c3\u00a9e pour tout ce que tu as v\u00c3\u00a9cue. Je te souhaite tout le bonheur du monde .Tu le m\u00c3\u00a9rites !!! Bonne journ\u00c3\u00a9e",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Julie Vaillancourt",
+  "is_still_participant": false,
+  "thread_path": "inbox/julievaillancourt_10154613646589538",
+  "magic_words": [
+    
+  ]
+}

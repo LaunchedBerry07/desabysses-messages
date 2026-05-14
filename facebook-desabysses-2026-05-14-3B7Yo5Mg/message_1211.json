@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Sophie Beaulieu"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sophie Beaulieu",
+      "timestamp_ms": 1450843193225,
+      "content": "Allo ch\u00c3\u00a8re, juste un petit mot pour te dire que j'ai achet\u00c3\u00a9 ta biographie et je l'ai lu au complet.. Tu es une personne incroyablement courage et forte m\u00c3\u00aame si tu sembles l'oublier par moment. Tu sais, tu peux en attribuer \u00c3\u00a0 ton instinct de survie mais \u00c3\u00a7a prends un foutu courage pour agir comme tu l'as fais dans certaines situations.\n\nJ'esp\u00c3\u00a8re franchement que les choses se replace dans ta t\u00c3\u00aate et dans ton coeur. \n\nJe me reconnais beaucoup dans certain fil de pens\u00c3\u00a9e que tu as.. \n\nJe te souhaite la meilleure des chances pour la suite, bonne soir\u00c3\u00a9e xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sophie Beaulieu",
+  "is_still_participant": false,
+  "thread_path": "inbox/sophiebeaulieu_10208572055247349",
+  "magic_words": [
+    
+  ]
+}

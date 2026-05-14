@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Laurianne Labelle"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Laurianne Labelle",
+      "timestamp_ms": 1452971795032,
+      "content": "Merci beaucoup et prenez soin de vous aussi :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452971522045,
+      "content": "Je suis sinc\u00c3\u00a8rement heureuse de savoir que mon livre vous aidera dans votre profession! \u00c3\u0087a fait chaud au coeur de voir que \u00c3\u00a7a pourra en aider d'autres :) Un gros merci pour votre soutien! Prenez soin de vous! La vie est courte et fragile.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Laurianne Labelle",
+      "timestamp_ms": 1452887940011,
+      "content": "Bonjour Arielle, je suis pr\u00c3\u00a9sentement \u00c3\u00a0 ma derni\u00c3\u00a8re session au C\u00c3\u00a9gep afin d'\u00c3\u00aatre une \u00c3\u00a9ducatrice sp\u00c3\u00a9cialis\u00c3\u00a9e. Je vous ai vu \u00c3\u00a0 Denis L\u00c3\u00a9vesque, mais j'ai seulement attrap\u00c3\u00a9 la fin de votre histoire puisque mon p\u00c3\u00a8re a chang\u00c3\u00a9 de poste. Votre histoire m'int\u00c3\u00a9ressait beaucoup, mais je n'avais pas entendu que vous aviez \u00c3\u00a9crit un livre. Pour No\u00c3\u00abl, mon copain m'a achet\u00c3\u00a9 diff\u00c3\u00a9rents livres (des faits v\u00c3\u00a9cues) qui sont en lien avec ma future profession. Dans ces diff\u00c3\u00a9rents livres, il y avait votre livre, votre histoire. J'ai lu votre livre en 2 apr\u00c3\u00a8s-midi. Pour moi ce f\u00c3\u00bbt une d\u00c3\u00a9couverte que j'ai tout de suite eu un coup de foudre d\u00c3\u00a8s la premi\u00c3\u00a8re phrase. Je voudrais sinc\u00c3\u00a8rement vous remercier d'avoir partager votre histoire avec nous. De plus, en partageant votre histoire, vous allez faire de moi une meilleure \u00c3\u00a9ducatrice car je suis consciente de tout ce qui peut se passer et savoir comment r\u00c3\u00a9agir si une fois dans ma vie une personne arrive une histoire qui ressemble \u00c3\u00a0 la v\u00c3\u00b4tre. Vous avez encore plus susciter mon ouverture d'esprit. Merci beaucoup :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Laurianne Labelle",
+  "is_still_participant": false,
+  "thread_path": "inbox/lauriannelabelle_10208743235084014",
+  "magic_words": [
+    
+  ]
+}

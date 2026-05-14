@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Linda Renaud"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Linda Renaud",
+      "timestamp_ms": 1453835252332,
+      "content": "...\u00c3\u00a0 nu (sans mauvais jeux de mots) et oser raconter tout ce qui vous est arriv\u00c3\u00a9. \u00c3\u0087a surement \u00c3\u00a9t\u00c3\u00a9 un long processus avant d'en arriver l\u00c3\u00a0. Bonne chance pour la suite.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Linda Renaud",
+      "timestamp_ms": 1453835157383,
+      "content": "Bonjour. Je viens juste de finir votre livre. Je tenais \u00c3\u00a0 saluer votre courage. Merci de nous faire conna\u00c3\u00aetre cette r\u00c3\u00a9alit\u00c3\u00a9 underground qui est souvent sous-estim\u00c3\u00a9. J'ai 2 enfants et vous pouvez \u00c3\u00aatre sur qu'ils vont \u00c3\u00aatre sensibilis\u00c3\u00a9s \u00c3\u00a0 ce fl\u00c3\u00a9au. Merci de vous \u00c3\u00aatre mise",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Linda Renaud",
+  "is_still_participant": false,
+  "thread_path": "inbox/lindarenaud_10153814746948326",
+  "magic_words": [
+    
+  ]
+}

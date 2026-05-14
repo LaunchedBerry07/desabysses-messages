@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": ""
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1492223745265,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "",
+      "timestamp_ms": 1492223744698,
+      "content": "Bonsoir Arielle\n\nJ'ai achet\u00c3\u00a9 ton livre aujourd'hui, parce que c'est ma fa\u00c3\u00a7on \u00c3\u00a0 moi de vous appuyer. Je suis au chapitre 5 et jai commenc\u00c3\u00a9 en d\u00c3\u00a9but de soir\u00c3\u00a9e. D\u00c3\u00a9j\u00c3\u00a0 je te trouve surhumaine... jai senti toute la profondeur de ton r\u00c3\u00a9cit! Je suis si heureuse que tu t'en soit sortie ou que tu t'en sors doucement. Tu as tout mon admiration et toute ma compassion. Je suis sans mot! Je te souhaite une belle vie, que tout ce qui t'arrive soit bon! Voil\u00c3\u00a0, je suis Desol\u00c3\u00a9 du d\u00c3\u00a9rangement. Je te souhaite bonne nuit.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "",
+  "is_still_participant": false,
+  "thread_path": "inbox/10154333040536283",
+  "magic_words": [
+    
+  ]
+}

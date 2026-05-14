@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446690421038,
+      "content": "Salut! Je suis pr\u00c3\u00a9sentement en train de lire ton livre et \u00c3\u00a7a vient me beaucoup me chercher. \u00c3\u0087a fait 2 jours que h\u00c3\u00a9 suis obs\u00c3\u00a9d\u00c3\u00a9e par ton histoire ( je suis tpl aussi) je ne sais pas si tu lis tes messages mais je tenais \u00c3\u00a0 te dire deux choses : premi\u00c3\u00a8rement, en cherchant sur le net j'ai \u00c3\u00a9t\u00c3\u00a9 capable de t'identifier, il faudrait que tu supprime un commentaire que tu as fait sur ton livre sur Google play.. Et deuxi\u00c3\u00a8mement, continues \u00c3\u00a0 \u00c3\u00a9crire car tu as vraiment du talent et je sais aussi bien que toi \u00c3\u00a0 quel point l'\u00c3\u00a9criture peut \u00c3\u00aatre salvatrice. Je te trouve \u00c3\u00a9norm\u00c3\u00a9ment courageuse et que tu te tiennes debout comme \u00c3\u00a7a aujourd'hui, malgr\u00c3\u00a9 tout, c'est plus qu'admirable. Bonne soir\u00c3\u00a9e et j'attends ton prochain livre ;)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_10153246961591238",
+  "magic_words": [
+    
+  ]
+}

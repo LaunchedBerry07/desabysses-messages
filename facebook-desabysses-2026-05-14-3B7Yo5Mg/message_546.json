@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Nicolas Beaudoin-Lahaie"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446434076227,
+      "content": "C'est vraiment elles qui g\u00c3\u00a8rent tout \u00c3\u00a7a... Je ne sais pas ce qu'elles vont d\u00c3\u00a9cider... Je suis d\u00c3\u00a9sol\u00c3\u00a9e...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nicolas Beaudoin-Lahaie",
+      "timestamp_ms": 1446420211963,
+      "content": "Excellent merci. Nous aimerions si possible discuter avec vous \u00c3\u00a0 8h10 demain matin.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446419252822,
+      "content": "J'ai transf\u00c3\u00a9r\u00c3\u00a9 votre demande que vous m'avez faite par courriel \u00c3\u00a0 ma relationniste. Elle va vous contacter demain! Merci!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nicolas Beaudoin-Lahaie",
+      "timestamp_ms": 1446417233118,
+      "content": "Bonjour Madame Desabysses, \n\nJe suis recherchiste \u00c3\u00a0 la station de radio le 104,7 Outaouais, une station Cog\u00c3\u00a9co nouvelles. \n\nNous aimerions discuter avec vous demain dans le cadre de notre \u00c3\u00a9mission Que l'Outaouais se l\u00c3\u00a8ve de votre livre 14 ans et port\u00c3\u00a9e disparue. \n\nVous pouvez me contacter au 819-208-8804.\n\nmerci\n\nNicolas Beaudoin-Lahaie",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nicolas Beaudoin-Lahaie",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/nicolasbeaudoinlahaie_785998564860451",
+  "magic_words": [
+    
+  ]
+}

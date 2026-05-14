@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Stephanie Allard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Stephanie Allard",
+      "timestamp_ms": 1453171687913,
+      "content": "Si tu fais des conf\u00c3\u00a9rences...un jour.  Tu me laisseras savoir \u00f3\u00be\u008c\u00b5 on t'invitera dans mon coin de Victoriaville.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452568032020,
+      "content": "Merci beaucoup pour ces beaux mots! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! J'esp\u00c3\u00a8re \u00c3\u00a9galement que, un jour, les \u00c3\u00a9coles penseront comme vous. Prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Stephanie Allard",
+      "timestamp_ms": 1452305850179,
+      "content": "Allo, je viens de terminer ton livre. F\u00c3\u00a9licitations pour ce travail! Les \u00c3\u00a9coles devraient faire lire ce livre dans les classes au lieu des livres que les jeunes ont pas d'int\u00c3\u00a9r\u00c3\u00aat.  F\u00c3\u00a9licitations encore et contente de voir que tu te portes bien, aujourd'hui.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Stephanie Allard",
+  "is_still_participant": false,
+  "thread_path": "inbox/stephanieallard_10207497159441631",
+  "magic_words": [
+    
+  ]
+}

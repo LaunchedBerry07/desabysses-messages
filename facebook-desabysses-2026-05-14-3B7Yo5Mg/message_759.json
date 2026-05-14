@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Iancy Labont\u00c3\u00a9"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1457054490192,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Iancy Labont\u00c3\u00a9",
+      "timestamp_ms": 1457054489516,
+      "content": "Salut ! J'ai une petite question pour toi. Si ton projet de faire de ton livre une adaptation \u00c3\u00a0 l'\u00c3\u00a9cran, est-ce que tu auras besoin de gens pour jouer des r\u00c3\u00b4les dans la webs\u00c3\u00a9rie/s\u00c3\u00a9rie t\u00c3\u00a9l\u00c3\u00a9/film ? Si oui, est-ce que tu vas faire des auditions ou tu vas prendre des gens de ton entourage ? Bref, j'aimerais vraiment avoir une r\u00c3\u00a9ponse parce que saches que si tu as besoin de gens pour interpr\u00c3\u00a9ter tes r\u00c3\u00b4les je suis tr\u00c3\u00a8s int\u00c3\u00a9ress\u00c3\u00a9e !\n\nDans tous les cas je te souhaite que ton projet fonctionne, bonne soir\u00c3\u00a9e.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Iancy Labont\u00c3\u00a9",
+  "is_still_participant": false,
+  "thread_path": "inbox/iancylabonte_1673427699606316",
+  "magic_words": [
+    
+  ]
+}

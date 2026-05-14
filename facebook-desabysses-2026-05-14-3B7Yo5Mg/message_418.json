@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Kim PL"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449969093177,
+      "content": "Non, c'est une erreur de l'imprimeur. Vous pouvez vous le faire \u00c3\u00a9changer :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kim PL",
+      "timestamp_ms": 1449950702575,
+      "content": "Bonjour je ne sais pas si je suis au bon endroit pour sa mais tout d'abord j'ai ador\u00c3\u00a9 le livre et tout mais je ne sais pas si c'est moi qui n'a pas tout saisi mais il y a a la page 165 le chapitre 10 ,a la page 177 le chapitre 11 ensuite apr\u00c3\u00a8s la page 192 moi dans le livre il ya la page 161 apr\u00c3\u00a8s 4 pages je me retouvre a ravoir le chapitre 10 a nouveau et le 11 pour ensuite terminer avec l'annexe (l'esclavage moderne) .. est-ce voulu leffet du chapitre 10,11, 10 a nouveau et 11? Merci au plaisir de vous lire .",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kim PL",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/kimpl_926721587414546",
+  "magic_words": [
+    
+  ]
+}

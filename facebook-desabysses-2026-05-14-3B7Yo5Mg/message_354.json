@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jean-Francois Morency"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1479158205217,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jean-Francois Morency",
+      "timestamp_ms": 1479158204708,
+      "content": "Bonjour Arielle, Jeff De Versus radio, une webradio. J'ai l'article du journal de Qu\u00c3\u00a9bec sur toi. Wow! tout un chemin que tu as pris. J'aimerais partager ton parcours avec mes auditeurs d'ici la fin de la semaine. Aurais-tu des disponibilit\u00c3\u00a9s pour un interview t\u00c3\u00a9l\u00c3\u00a9phonique d'ici vendredi?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jean-Francois Morency",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/jeanfrancoismorency_10154510630176343",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "participants": [
+    {
+      "name": "Dominique LeBlanc"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Dominique LeBlanc",
+      "timestamp_ms": 1446414208352,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239343222814.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446411376948,
+      "content": "Malheureusement, \u00c3\u00a0 avoir vu quelques commentaires sur l'article, plusieurs personnes pr\u00c3\u00a9f\u00c3\u00a8rent garder les yeux ferm\u00c3\u00a9s... Aaaaah l'\u00c3\u00aatre humain!\n\nMerci beaucoup de votre compassion et soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dominique LeBlanc",
+      "timestamp_ms": 1446382927695,
+      "content": "Je viens de lire l'article dans le journal de Montr\u00c3\u00a9al. \u00c3\u0087a ouvre les yeux sur les d\u00c3\u00a9gueulasseries qui ne sont pas si loin de chez nous finalement. Bonne chance, tu es une survivante.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dominique LeBlanc",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/dominiqueleblanc_855560991224007",
+  "magic_words": [
+    
+  ]
+}

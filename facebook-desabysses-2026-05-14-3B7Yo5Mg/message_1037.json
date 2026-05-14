@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Melanie Bradette"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Melanie Bradette",
+      "timestamp_ms": 1453746512308,
+      "content": "bonne journ\u00c3\u00a9e!!!! (O:",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Melanie Bradette",
+      "timestamp_ms": 1453746494453,
+      "content": "salut!!! Je voulais simplement te dire chapeau pour le courage que tu as eu en \u00c3\u00a9crivant ton livre.... J'avais tellement h\u00c3\u00a2te de le lire car tout comme dans ton titre j,ai 3 enfants dont une ado de 14 ans tu m'a piquer ma curiosit\u00c3\u00a9.. continu ton beau travail tu es merveilleuse!!!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Melanie Bradette",
+  "is_still_participant": false,
+  "thread_path": "inbox/melaniebradette_10153861313854738",
+  "magic_words": [
+    
+  ]
+}

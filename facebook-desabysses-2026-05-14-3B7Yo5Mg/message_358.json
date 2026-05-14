@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Jessica Carrier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446415162299,
+      "content": "Bonjour Jessica! Oui, en effet, \u00c3\u00a0 l'adolescence, on croit tout conna\u00c3\u00aetre et on se croit invincible... Quelle erreur!... Et, oui, c'est une excellente id\u00c3\u00a9e de faire lire le livre \u00c3\u00a0 vos enfants! Une personne avertie en vaut deux! Un gros merci pour votre soutien et votre compassion!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jessica Carrier",
+      "timestamp_ms": 1444395589000,
+      "content": "Invinsible * :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jessica Carrier",
+      "timestamp_ms": 1444395376177,
+      "content": "Bonjour Arielle je voulais te dire que ton histoire ma beaucoup touch\u00c3\u00a9 et je me suis beaucoup identifi\u00c3\u00a9 \u00c3\u00a0 ton personnage je suis aussi le genre de fille que lorsqu'elle a une idee ont ne peux me faire changer d'avis j'ai aussi une grosse t\u00c3\u00aate de cochon et en lisant ton histoire je me suis rendu compte que plusieurs fois j'aurai pu me mettre les pieds dans les plats je sortais a 14-15 ans a Montr\u00c3\u00a9al rencontrer des gars que je ne connaissais pas au debut avec des amies d'autre fois non cela aurais pu me mettre dans la meme situation que toi aujourd'hui je suis maman et crois moi je vais faire lire ton livre a mes enfants plustard ont ce crois tellement invisible a cette age merci enormement et je te souhaite que du bonheur dans ta vie actuelle xxx bonne chance",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jessica Carrier",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/jessicacarrier_10153626211449280",
+  "magic_words": [
+    
+  ]
+}

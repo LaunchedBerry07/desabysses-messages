@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "M\u00c3\u00a9laniie Bla"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456634714715,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9laniie Bla",
+      "timestamp_ms": 1456634714012,
+      "content": "allo Arielle! ouf, je viens de finir ton livre ! J'ai pass\u00c3\u00a9 la journ\u00c3\u00a9e \u00c3\u00a0 le lire et \u00c3\u00a0 ne pas en revenir....Je n'arrivais pas \u00c3\u00a0 d\u00c3\u00a9crocher malgr\u00c3\u00a9 mes 2 enfants et la journ\u00c3\u00a9e qui suivait son cours ! C'est vraiment fou, \u00c3\u00a7a n'a aucun sens de penser que tout \u00c3\u00a7a existe, que tout \u00c3\u00a7a t'est arriv\u00c3\u00a9! \u00c3\u00a0 toi et \u00c3\u00a0 tellement d'autres filles !!!!!! Encore pire en pensant que des gens veulent/ach\u00c3\u00a8tent/volent ces \"services\".....(sacrament!!!!) Merci de l'avoir partag\u00c3\u00a9, j'esp\u00c3\u00a8re que \u00c3\u00a7a a r\u00c3\u00a9ellement pu t'aider un peu \u00c3\u00a0 panser tes plaies ! Je te souhaite sinc\u00c3\u00a8rement bonne continuit\u00c3\u00a9, j'esp\u00c3\u00a8re aussi que malgr\u00c3\u00a9 tout ce succ\u00c3\u00a8s, que tu sois en s\u00c3\u00a9curit\u00c3\u00a9..... \u00c3\u00a7a fait longtemps mais quand m\u00c3\u00aame!(et tu n'en parle pas dans ton livre mais j'ai eu une pens\u00c3\u00a9e pour ce volet!!) M\u00c3\u00a9lanie",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "M\u00c3\u00a9laniie Bla",
+  "is_still_participant": false,
+  "thread_path": "inbox/melaniiebla_10153460009262496",
+  "magic_words": [
+    
+  ]
+}

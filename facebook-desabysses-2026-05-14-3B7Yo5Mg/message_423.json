@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Chrystyane Dallayre"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Chrystyane Dallayre",
+      "timestamp_ms": 1672704527591,
+      "content": "Est-il possible de discuter avec vous\u00c2\u00a0?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1672681660953,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Chrystyane Dallayre",
+      "timestamp_ms": 1672681660221,
+      "content": "bonjour je viens de terminer la lecture de ton livre. et. j'ai un fille.  qui a subie des atrocit\u00c3\u00a9s. qui son pas pareil mes mes de nature sexuelle et moi m\u00c3\u00aame j'en n'ai subie et lire ton livre ma beaucoup apporter",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Chrystyane Dallayre",
+  "is_still_participant": false,
+  "thread_path": "inbox/chrystyanedallayre_1191904075061190",
+  "magic_words": [
+    
+  ]
+}

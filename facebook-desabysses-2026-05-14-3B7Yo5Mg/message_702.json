@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Fanny Rouyet"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1529182847775,
+      "content": "Si l'objet de votre message n\u00c3\u00a9cessite une r\u00c3\u00a9ponse plus rapide, ou si vous souhaitez obtenir des renseignements au sujet de mes conf\u00c3\u00a9rences ou obtenir une entrevue, veuillez m'envoyer un courriel \u00c3\u00a0 arielle@arielledesabysses.com.\nMerci!\nArielle Desabysses",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1529182847413,
+      "content": "Bonjour,\nVotre message a bien \u00c3\u00a9t\u00c3\u00a9 re\u00c3\u00a7u. Une t\u00c3\u00a2che a \u00c3\u00a9t\u00c3\u00a9 cr\u00c3\u00a9\u00c3\u00a9e dans mon syst\u00c3\u00a8me de gestion; vous recevrez une r\u00c3\u00a9ponse d'ici 23 June / 17:00.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1529182841153,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fanny Rouyet",
+      "timestamp_ms": 1529182840611,
+      "content": "Un t\u00c3\u00a9moignage poignant qui m\u00c3\u00a9rite d'\u00c3\u00aatre lu par de nombreux lecteurs ! Le monde et l absurdit\u00c3\u00a9 humaine n'est pas connu de tous mais imaginable ! Il faut avoir du courage pour \u00c3\u00a9crire toutes ses lignes apr\u00c3\u00a8s tant de v\u00c3\u00a9cu ! J'esp\u00c3\u00a8re que vous avez pu vous reconstruire ! Luttez encore et toujours pour des choses que les gens ignorent ... je vous admire ! Courage \u00c3\u00a0 vous",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fanny Rouyet",
+  "is_still_participant": false,
+  "thread_path": "inbox/fannyrouyet_10156471373576252",
+  "magic_words": [
+    
+  ]
+}

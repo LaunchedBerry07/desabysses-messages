@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Gabriel Landry"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1478723210363,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Gabriel Landry",
+      "timestamp_ms": 1478723209858,
+      "content": "Bonjour je tecris via le fb de mon conjoint ... je mappelle vanessa et je veux te remercier de ta lecture jai vecu semblable et auj jai 30 ans et jai tjrs peur de labandon aussi . Chaque jrs je dois combattre mes demons interieurs pour bien vivre ma vie .bcq de phrase dans la lecture qui m'ont apporter du bien car cetais des phrase similaire dont je me disais ... ca me fais du bien de me sentir comprise je te remercie enormement ... rien arrive pour rien je taime xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Gabriel Landry",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/gabriellandry_365556913779300",
+  "magic_words": [
+    
+  ]
+}

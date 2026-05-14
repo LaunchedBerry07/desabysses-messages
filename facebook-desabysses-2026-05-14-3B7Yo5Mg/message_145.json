@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Alexandra Belisle Lapointe"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1517960353216,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alexandra Belisle Lapointe",
+      "timestamp_ms": 1517960352855,
+      "content": "Bonjours j ai lue que tu fais de la sensibilisation dans les \u00c3\u00a9coles ,... je commence \u00c3\u00a0 croire que mon cheminement me m\u00c3\u00a8ne vers cette voix afin d atteindre l acceptation de ce qui mets arrive .\nBien s\u00c3\u00bbr la s\u00c3\u00a9rie vient brasser bien d\u00c3\u00a8s chose . \nJ ai passer par un autre chemin que toi et j \u00c3\u00a9tait majeure .mais j ai sombre loing avant de m en sortir \nBref ...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Alexandra Belisle Lapointe",
+  "is_still_participant": false,
+  "thread_path": "inbox/alexandrabelislelapointe_1954166254613126",
+  "magic_words": [
+    
+  ]
+}

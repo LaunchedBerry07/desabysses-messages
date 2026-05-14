@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Marilla Steuter-Martin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Marilla Steuter-Martin",
+      "timestamp_ms": 1454599505788,
+      "content": "Bonjour, je travaille pour CBC radio a Montreal. Je voulais savoir si ca serai possible d'avoir un entrevue avec vous en Anglais?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marilla Steuter-Martin",
+  "is_still_participant": false,
+  "thread_path": "inbox/marillasteutermartin_10156521371955581",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "participants": [
+    {
+      "name": "Xavier Gagnon"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1551301332148,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Xavier Gagnon",
+      "timestamp_ms": 1551301331712,
+      "content": "Allo Arielle je me demandais si vous avez un bon livre a me sugg\u00c3\u00a8re qui ressemble a votre livre 14 ans et porter disparu pour un travaille en fran\u00c3\u00a7ais \nMerci \nXavier \u00f0\u009f\u0099\u0083",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449979421525,
+      "content": "Oh! Joyeux anniversaire!!!! Bonne lecture :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Xavier Gagnon",
+      "timestamp_ms": 1449925936888,
+      "content": "Votre livre",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Xavier Gagnon",
+      "timestamp_ms": 1449925917924,
+      "content": "Aujourd'hui c'est ma f\u00c3\u00aate te et j'ai re\u00c3\u00a7u",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446433104700,
+      "content": "Merci Xavier! C'est tr\u00c3\u00a8s gentil! Vous pouvez vous le procurer presque partout : Costco, Wal-Mart, Archambault, Renaud-Bray, etc.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Xavier Gagnon",
+      "timestamp_ms": 1446427854616,
+      "content": "Bonjour madame arielle desbysses je vous admire et vous \u00c3\u00aates courageuse d'avoir surmonter tous c'est histoire je souhaite lire votre livre",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Xavier Gagnon",
+  "is_still_participant": false,
+  "thread_path": "inbox/xaviergagnon_1520860258236975",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Jean-S\u00c3\u00a9bastien L\u00c3\u00a9veill\u00c3\u00a9e"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Jean-S\u00c3\u00a9bastien L\u00c3\u00a9veill\u00c3\u00a9e",
+      "timestamp_ms": 1464751943186,
+      "content": "Bonne nuit Arielle ! D\u00c3\u00a9sol\u00c3\u00a9e encore si mon message peut t'avoir sembl\u00c3\u00a9 etrange. Je suis plus un loup solitaire. Et rarement je vais vers les gens pour converser. Par choix.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jean-S\u00c3\u00a9bastien L\u00c3\u00a9veill\u00c3\u00a9e",
+      "timestamp_ms": 1464719443803,
+      "content": "Prend ton temps pour repondre :) j'aimerais tout simplement prendre un caf\u00c3\u00a9. Te parler. S'il te plait. Tu es l'une des seules a qui je me sens en confiance de parler. Nos v\u00c3\u00a9cues sont diff\u00c3\u00a9rent. Mais..",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464689601408,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jean-S\u00c3\u00a9bastien L\u00c3\u00a9veill\u00c3\u00a9e",
+      "timestamp_ms": 1464689600832,
+      "content": "Salutation ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jean-S\u00c3\u00a9bastien L\u00c3\u00a9veill\u00c3\u00a9e",
+  "is_still_participant": false,
+  "thread_path": "inbox/jeansebastienleveillee_1130876420290566",
+  "magic_words": [
+    
+  ]
+}

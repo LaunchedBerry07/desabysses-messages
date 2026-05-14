@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": ""
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1480967062032,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "",
+      "timestamp_ms": 1480967060741,
+      "content": "F\u00c3\u00a9licitations pour votre livre, quel courage, je per\u00c3\u00a7ois certaines choses de la vie diff\u00c3\u00a9remment. Merci je peux enfin ouvrir les yeux sur ce que maman a pu vivre pendant deux sans avoir v\u00c3\u00a9cu des choses aussi cruelles que les v\u00c3\u00b4tres mais bien assez cruelles \u00c3\u00a0 mon regard et j'arrive \u00c3\u00a0 comprendre pourquoi autant de d\u00c3\u00a9pression de sa part au cours de toutes ses ann\u00c3\u00a9es donc merci et j'esp\u00c3\u00a8re juste que je redonne une nouvelle vie \u00c3\u00a0 ma maman en lui offrant depuis peu d'\u00c3\u00aatre grand-m\u00c3\u00a8re et que ma petite Milow lui comblera ses r\u00c3\u00aaves.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "",
+  "is_still_participant": false,
+  "thread_path": "inbox/1139947486118857",
+  "magic_words": [
+    
+  ]
+}

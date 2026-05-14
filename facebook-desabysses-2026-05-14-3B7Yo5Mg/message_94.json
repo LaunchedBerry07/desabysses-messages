@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Audrey Boivin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449979706019,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! Prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Audrey Boivin",
+      "timestamp_ms": 1449811481228,
+      "content": "Je viens de terminer de lire ton livre... Je voulais simplement te dire de continuer la pr\u00c3\u00a9vention que tu fais ...je suis certaine que tu aideras beaucoup plus qu'une vie  ...Replonger ,seule ou au grand public dans ton passer ne doit en aucun cas \u00c3\u00aatre facile pour toi..Tu as v\u00c3\u00a9cu \u00c3\u00a9norm\u00c3\u00a9ment de drame a toi toute seule, beaucoup trop en fait... Je te f\u00c3\u00a9licite de tout le courage dont tu as toujours fait preuve. Continue d'ouvrir les yeux au gens.... La terre manque de bonne personne. \u00e2\u009c\u008c bonne continuation et ne l\u00c3\u00a2che surtout pas",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Audrey Boivin",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/audreyboivin_10206934288209737",
+  "magic_words": [
+    
+  ]
+}

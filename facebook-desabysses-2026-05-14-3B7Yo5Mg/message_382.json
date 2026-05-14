@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Joncas Audrey"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446434292780,
+      "content": "Merci beaucoup Audrey!!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Joncas Audrey",
+      "timestamp_ms": 1446413451176,
+      "content": "Wow je viens de lire l'article sur ton chemin de vie, je pleure et je pleure!! Quel courage !! Je te souhaite que tu positif pour ton pr\u00c3\u00a9sent et ton futur!! Xox",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Joncas Audrey",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/joncasaudrey_10156252656940584",
+  "magic_words": [
+    
+  ]
+}

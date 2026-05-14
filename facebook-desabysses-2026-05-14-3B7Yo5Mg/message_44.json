@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": ""
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "",
+      "timestamp_ms": 1446573735519,
+      "content": "Moi je te croit pcq ma ptite soeur de rue elle a vecu la meme chose que toi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "",
+  "is_still_participant": false,
+  "thread_path": "inbox/1182301615120194",
+  "magic_words": [
+    
+  ]
+}

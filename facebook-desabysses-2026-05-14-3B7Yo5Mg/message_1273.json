@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Vero Bilodeau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1542810367262,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Vero Bilodeau",
+      "timestamp_ms": 1542810366605,
+      "content": "Salut j'ai adorer ton livre felicitation ca prend du courage  ta vie na pas \u00c3\u00a9t\u00c3\u00a9 facile et tu es la soi fi\u00c3\u00a8re de toi tu sais en ecrivant ce livre tu vas aider beaucoup de jeune adolescente\nma fille de 13 ans ne va pas bien et jessaye du mieu que je peux de laider elle ne souvre pas aux intervenant et j'esp\u00c3\u00a8re que ton livre l'aidera. Ma vie na pas ete comme la tienne elle na vraiment pas ete facile non plus mais sache que le desir detre plus fort que les gens qui nous on d\u00c3\u00a9truit  fais de nous qui nous sommes ca fais de nous des personnes forte sensible et qui apprecie les petit bonheur qui arrive dans la vie merci pour ton livre lache pas",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Vero Bilodeau",
+  "is_still_participant": false,
+  "thread_path": "inbox/verobilodeau_1943613529059178",
+  "magic_words": [
+    
+  ]
+}

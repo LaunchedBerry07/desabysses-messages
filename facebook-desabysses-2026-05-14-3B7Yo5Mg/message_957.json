@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Ma\u00c3\u00aft\u00c3\u00a9 L\u00c3\u00b8nne"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1559507758938,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ma\u00c3\u00aft\u00c3\u00a9 L\u00c3\u00b8nne",
+      "timestamp_ms": 1559507758019,
+      "content": "Merci Arielle pour cette voix que vous osez porter! \nJe suis de Belgique et suis une ancienne victime de la traite... et je peux vous dire que les femmes qui osent sont rares. Et encore plus rares lorsque cela ce passe dans son propre pays... Et pour cause... l indicible ne veut pas \u00c3\u00aatre entendu / reconnu / pris en charge.  Je me sens assez seule dans cette lutte, m\u00c3\u00aame si je suis fort entour\u00c3\u00a9e de f\u00c3\u00a9ministes. \n\nH\u00c3\u00a2te de lire votre livre! \nSera t il disponible en Belgique?\n\nUne belle soir\u00c3\u00a9e \n\nMa\u00c3\u00aft\u00c3\u00a9",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ma\u00c3\u00aft\u00c3\u00a9 L\u00c3\u00b8nne",
+  "is_still_participant": false,
+  "thread_path": "inbox/maitelonne_2217668754985431",
+  "magic_words": [
+    
+  ]
+}

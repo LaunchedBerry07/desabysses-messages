@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Laura Julien"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452408575402,
+      "content": "Merciiii!!!! C'est gentil :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Laura Julien",
+      "timestamp_ms": 1451957104203,
+      "content": "Votre livre est merveilleux\u00f3\u00be\u008c\u00a7",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Laura Julien",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/laurajulien_890757447705019",
+  "magic_words": [
+    
+  ]
+}

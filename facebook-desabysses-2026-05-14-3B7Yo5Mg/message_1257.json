@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Val\u00c3\u00a9rie Bouchard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Val\u00c3\u00a9rie Bouchard",
+      "timestamp_ms": 1454520953936,
+      "content": "Bonjour Arielle, j'aimerais savoir si tu fais des interventions dans les \u00c3\u00a9coles? La petite Kelly va au Coll\u00c3\u00a8ge Mont St-Louis avec ma fille de 14 ans. Je trouve que l'\u00c3\u00a9cole devrait commencer \u00c3\u00a0 prendre action surtout qu'elle est situ\u00c3\u00a9e dans un quartier assez mouvement\u00c3\u00a9 (pr\u00c3\u00a8s du m\u00c3\u00a9tro Henri-Bourassa)...Merci - j'en parlerais avec le directeur. Val\u00c3\u00a9rie",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Val\u00c3\u00a9rie Bouchard",
+  "is_still_participant": false,
+  "thread_path": "inbox/valeriebouchard_10153216815106268",
+  "magic_words": [
+    
+  ]
+}

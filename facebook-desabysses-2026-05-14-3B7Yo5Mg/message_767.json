@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Isabelle Bergeron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1640220213878,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Isabelle Bergeron",
+      "timestamp_ms": 1640220213399,
+      "content": "Bonjour, j\u00e2\u0080\u0099ai lu ton livre en deux jours.  C\u00e2\u0080\u0099est effrayant de penser que des choses comme \u00c3\u00a7a peut arriver aux quebec.  F\u00c3\u00a9licitation pour ta pers\u00c3\u00a9v\u00c3\u00a9rance et de t\u00e2\u0080\u0099en \u00c3\u00aatre sortie \u00e2\u0080\u00a6. Et d\u00e2\u0080\u0099avoir \u00c3\u00a9t\u00c3\u00a9 capable de partager cette exp\u00c3\u00a9rience incompr\u00c3\u00a9hensive\u00e2\u0080\u00a6 incompr\u00c3\u00a9hensible de voir que des humain peuvent faire \u00c3\u00a7a \u00c3\u00a0 d\u00e2\u0080\u0099autres \u00e2\u0080\u00a6",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Isabelle Bergeron",
+  "is_still_participant": false,
+  "thread_path": "inbox/isabellebergeron_10158827933898683",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Nathalie Bergeron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446412474374,
+      "content": "Bonjour Nathalie! Je suis sinc\u00c3\u00a8rement d\u00c3\u00a9sol\u00c3\u00a9e pour votre soeur... Je ne peux pas imaginer ce que fait une telle perte... Merci de votre soutien et de votre compassion! Je salue \u00c3\u00a9galement votre courage.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nathalie Bergeron",
+      "timestamp_ms": 1445677253974,
+      "content": "Bonsoir Arielle! Mon nom est Nathalie Bergeron. Je suis la s\u00c5\u0093ur de Marilyn Bergeron qui est port\u00c3\u00a9e disparue depuis pr\u00c3\u00a8s de 8 ans. (Www.trouvermarilyn.com) Je termine \u00c3\u00a0 l'instant la lecture de votre livre qui m'a beaucoup touch\u00c3\u00a9. Je salue votre courage d'avoir partag\u00c3\u00a9 votre histoire, votre volont\u00c3\u00a9 d'informer les gens sur un sujet difficile, ainsi que votre \u00c3\u00a9norme r\u00c3\u00a9silience qui vous permet peut-\u00c3\u00aatre aujourd'hui d'appr\u00c3\u00a9cier encore plus les diverses beaut\u00c3\u00a9s de la vie. J'admire votre tenacit\u00c3\u00a9, je pense \u00c3\u00a0 vous et je vous souhaite de vivre beaucoup de grands moments de bonheur. Vous le m\u00c3\u00a9ritez. Merci encore. Sinc\u00c3\u00a8rement, Nathalie xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nathalie Bergeron",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/nathaliebergeron_10153776607916672",
+  "magic_words": [
+    
+  ]
+}

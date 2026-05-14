@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Coco Dupont"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444171534550,
+      "content": "Merci beaucoup Corinne!!!! C'est, en effet, pas tr\u00c3\u00a8s facile... Mais la vie n'est pas toujours facile! J'esp\u00c3\u00a8re sinc\u00c3\u00a8rement que \u00c3\u00a7a pourra sensibiliser et conscientiser les jeunes et les parents... J'esp\u00c3\u00a8re vraiment que \u00c3\u00a7a pourra en aider quelques-uns! Merci de votre soutien!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Coco Dupont",
+      "timestamp_ms": 1444095079134,
+      "content": "Je viens de finir ton livre et je trouvais important de te dire bravo! Bravo pour t'\u00c3\u00aatre livrer comme tu la fait ! Bravo de te tenir debout , debout pour d\u00c3\u00a9noncer,debout face au jugement n\u00c3\u00a9gatif souvent  port\u00c3\u00a9 sans tr\u00c3\u00a8s grande r\u00c3\u00a9flexion et debout face \u00c3\u00a0 tout les bagages que tu as a transport\u00c3\u00a9 et que tu transporte encore . Bravo de chercher a aid\u00c3\u00a9 et faire comprendre un ph\u00c3\u00a9nom\u00c3\u00a8ne souvent gard\u00c3\u00a9 sous silence mais qui en terrorise plus d'un enfin bref bravo en te souhaitant le meilleur \u00c3\u00a0 venir",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Coco Dupont",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/cocodupont_10156231460215724",
+  "magic_words": [
+    
+  ]
+}

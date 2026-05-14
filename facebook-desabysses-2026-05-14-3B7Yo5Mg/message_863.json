@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Julie Verret"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1607307181612,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Julie Verret",
+      "timestamp_ms": 1607307181094,
+      "content": "Merci beaucoup pour votre t\u00c3\u00a9moignage. Je ferai lire votre livre a plusieurs personnes afin de sensibiliser le plus de gens possible. En particulier les jeunes femmes. \u00c3\u0087\u00e2\u0080\u0099aurait pu \u00c3\u00aatre moi, ma fille... qui se retrouve dans cette situation. \nVous \u00c3\u00aates courageuse et forte \u00c3\u00a0 mon humble avis. \nMerci encore et continuez d\u00e2\u0080\u0099\u00c3\u00aatre comme vous \u00c3\u00aates!  \u00c3\u0087a fait du bien les gens qui disent les vraies choses!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Julie Verret",
+  "is_still_participant": false,
+  "thread_path": "inbox/julieverret_829193417869921",
+  "magic_words": [
+    
+  ]
+}

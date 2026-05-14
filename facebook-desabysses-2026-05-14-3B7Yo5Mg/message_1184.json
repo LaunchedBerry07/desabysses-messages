@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Sandrine Boisjoli"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455400380594,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sandrine Boisjoli",
+      "timestamp_ms": 1455400380019,
+      "content": "Bonjour! Je fais parti de mon journal \u00c3\u00a9tudiant et j'ai d\u00c3\u00a9cid\u00c3\u00a9 d'\u00c3\u00a9crire un article sur la prostitution juv\u00c3\u00a9nile et sur le trafic humaine, car je trouve que malgr\u00c3\u00a9 tout ce qu'on a lu dans les journaux, encore beaucoup d'\u00c3\u00a9tudiants ne savent pas la r\u00c3\u00a9alit\u00c3\u00a9. Donc, je me demandais si vous vouliez \u00c3\u00a9crire un petit quelque chose que je pourrais mettre dans mon article. N'importe quoi. Seulement pour qu'ils comprennent que \u00c3\u00a7a peut arriver \u00c3\u00a0 n'importe qui. Bref, merci beaucoup d'avoir lu mon message au complet et je vous souhaite une belle journ\u00c3\u00a9e.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sandrine Boisjoli",
+  "is_still_participant": false,
+  "thread_path": "inbox/sandrineboisjoli_10205225622152212",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Louise Daigle Raymond"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446411636755,
+      "content": "Merci beaucoup Louise de votre compassion et votre soutien! Oui, malheureusement, tout repose sur l'argent, on vit quand m\u00c3\u00aame dans une soci\u00c3\u00a9t\u00c3\u00a9 capitaliste... Lorsque vos filles seront plus vieilles, je vous invite \u00c3\u00a0 leur faire lire le livre. Merci :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Louise Daigle Raymond",
+      "timestamp_ms": 1446162066012,
+      "content": "allo arielle, je viens de lire ton livre, ouf quel grand courage ma belle et quel parcours difficille que ta eu. En m\u00c3\u00aame temps ca ouvre les yeux du monde dans lequel on vit. J'ai deux belles petites filles qui sont tr\u00c3\u00a8s jeunes et a quelque part ca fait peur tous ces gens qui sont pr\u00c3\u00aat \u00c3\u00a0 tout pour faire du cash. Je te souhaite une tr\u00c3\u00a8s belle vie dans l'avenir et beaucoup de bonheur et f\u00c3\u00a9lictation pour ton courage tu es faite tr\u00c3\u00a8s forte mentalement et c'est surement cela qui ta sauv\u00c3\u00a9. bravo j'ai plus de mots pour exprimer toute mon admiration pour ta force",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Louise Daigle Raymond",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/louisedaigleraymond_10203530716947439",
+  "magic_words": [
+    
+  ]
+}

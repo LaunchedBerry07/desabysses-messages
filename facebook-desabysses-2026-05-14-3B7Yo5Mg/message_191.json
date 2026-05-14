@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Andr\u00c3\u00a9anne Mod\u00c3\u00a9rie"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1454964852266,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Andr\u00c3\u00a9anne Mod\u00c3\u00a9rie",
+      "timestamp_ms": 1454964851496,
+      "content": "Bonjour, j'ai termin\u00c3\u00a9 de lire ton livre hier, j'en suis encore tout bouleverser...\u00c3\u0089tant jeune j'ai fait un paquet de mauvais choix et ce genre d'histoire aurais pus m'arriver, mais j'ai \u00c3\u00a9t\u00c3\u00a9 chanceuse...quelque petite bad luck mais rien comparer \u00c3\u00a0 ton histoire. J'ai aussi un tpl donc je peux comprendre un peu ce que tu vie. Sois heureuse Arielle, je te le souhaite de tout mon coeur .",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Andr\u00c3\u00a9anne Mod\u00c3\u00a9rie",
+  "is_still_participant": false,
+  "thread_path": "inbox/andreannemoderie_10153764519825289",
+  "magic_words": [
+    
+  ]
+}

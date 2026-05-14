@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Catherine C\u00c3\u00b4t\u00c3\u00a9"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1471192990744,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Catherine C\u00c3\u00b4t\u00c3\u00a9",
+      "timestamp_ms": 1471192990419,
+      "content": "Bonjour Arielle ! On s'est rencontr\u00c3\u00a9 au Salon du livre de Qu\u00c3\u00a9bec ce printemps. Je suis une com\u00c3\u00a9dienne qui monte une pi\u00c3\u00a8ce de th\u00c3\u00a9\u00c3\u00a2tre qui traite de l'esclavage sexuel. Il s'agit de Trafiqu\u00c3\u00a9e d'Emma Hach\u00c3\u00a9 que nous jouerons au th\u00c3\u00a9\u00c3\u00a2tre Premier Acte en mars 2017. Toute l'\u00c3\u00a9quipe a lu ton livre et nous devons dire qu'il nous a \u00c3\u00a9norm\u00c3\u00a9ment touch\u00c3\u00a9 et \u00c3\u00a9clair\u00c3\u00a9 aussi, car certains moments \u00c3\u00a9taient fort similaires \u00c3\u00a0 ceux de notre histoire. Bravo pour ta belle plume et ton courage de nous partager ce que tu as v\u00c3\u00a9cu :) Je t'\u00c3\u00a9cris parce que quand on s'est vu au salon du livre, tu m'as parl\u00c3\u00a9 d'une troupe de danse qui avait aussi abord\u00c3\u00a9 ce sujet dans un spectacle et qui avait re\u00c3\u00a7u de l'argent du minist\u00c3\u00a8re de la justice, te rappelles-tu du nom de la troupe ou du nom du spectacle ? J'aimerais entamer des d\u00c3\u00a9marches similaires aupr\u00c3\u00a8s du minist\u00c3\u00a8re et je me dis qu'en leur demandant comment eux ont fonctionner, ce serait surement plus facile. Voil\u00c3\u00a0 je te remercie d'avance pour ton aide :) En te souhaitant une belle journ\u00c3\u00a9e !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Catherine C\u00c3\u00b4t\u00c3\u00a9",
+  "is_still_participant": false,
+  "thread_path": "inbox/catherinecote_10153988937274472",
+  "magic_words": [
+    
+  ]
+}

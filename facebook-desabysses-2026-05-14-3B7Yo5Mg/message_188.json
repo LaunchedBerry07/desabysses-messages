@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Denis-Fernand Bastien"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Denis-Fernand Bastien",
+      "timestamp_ms": 1450048296466,
+      "content": "C\u00c3\u00a2lins :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Denis-Fernand Bastien",
+      "timestamp_ms": 1450048124790,
+      "content": "Bonne Route Bel Ange :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449982914159,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! Prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Denis-Fernand Bastien",
+      "timestamp_ms": 1446651507446,
+      "content": "Comme tu es Belle Arielle ! Je ne te connais pas, j'ai juste vu un petit r\u00c3\u00a9sum\u00c3\u00a9 de ton v\u00c3\u00a9cu sur la page de recherche Yahoo. N'oublie pas ceci: le Monde ne peut qu'\u00c3\u00aatre sauv\u00c3\u00a9 par la Femme, des Femmes comme toi, les homme (m\u00c3\u00a2le) n'ont rien compris encore....Bonne Chance, Bonne Route, Bonne Journ\u00c3\u00a9e :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Denis-Fernand Bastien",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/denisfernandbastien_1650560775219273",
+  "magic_words": [
+    
+  ]
+}

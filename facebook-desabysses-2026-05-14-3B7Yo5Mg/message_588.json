@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Rox Anne"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452568104716,
+      "content": "Merci beaucoup pour ces beaux mots! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! Prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Rox Anne",
+      "timestamp_ms": 1452122833447,
+      "content": "Merci d'avoir partag\u00c3\u00a9 ton histoire malgr\u00c3\u00a9 tous les passage que j'ai eu beaucoup de mis\u00c3\u00a8re a lire et a concevoir que l'etre humain pouvais etre aussi cruelle. Mais aussi qui fait beaucoup r\u00c3\u00a9fl\u00c3\u00a9chir sur la vie, Que l'on prend tous a un moment de nos vie des mauvaise decision mais que l'on peu toujours ce relever.   Merci encore :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Rox Anne",
+      "timestamp_ms": 1452122714030,
+      "content": "Un simple mot pour te dire que j'ai devor\u00c3\u00a9 ton roman en 3hrs Une histoire a la fois touchante et frustrante.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Rox Anne",
+      "timestamp_ms": 1452122668274,
+      "content": "Salut!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Rox Anne",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/roxanne_10156318615590123",
+  "magic_words": [
+    
+  ]
+}

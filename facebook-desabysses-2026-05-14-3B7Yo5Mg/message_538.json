@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Nathalie Benoit"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1445556460791,
+      "content": "Oui, ce serait une tr\u00c3\u00a8s bonne chose qu'elles le lisent lorsqu'elles seront assez grandes :) Merci beaucoup! C'est tr\u00c3\u00a8s gentil!!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nathalie Benoit",
+      "timestamp_ms": 1445009293143,
+      "content": "J,ai recu votre livre pour ma f\u00c3\u00aate mercredi le 14.  Et je crois bien le conserver pour le faire lire \u00c3\u00a0 mes ni\u00c3\u00a8ces  plus tard  pour leur montr\u00c3\u00a9  une autre c\u00c3\u00b4t\u00c3\u00a9  de la r\u00c3\u00a9alit\u00c3\u00a9  d, aujourd'hui.   Bravo pour votre livre et vous avez une belle  \u00c3\u00a9criture.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nathalie Benoit",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/nathaliebenoit_10153259655493651",
+  "magic_words": [
+    
+  ]
+}

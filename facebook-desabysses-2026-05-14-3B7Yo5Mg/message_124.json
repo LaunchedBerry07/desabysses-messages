@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Catherine Brunelle"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Catherine Brunelle",
+      "timestamp_ms": 1449750283559,
+      "content": "You can now message and call each other and see info like Active Status and when you've read messages.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449427040216,
+      "content": "Bonjour Catherine! Je vous remercie sinc\u00c3\u00a8rement de votre soutien et votre compassion! C'est ce genre de beaux mots qui me permettent de continuer \u00c3\u00a0 avancer dans ce sens! Et oui, malheureusement, il y a beaucoup de choses invraisemblables qui se passent tous les jours autours de nous... Un gros merci!!! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Catherine Brunelle",
+      "timestamp_ms": 1447806570097,
+      "content": "Bonjour Arielle je viens de finir de lire ton livre tu as tout mon respect quelle histoire et tu es chanceuse d'\u00c3\u00aatre encore en vie f\u00c3\u00a9licitation pour ton courage et ta d\u00c3\u00a9termination pour contrer ce fl\u00c3\u00a9au qui moi aussi je croyais que c'\u00c3\u00a9tait ailleurs qu'au canada oh lala je vois encore qu'il y a beaucoup de chose plus pr\u00c3\u00a8s qu'on ne le pense",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Catherine Brunelle",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/catherinebrunelle_10154101345825329",
+  "magic_words": [
+    
+  ]
+}

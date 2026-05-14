@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Fr\u00c3\u00a9d\u00c3\u00a9rique Brouillard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Fr\u00c3\u00a9d\u00c3\u00a9rique Brouillard",
+      "timestamp_ms": 1451413139385,
+      "content": "Bonjour Arielle, je m'appelle Fr\u00c3\u00a9d\u00c3\u00a9rique, j'ai 15 ans et j'ai bien s\u00c3\u00bbr lu le livre que tu as \u00c3\u00a9cris. Je ne sais pas pourquoi, mais je tenais \u00c3\u00a0 te dire que ton livre avait changer ma perspective de la vie. Tu es pour moi un grand mod\u00c3\u00a8le, je sais que peut importe les chemins emprunt\u00c3\u00a9s il y une route vers le bon. Merci pour cette lecture!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fr\u00c3\u00a9d\u00c3\u00a9rique Brouillard",
+  "is_still_participant": false,
+  "thread_path": "inbox/frederiquebrouillard_865548940224391",
+  "magic_words": [
+    
+  ]
+}

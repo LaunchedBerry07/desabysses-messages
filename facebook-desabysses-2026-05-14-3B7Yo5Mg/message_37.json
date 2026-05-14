@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Alyson Levasseur"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452406741407,
+      "content": "Je vous remercie sinc\u00c3\u00a8rement de vos beaux mots d'encouragement! \u00c3\u0087a fait chaud au coeur! Prenez soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alyson Levasseur",
+      "timestamp_ms": 1452282996123,
+      "content": "j'ai beaucoup aim\u00c3\u00a9e ton livre \" 14 et porter disparue\" je te f\u00c3\u00a9licites :) il est tellement bon que sa ma prit 1h30 le lire , bonne journ\u00c3\u00a9e a toi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Alyson Levasseur",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/alysonlevasseur_1095853240459003",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Marie-Pier Beaudet"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452973185025,
+      "content": "Merci \u00c3\u00a0 vous, Marie-Pier, pour votre ouverture d'esprit et votre soutien!!! \u00c3\u0087a fait r\u00c3\u00a9ellement chaud au coeur! Et je vous souhaite bonne chance pour votre derni\u00c3\u00a8re session! Vous avez choisi un m\u00c3\u00a9tier honorable! Vous pouvez \u00c3\u00aatre fi\u00c3\u00a8re de vous! Prenez bien soin de vous :) La vie est courte et fragile.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-Pier Beaudet",
+      "timestamp_ms": 1451832664550,
+      "content": "Wow ! J'ai re\u00c3\u00a7u ton livre le 31. Je l'ai commenc\u00c3\u00a9 hier et je l'ai terminer ce matin. J'en suis encore sous le choc. Je suis \u00c3\u00a9tudiante en technique d'\u00c3\u00a9ducation sp\u00c3\u00a9cialis\u00c3\u00a9e et je termine en mai... Raison du pourquoi je voulais absolument ton livre , j'aurais peut-\u00c3\u00aatre \u00c3\u00a0 travailler avec des personnes qui ont v\u00c3\u00a9cu des situations semblables \u00c3\u00a0 la tienne ..Ton histoire m'a boulevers\u00c3\u00a9 ! J'avais l'impression de vivre ce qui t'ai arriv\u00c3\u00a9. Merci de t'avoir ouvert, d'avoir \u00c3\u00a9crit tout ce qui t'ai arriv\u00c3\u00a9, m\u00c3\u00aame ce que tu pensais. C'est un sujet tabou, que le monde ignore .. Ou que le monde critique en croyant qu'on choisi o\u00c3\u00b9 nous sommes.. Merci, merci, merci !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-Pier Beaudet",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/mariepierbeaudet_10207945012292762",
+  "magic_words": [
+    
+  ]
+}

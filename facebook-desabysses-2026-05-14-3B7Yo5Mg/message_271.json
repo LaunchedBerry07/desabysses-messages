@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Audrey Bruneau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1557508506238,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Audrey Bruneau",
+      "timestamp_ms": 1557508505628,
+      "content": "Salut, all\u00c3\u00b4 ou m\u00c3\u00aame bonjour s\u00c3\u00a9rieusement je ne sais tellement pas comment commencer mon message\u00f0\u009f\u0098\u0085. Mais je voulais commencer par te dire que j\u00e2\u0080\u0099ai lu ton livre (14 ans et port\u00c3\u00a9 disparue) et honn\u00c3\u00aatement je voulais te dire que tu es une fille vraiment inspirante! Tu m\u00e2\u0080\u0099inspire \u00c3\u00a9norm\u00c3\u00a9ment ! Ton livre est tout simplement exceptionnel, et l\u00e2\u0080\u0099annexe \u00c3\u00a0 la fin aussi \u00c3\u00a9tait vraiment int\u00c3\u00a9ressant et j\u00e2\u0080\u0099en reviens pas qu\u00e2\u0080\u0099il ait des gens qui croit que le trafic humain et la prostitution juv\u00c3\u00a9nile n\u00e2\u0080\u0099existe pas au Canada...j\u00e2\u0080\u0099aime le fait que ton livre soit vraiment une copie de la r\u00c3\u00a9alit\u00c3\u00a9 de ce qui peut arriver de nos jours! \nTu es une personne qui a fait face \u00c3\u00a0 de la cruaut\u00c3\u00a9 humaine et je suis tellement heureuse que tu ait r\u00c3\u00a9ussis \u00c3\u00a0 t\u00e2\u0080\u0099en sortir m\u00c3\u00aame si \u00c3\u00a7a n\u00e2\u0080\u0099a pas d\u00c3\u00bbt \u00c3\u00aatre facile! Je crois que tu es LA personne la plus forte que je connaisses dans ce monde! Tu as vraiment toute mon admiration !\nJ\u00e2\u0080\u0099esp\u00c3\u00a8re tellement que tu vas lire ce message et j\u00e2\u0080\u0099esp\u00c3\u00a8re un jour avoir la chance de te croiser dans un salon du livre\u00f0\u009f\u0098\u008a\u00f0\u009f\u0092\u009b",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Audrey Bruneau",
+  "is_still_participant": false,
+  "thread_path": "inbox/audreybruneau_2390252794372234",
+  "magic_words": [
+    
+  ]
+}

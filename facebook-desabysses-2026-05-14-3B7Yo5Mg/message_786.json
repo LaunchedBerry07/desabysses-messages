@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jade Auclair"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1490220075833,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jade Auclair",
+      "timestamp_ms": 1490220074911,
+      "content": "Bonjour madame D\u00c3\u00a9sabysse,\n\nJe m'appelle Jade Auclair et je suis en secondaire 5. Je dois faire un oral en espagnol sur un sujet libre \u00c3\u00a0 nous. J'ai d\u00c3\u00a9cider de le faire sur vous. Par contre, bien des renseignements se retrouve sur internet mais pas tous les renseignements. Je me suis demand\u00c3\u00a9e si vous voudriez m'aider en r\u00c3\u00a9pondant \u00c3\u00a0 certaines questions de bases que je ne retrouve pas les r\u00c3\u00a9ponses malheureusement sur internet. \n\nJe vous prie d'agr\u00c3\u00a9er, madame, mes sentiments les plus sinc\u00c3\u00a8res \n\nPs: Votre livre m'a boulevers\u00c3\u00a9 \u00c3\u00a9norm\u00c3\u00a9ment sur tout les termes du mot. Je vous trouve forte d'avoir surv\u00c3\u00a9cue \u00c3\u00a0 tout \u00c3\u00a7a et courageuse de parler de votre histoire au grand public pour sensibilis\u00c3\u00a9 les jeunes.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jade Auclair",
+  "is_still_participant": false,
+  "thread_path": "inbox/jadeauclair_1921469178064481",
+  "magic_words": [
+    
+  ]
+}

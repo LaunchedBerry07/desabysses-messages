@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "JF Leboeuf"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446437516707,
+      "content": "Merci beaucoup, encore une fois! Bonne soir\u00c3\u00a9e! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "JF Leboeuf",
+      "timestamp_ms": 1446434193462,
+      "content": "Premi\u00c3\u00a8rement pas besoin de me vouvoyer \u00f3\u00be\u008d\u0087 deuxi\u00c3\u00a8mement je te soutient dans ton \"combat\" \u00c3\u00a0 200% et toutes celles (s\u00c3\u00bbrement des gars l\u00c3\u00a0 dedans aussi) qui voudront d\u00c3\u00a9noncer. Bravo encore et bonne soir\u00c3\u00a9e!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446433962348,
+      "content": "Malheureusement, \u00c3\u00a0 voir une bonne partie des commentaires des gens, je les comprends de ne se taire et de ne pas en parler...Mais il faut ce qu'il faut... Merci beaucoup de votre soutien et de votre compassion! \u00c3\u0087a fait r\u00c3\u00a9ellement chaud au coeur dans cette journ\u00c3\u00a9e pas tr\u00c3\u00a8s facile!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "JF Leboeuf",
+      "timestamp_ms": 1446421854124,
+      "content": "Bonsoir Arielle, je tenais \u00c3\u00a0 te dire que je suis touch\u00c3\u00a9 et en m\u00c3\u00aame temps fier que tu es pi t'en sortir. Ca me d\u00c3\u00a9sole \u00c3\u00a9norm\u00c3\u00a9ment de savoir ce qui t'es arriv\u00c3\u00a9. Je suis un p\u00c3\u00a8re de 2 jeunes filles et j'esp\u00c3\u00a8re que cela n'arrivera jamais. Tes conseils sont pr\u00c3\u00a9cieux et seront (je l'esp\u00c3\u00a8re) entendu par une grande majorit\u00c3\u00a9 de la population. Je ne peux pas croire que ce traffic est encore en pratique aujourd'hui. Reste forte et merci de partager ce que tu as v\u00c3\u00a9cu et \u00c3\u00a9crit ce livre. J'esp\u00c3\u00a8re que cela donnera une chance aux autres jeunes de parler et de d\u00c3\u00a9noncer. Bravo!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "JF Leboeuf",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/jfleboeuf_10156315971440294",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Champagne Auclair Tanya"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Champagne Auclair Tanya",
+      "timestamp_ms": 1446574600472,
+      "content": "J'aimerais lire ton livre, mais j'arrive pas \u00c3\u00a0 me le procurer nulle part ici. Je suis du BC, originaire du QC. Les livres en fran\u00c3\u00a7ais se font rares ici sinon \u00c3\u00a7a prend une carte de cr\u00c3\u00a9dit sur internet. Y a-t-il un autre moyen pour que je le lise?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Champagne Auclair Tanya",
+  "is_still_participant": false,
+  "thread_path": "inbox/champagneauclairtanya_10153682581888349",
+  "magic_words": [
+    
+  ]
+}

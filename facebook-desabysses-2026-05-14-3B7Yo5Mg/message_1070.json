@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Mike Morin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Mike Morin",
+      "timestamp_ms": 1446738509045,
+      "content": "Bonjour Mme Arielle ,  je vous ai entendu \u00c3\u00a0 l'\u00c3\u00a9mission de Denis L\u00c3\u00a9vesque voil\u00c3\u00a0 quelques semaines et j'ai lu cette semaine ou fin de semaine derni\u00c3\u00a8re dans le Journal de MTL.  Je voulais tout simplement vous f\u00c3\u00a9liciter pour votre courage de lever le voile sur ces atrocit\u00c3\u00a9s qui accablent les jeunes femmes au Qu\u00c3\u00a9bec, au Canada et partout dans le monde.  Svp,continuez dans cette voie , vous \u00c3\u00aates unes inspiration pour nos futures g\u00c3\u00a9n\u00c3\u00a9rations.  coach Mike Morin, jeune retrait\u00c3\u00a9 de l'enseignement",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Mike Morin",
+  "is_still_participant": false,
+  "thread_path": "inbox/mikemorin_974161939309967",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "F\u00c3\u00a9lix Provost-Poulin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446433252121,
+      "content": "Merci beaucoup F\u00c3\u00a9lix! C'est tr\u00c3\u00a8s gentil de votre part!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "F\u00c3\u00a9lix Provost-Poulin",
+      "timestamp_ms": 1446425792438,
+      "content": "Arielle, je viens de lire ton entrevue et, tr\u00c3\u00a8s touch\u00c3\u00a9,  je vais assur\u00c3\u00a9ment me procurer ton livre. Tu es tr\u00c3\u00a8s courageuse et m\u00c3\u00aame si nous ne nous connaissons pas, tu as tout mon support :) F\u00c3\u00a9licitation pour le lancement de ton livre et ne l\u00c3\u00a2che pas, ne l\u00c3\u00a2che jamais ! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "F\u00c3\u00a9lix Provost-Poulin",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/felixprovostpoulin_10153733982842953",
+  "magic_words": [
+    
+  ]
+}

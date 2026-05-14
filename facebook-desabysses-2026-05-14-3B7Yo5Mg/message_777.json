@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Isabelle Simard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456448509694,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Isabelle Simard",
+      "timestamp_ms": 1456448508461,
+      "content": "Bonjour \nJ'ai offert votre livre \u00c3\u00a0 ma fille de\n\n 20 ans. J'ai ensuite lu votre livre.\n En fait, je l'ai d\u00c3\u00a9vor\u00c3\u00a9. Je vous remercie d'avoir \u00c3\u00a9crit ce livre en esp\u00c3\u00a9rant que d'autres jeunes filles le liront et qu'elles trouveront la force du moins d'aller chercher de l'aide. J'esp\u00c3\u00a8re que vous avez trouv\u00c3\u00a9 l'amour dont vous r\u00c3\u00aaviez \u00c3\u00a0 la fin du livre. Vous le m\u00c3\u00a9ritez. Tout le monde le m\u00c3\u00a9rite et il n'est\n jamais trop tard pour vivre le grand amour. Je souhaite que vous soyez heureuse. Je vous envoie tout plein d'amour. Continuer d'\u00c3\u00a9crire.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Isabelle Simard",
+  "is_still_participant": false,
+  "thread_path": "inbox/isabellesimard_557642731067347",
+  "magic_words": [
+    
+  ]
+}

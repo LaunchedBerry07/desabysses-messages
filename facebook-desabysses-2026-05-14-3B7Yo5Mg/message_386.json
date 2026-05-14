@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Josianne Bleau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1489067128864,
+      "content": "Merci beaucoup pour ton soutien et tes beaux mots!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1489067110066,
+      "content": "\u00c3\u0087a d\u00c3\u00a9pend de ce que tu recherchais, si c'est des infos personnelles, c'est normal que tu ne trouves pas beaucoup de choses puisque j'ai un pseudonyme d'auteure. Si la lecture de mon livre et des journaux ainsi que le visionnement et l'\u00c3\u00a9coute de mes entrevues ne suffisent pas, envoie un courriel \u00c3\u00a0 l'adresse ci-dessus avec tes questions et j'essayerai de te r\u00c3\u00a9pondre le plus rapidement possible.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1489066918723,
+      "content": "Bon matin Josianne!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1489023821738,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Josianne Bleau",
+      "timestamp_ms": 1489023821271,
+      "content": "Bonjour .. comment vas tu ?  En fran\u00c3\u00a7ais j'ai un travail \u00c3\u00a0 faire sur ton livre et je voulais simplement te dire f\u00c3\u00a9licitations tu as \u00c3\u00a9t\u00c3\u00a9 vraiment forte et courageuse de t'en \u00c3\u00aatre sorti j'ai fait quelques recherches sur internet mais je n'ai pas trouver grand chose .. bref je voulais simplement de dire un coucou et f\u00c3\u00a9licitations de t'en \u00c3\u00aatre sorti  \u00e2\u009d\u00a4",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Josianne Bleau",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/josiannebleau_10154131628721268",
+  "magic_words": [
+    
+  ]
+}

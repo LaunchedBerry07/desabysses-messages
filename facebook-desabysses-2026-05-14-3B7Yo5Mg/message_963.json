@@ -1,0 +1,91 @@
+{
+  "participants": [
+    {
+      "name": "Manon Labb\u00c3\u00a9"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Manon Labb\u00c3\u00a9",
+      "timestamp_ms": 1512497326209,
+      "content": "Voici \u00c3\u00a9galement le fichier texte de la chanson.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Manon Labb\u00c3\u00a9",
+      "timestamp_ms": 1512497252375,
+      "files": [
+        {
+          "uri": "this_profile's_activity_across_facebook/messages/inbox/manonlabbe_10214306746693328/files/10214686047335607.docx",
+          "creation_timestamp": 1512497251
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Manon Labb\u00c3\u00a9",
+      "timestamp_ms": 1512497236806,
+      "content": "Bonjour Arielle,  Je vous ai envoy\u00c3\u00a9 la chanson de Molly Fournier concernant 14 ans et port\u00c3\u00a9e disparue les 21 octobre et 3 novembre derniers.  Je ne sais pas si vous avez \u00c3\u00a9t\u00c3\u00a9 en mesure de lire le fichier, alors je vous le transmets par Messenger.  Bonne \u00c3\u00a9coute!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1512497120921,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Manon Labb\u00c3\u00a9",
+      "timestamp_ms": 1512497120438,
+      "audio_files": [
+        {
+          "uri": "this_profile's_activity_across_facebook/messages/inbox/manonlabbe_10214306746693328/audio/10214686034015274.mp3",
+          "creation_timestamp": 1512497119
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1508583643979,
+      "content": "Bonjour Manon! Je suis honor\u00c3\u00a9e par cette attention! Veuillez me l'a faire parvenir \u00c3\u00a0 arielle@arielledesabysses.com. J'ai tr\u00c3\u00a8s h\u00c3\u00a2te de l'\u00c3\u00a9couter et de lui \u00c3\u00a9crire un petit mot. :) Merci beaucoup !!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Manon Labb\u00c3\u00a9",
+      "timestamp_ms": 1508432663351,
+      "content": "Je suis enseignante de fran\u00c3\u00a7ais en 4e secondaire et dans le cadre d'un projet de lecture, j'ai une \u00c3\u00a9l\u00c3\u00a8ve de 15 ans qui a compos\u00c3\u00a9 et interpr\u00c3\u00a9t\u00c3\u00a9 une magnifique chanson en lien avec votre roman.  J'aimerais vous la faire parvenir afin que vous l'\u00c3\u00a9coutiez et si possible, lui faire parvenir un petit mot avec vos impressions.  J'attends de vos nouvelles!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1508432157509,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Manon Labb\u00c3\u00a9",
+      "timestamp_ms": 1508432157170,
+      "content": "Bonjour Mme Desabysses,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Manon Labb\u00c3\u00a9",
+  "is_still_participant": false,
+  "thread_path": "inbox/manonlabbe_10214306746693328",
+  "magic_words": [
+    
+  ]
+}

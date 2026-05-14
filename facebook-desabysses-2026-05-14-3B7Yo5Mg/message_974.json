@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Marie-catherine Lavoie"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1458432828468,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-catherine Lavoie",
+      "timestamp_ms": 1458432827931,
+      "content": "Allo arielle! Je vien de finir la lecture de ton livre et j'ai vraiment ador\u00c3\u00a9e! On d\u00c3\u00a9couvre de tristes r\u00c3\u00a9alit\u00c3\u00a9s auxquels on ne s'attend pas. Je salue ton courage et je te remercie d'avoir partager ton histoire, je suis convaincue que ton histoire va aider plusieurs jeunes filles. Xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-catherine Lavoie",
+  "is_still_participant": false,
+  "thread_path": "inbox/mariecatherinelavoie_1063061137093227",
+  "magic_words": [
+    
+  ]
+}

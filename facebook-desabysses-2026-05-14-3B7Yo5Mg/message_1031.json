@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Maxime Gougeon"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Maxime Gougeon",
+      "timestamp_ms": 1454780125626,
+      "content": "Salut sava bien j'ai entendu bcp de bien de ton livre..ou je peut le trouver sa fait 3mpis je le cherche je pense qu'il est vendu parfout!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Maxime Gougeon",
+  "is_still_participant": false,
+  "thread_path": "inbox/maximegougeon_10153209039727330",
+  "magic_words": [
+    
+  ]
+}

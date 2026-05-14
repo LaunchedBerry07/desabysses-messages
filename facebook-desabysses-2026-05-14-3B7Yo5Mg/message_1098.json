@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Nathalie Gendron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Nathalie Gendron",
+      "timestamp_ms": 1453048623248,
+      "content": "wow je suis touchee de ta r\u00c3\u00a9ponse ! si je peux aider de quelque facon que ce soit, garde mon nom en tete !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452971853225,
+      "content": "Bonjour Nathalie! Je suis heureuse d'avoir pu vous inspirer lol! Je vais probablement tenter de b\u00c3\u00a2tir mon propre organisme de bienfaisance ou, au minimum, m'associer avec un. Peut-\u00c3\u00aatre que vous aimeriez y participer! Un gros merci pour vos beaux mots et votre soutien! \u00c3\u0087a fait vraiment chaud au coeur! Prenez bien soin de vous et de votre famille :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nathalie Gendron",
+      "timestamp_ms": 1452780024616,
+      "content": "Bonjour a toi, ma grande fille a re\u00c3\u00a7u ton livre \u00c3\u00a0 No\u00c3\u00abl et l' a lue presque  d un trait comme moi, les points serr\u00c3\u00a9s et les larmes aux yeux,  j' ai un ami qui travail dans le milieu des gang de rue , \u00c3\u00a0 tenter de les \u00c3\u00a9liminer bien sur) sois certaine que ton r\u00c3\u00a9cit m' \u00c3\u00a0 donn\u00c3\u00a9 toute une drive pour tenter d aider...je ne sais pas encore comment mais comme infirmi\u00c3\u00a8re, je veux tenter de faire quelque chose...aujourd'hui m\u00c3\u00aame je contacte cet ami et je vais voir comment je peux m' impliquer...tu es une jeune femme tr\u00c3\u00a8s inspirante petite sir\u00c3\u00a8ne. ...que chaque petits bonheurs que tu vis sois une claque pour les salauds qui ont malheureusement crois\u00c3\u00a9s ton chemin....xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nathalie Gendron",
+  "is_still_participant": false,
+  "thread_path": "inbox/nathaliegendron_948289088571019",
+  "magic_words": [
+    
+  ]
+}

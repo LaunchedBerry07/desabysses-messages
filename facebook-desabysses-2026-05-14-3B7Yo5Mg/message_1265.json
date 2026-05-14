@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Vanessa Allard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1470155557352,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Vanessa Allard",
+      "timestamp_ms": 1470155556791,
+      "content": "Salut a toi ! Jai achet\u00c3\u00a9e ton livre et je l'ai termin\u00c3\u00a9e en moins de 24h de mon achat. Jai probablement la meme \u00c3\u00a2ge que toi avec une histoire qui y ressemble.. Ton livre ma particuli\u00c3\u00a8rement touch\u00c3\u00a9e ! Aujourd'hui je suis \u00c3\u00a9tudiante de derni\u00c3\u00a8re ann\u00c3\u00a9e en \u00c3\u00a9ducation sp\u00c3\u00a9cialis\u00c3\u00a9e. Mon projet de fin de cours va avoir pour but d'ouvrir une ressource dans la ville de Qu\u00c3\u00a9bec pour les filles avec un chemin pas trop \u00c3\u00a9vident. Pour l'instant ce n'est encore qu'un \u00c3\u00a9bauche mais c'est deja un d\u00c3\u00a9but.   Je vais certainement leur conseiller de lire ton livre. Merci pour ton ouverture car j'en suis persuad\u00c3\u00a9e ce n'est que le d\u00c3\u00a9but d'un long combat ! D\u00c3\u00a9sol\u00c3\u00a9e pour les fautes ! Haha Bonne journ\u00c3\u00a9e !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Vanessa Allard",
+  "is_still_participant": false,
+  "thread_path": "inbox/vanessaallard_10157242987670464",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Sylvain Martineau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sylvain Martineau",
+      "timestamp_ms": 1446588521060,
+      "content": "Salut, j'ai vu tes articles et j'en suis vraiment renverser...test une personne exceptionnelle pour avoir surv\u00c3\u00a9cu \u00c3\u00a0 tout sa. Je tenais \u00c3\u00a0 te le dire.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sylvain Martineau",
+  "is_still_participant": false,
+  "thread_path": "inbox/sylvainmartineau_907520329284059",
+  "magic_words": [
+    
+  ]
+}

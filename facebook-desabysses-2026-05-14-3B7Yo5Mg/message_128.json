@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Catherine Fortin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Catherine Fortin",
+      "timestamp_ms": 1449452412918,
+      "content": "Merci beaucoup Arielle XXxxxXx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449432052015,
+      "content": "Merci beaucoup, Catherine, pour votre soutien et compassion!!! C'est grandement appr\u00c3\u00a9ci\u00c3\u00a9!!! Prenez bien soin de vous :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Catherine Fortin",
+      "timestamp_ms": 1446481913977,
+      "content": "Ton histoire me tue ce matin ouffff ca me fait mal \u00c3\u00a0 l'\u00c3\u00a2me. Bravo pour ton courage et continue \u00c3\u00a0 parler tu sauveras des tonnes de vies fragiles. Le silence est l'arme des m\u00c3\u00a9chants alors ne te tais jamais . Xx xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Catherine Fortin",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/catherinefortin_10206223623284424",
+  "magic_words": [
+    
+  ]
+}

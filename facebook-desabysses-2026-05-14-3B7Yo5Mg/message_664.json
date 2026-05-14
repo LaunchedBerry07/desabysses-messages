@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Yann Lachaine"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449982407829,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! Prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yann Lachaine",
+      "timestamp_ms": 1446695188497,
+      "content": "Bravo pour votre travail. Sa prend beaucoup de courage et enormement de travail tant papier que psychologiquement. Je voulais souligner votre courage. Je n'ai pas encore lu votre oeuvre mais d\u00c3\u00a8s que j'aurais un moment j'irai me le procurer.  J'espere que celui-ci va aider et conscientiser beaucoup de gens. Encore une fois Bravo!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Yann Lachaine",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/yannlachaine_10156152186280431",
+  "magic_words": [
+    
+  ]
+}

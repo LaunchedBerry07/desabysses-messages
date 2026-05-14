@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Annabelle Parenteau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464214583098,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Annabelle Parenteau",
+      "timestamp_ms": 1464214582505,
+      "content": "Coucou Arielle, je suis Annabelle , une \u00c3\u00a9l\u00c3\u00a8ve de cinqui\u00c3\u00a8me secondaire. Pour un projet en monde contemporain, nous devons en \u00c3\u00a9quipe creer un ONG pour aider \u00c3\u00a0 un probl\u00c3\u00a8me internationnal. Mon \u00c3\u00a9quipe et moi avons choisi le trafic humain et l'exploitation sexuelle, nous nous demandions si vous accepteriez de r\u00c3\u00a9pondre \u00c3\u00a0 quelques une de nos questions en vue d'une entrevue ? Ce serait des questions style pour un t\u00c3\u00a9moignage! Nous voulons faire comprendre \u00c3\u00a0 notre classe que ce probl\u00c3\u00a8me est pr\u00c3\u00a9sent bien plus proche de nous que nous le pensons. Merci beaucoup :) Ce serait bien appr\u00c3\u00a9ci\u00c3\u00a9! Au plaisir de te reparler ! :) :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Annabelle Parenteau",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/annabelleparenteau_1013879568647934",
+  "magic_words": [
+    
+  ]
+}

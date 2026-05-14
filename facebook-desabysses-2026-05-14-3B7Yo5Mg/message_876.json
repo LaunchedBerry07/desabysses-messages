@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Karine Fortin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1499741104635,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Karine Fortin",
+      "timestamp_ms": 1499741103451,
+      "content": "Bonjour Arielle , j'aimerais tout d'abord te dire que j'ai lu ton histoire avec tellement d'\u00c3\u00a9motions pour pleins de raisons, ,,premi\u00c3\u00a8rement parce que je suis  une maman d'une magnifique petite fille de 8 ans et que je n'arr\u00c3\u00aatait pas d'imaginer que ca pourrais \u00c3\u00aatre ma puce dans quelques ann\u00c3\u00a9es, ,,,mais aussi parce que je me sentais impuissante face \u00c3\u00a0 toute cette r\u00c3\u00a9alit\u00c3\u00a9 totalement cauchemardesque ,,,,,,tu as su foncer malgr\u00c3\u00a9 toutes ces \u00c3\u00a9preuves et honn\u00c3\u00aatement je suis renvers\u00c3\u00a9 de voir toute ta force int\u00c3\u00a9rieure, ,,woww !! Je crois que pour le reste de ta vie , tu continuera a avancer et ce, avec toutes les bonnes ondes que les gens t enverrons, ,,,que ta vie soit plus douce, calme, et remplie d'amour \u00f0\u009f\u0092\u0095 ,,,,,,,j'aimerais voir ton entrevue en france pour toute une histoire,,,,est ce qu'il y a un lien ?!! Merci beaucoup \u00f0\u009f\u008c\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Karine Fortin",
+  "is_still_participant": false,
+  "thread_path": "inbox/karinefortin_10155232664300239",
+  "magic_words": [
+    
+  ]
+}

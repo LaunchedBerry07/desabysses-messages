@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1454284227360,
+      "content": "Salut, je sais que \u00c3\u00a7a fais un peu \"clicher\" de t'\u00c3\u00a9crire et je ne sais pas si c'est vraiment \u00c3\u00a0 toi qui va me r\u00c3\u00a9pondre mais bon! J'ai adorer ton livre, ton histoire , j'ai 17 ans , j'ai pas eu une enfance tr\u00c3\u00a8s facile , j'ai d\u00c3\u00bbt prendre de la maturit\u00c3\u00a9 tellement vite. Je me suis tenue avec du monde pas tr\u00c3\u00a8s \" convenable\" , j'ai vue des choses horribles , et j'ai pas toujours pris les bons choix non plus! Mais ton histoire m'a profond\u00c3\u00a9ment touch\u00c3\u00a9e, et j'ai tellement d'admiration pour toi, car tu as \u00c3\u00a9t\u00c3\u00a9 capable d'\u00c3\u00a9taler devant tout le monde ce que tu as v\u00c3\u00a9cu, bravo s\u00c3\u00a9rieux! Ce que tu vivais lorsque tu \u00c3\u00a9tait jeune , je me sentais comme \u00c3\u00a7a aussi! Bon j'arr\u00c3\u00aate de t'emb\u00c3\u00aater! F\u00c3\u00a9licitation pour ton livre, je croit que tout les jeunes devrait le lire , \u00c3\u00a7a pourrais aider beaucoup de personnes et faire comprendre bien des choses!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_566030053573940",
+  "magic_words": [
+    
+  ]
+}

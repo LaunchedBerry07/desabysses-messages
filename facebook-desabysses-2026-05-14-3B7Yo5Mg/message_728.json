@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Gabrielle Bourgeois"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1474921538714,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Gabrielle Bourgeois",
+      "timestamp_ms": 1474921538120,
+      "content": "Bonjour Arielle, vendredi je suis tomb\u00c3\u00a9e compl\u00c3\u00a8tement par hasard sur votre roman autobiographique, et j'ai pass\u00c3\u00a9 une heure dans le magasin \u00c3\u00a0 le lire avant de pouvoir m'en d\u00c3\u00a9tacher pour retourner en cours, et ce matin je suis revenue l'acheter, ne pouvant plus attendre pour me plonger dedans... Je vous ferai part de mes sentiments un peu plus tard d\u00c3\u00a8s que je pourrai, affectueusement et avec mes remerciements pour nous avoir ainsi confi\u00c3\u00a9 votre vie, Gabrielle",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Gabrielle Bourgeois",
+  "is_still_participant": false,
+  "thread_path": "inbox/gabriellebourgeois_1793112297636952",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Erika Denis"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464108887749,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Erika Denis",
+      "timestamp_ms": 1464108887235,
+      "content": "Bonjour Arielle, j'espere que ca va bien de ton cot\u00c3\u00a9, je voulais tout simplement te dire que ton livre est vraiment bon. Tu merites d'avoir du succes en ecriture. Je sais que tu en as pas parl\u00c3\u00a9 dans ton livre, mais malgr\u00c3\u00a9 toutes les relations sexuelles que tu as eux avec ces gens. Tu n'as jamais mentionn\u00c3\u00a9 sur le fait davoir peut-etre tomb\u00c3\u00a9e enceinte. Alors j'aimerais savoir est-ce que tu prenais la pilule ou bien tu n'avais pas encore eu tes r\u00c3\u00a8gles. Bref, je sais que cest etrange comme question, mais c'est seulement parce que c'est la seule chose que tu n'as pas mentionn\u00c3\u00a9 dans ton livre et je suis tres curieuse de le savoir. Merci en esperant davoir de tes nouvelles et bonne chance pour la suite. Erika",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Erika Denis",
+  "is_still_participant": false,
+  "thread_path": "inbox/erikadenis_1042867582469888",
+  "magic_words": [
+    
+  ]
+}

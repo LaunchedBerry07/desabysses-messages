@@ -1,0 +1,58 @@
+{
+  "participants": [
+    {
+      "name": "Antoine Ch\u00c3\u00a2teauneuf"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449432067203,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/126361874215276.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Antoine Ch\u00c3\u00a2teauneuf",
+      "timestamp_ms": 1446479572917,
+      "content": "Merci d'avoir pris le temps de me r\u00c3\u00a9pondre!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Antoine Ch\u00c3\u00a2teauneuf",
+      "timestamp_ms": 1446438282021,
+      "content": "\u00c3\u0087a fait plaisir!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446433424380,
+      "content": "Merci beaucoup Antoine! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Antoine Ch\u00c3\u00a2teauneuf",
+      "timestamp_ms": 1446423131438,
+      "content": "Je te trouve vraiment courageuse Arielle! C'est pas n'importe qui, qui aurai pu r\u00c3\u00a9sister \u00c3\u00a0 tout \u00c3\u00a7a. Tu a toute mon admiration.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Antoine Ch\u00c3\u00a2teauneuf",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/antoinechateauneuf_10205546445402563",
+  "magic_words": [
+    
+  ]
+}

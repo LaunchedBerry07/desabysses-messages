@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Oph\u00c3\u00a9lie Bonenfant"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1576948713813,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Oph\u00c3\u00a9lie Bonenfant",
+      "timestamp_ms": 1576948713466,
+      "content": "Je suis \u00c3\u00a9tudiante en journalisme au C\u00c3\u00a9gep de Jonqui\u00c3\u00a8re et j\u00e2\u0080\u0099ai lu votre roman il y a quelques ann\u00c3\u00a9es, il m\u00e2\u0080\u0099a boulvers\u00c3\u00a9. J\u00e2\u0080\u0099aimerais faire un reportage vid\u00c3\u00a9o sur la r\u00c3\u00a9alit\u00c3\u00a9 du traffic humain au Qu\u00c3\u00a9bec et j\u00e2\u0080\u0099aimerais recueillir votre t\u00c3\u00a9moignage si le c\u00c5\u0093ur vous en dit. \n\nAvec les informations que j\u00e2\u0080\u0099aurai recueillies, un reportage sera fait et sera diffus\u00c3\u00a9 sur Facebook.\n\nMerci de m\u00e2\u0080\u0099informer si vous seriez \u00c3\u00a0 l\u00e2\u0080\u0099aise pour m\u00e2\u0080\u0099aider dans mon projet!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Oph\u00c3\u00a9lie Bonenfant",
+  "is_still_participant": false,
+  "thread_path": "inbox/opheliebonenfant_450284249220642",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Mathieu Marciszewski"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Mathieu Marciszewski",
+      "timestamp_ms": 1446495164404,
+      "content": "Bref, j'ai fait lire le reportage a ma copine et ma m\u00c3\u00a8re. Puis on va clairement acheter ton livre. \n\nDe plus, je tiens a te dire f\u00c3\u00a9licitations pour ce qu'aujourd'hui tu as accompli! \u00c3\u0089crivaine, r\u00c3\u00a9dactrice, r\u00c3\u00a9viseur, correctrice et traductrice! On voit que t'a fait du chemin! C'est pas tout le monde qui aurait pu faire ca! \n\nBravo a ta force de caract\u00c3\u00a8re :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Mathieu Marciszewski",
+      "timestamp_ms": 1446495057204,
+      "content": "J'ai lu votre reportage car il est apparu dans mon news feed Facebook.\n\nJ'ai trouv\u00c3\u00a9 ca tr\u00c3\u00a8s intense. J'en avais des frissons dans le dos. C'est fou que des choses de m\u00c3\u00aame se passent proche de nous.\n\n Les gens comprennent pas a quel point les rues de montr\u00c3\u00a9al peuvent \u00c3\u00aatre cruelles. Les gens sont ignorants.\n\nPar contre, moi je te dis que c'est bien de partager ca. Esp\u00c3\u00a9rant que ca puisse aider d'autres jeunes a prendre une d\u00c3\u00a9cision autre que fuguer.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Mathieu Marciszewski",
+  "is_still_participant": false,
+  "thread_path": "inbox/mathieumarciszewski_10156274550395725",
+  "magic_words": [
+    
+  ]
+}

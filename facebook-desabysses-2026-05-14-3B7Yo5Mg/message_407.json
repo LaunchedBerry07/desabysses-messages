@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Chlo\u00c3\u00a9 Higgins"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1568919679736,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Chlo\u00c3\u00a9 Higgins",
+      "timestamp_ms": 1568919679320,
+      "content": "Bonjour, nous sommes un groupe de trois \u00c3\u00a9tudiants en Technique d\u00e2\u0080\u0099\u00c3\u00a9ducation sp\u00c3\u00a9cialis\u00c3\u00a9e et dans le cadre de notre cours de sociologie au c\u00c3\u00a9gep de joliette, nous devons faire un projet sur un th\u00c3\u00a8me qui nous tient \u00c3\u00a0 c\u00c5\u0093ur. Nous avons choisi de faire notre projet sur le trafic humain en Am\u00c3\u00a9rique du Nord. En faisant nos recherches nous avons tomb\u00c3\u00a9 sur votre page Facebook et nous nous demandions si vous seriez int\u00c3\u00a9ress\u00c3\u00a9e \u00c3\u00a0 faire une entrevue pour notre documentaire",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Chlo\u00c3\u00a9 Higgins",
+  "is_still_participant": false,
+  "thread_path": "inbox/chloehiggins_2483318245230580",
+  "magic_words": [
+    
+  ]
+}

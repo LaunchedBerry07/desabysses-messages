@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Tanguay Britany"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1543288011739,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Tanguay Britany",
+      "timestamp_ms": 1543288011214,
+      "content": "Bonjour!\nJ'ai acheter votre livre au salon du livre. J'adore l'\u00c3\u0089ditions de Mortagne, et quand j'ai vu la page de couverture, j'ai su qu'il fallait que je la prenne. J'ai d\u00c3\u00a9vorer le livre, et puis, j'ai compris pourquoi certains ados de mon \u00c3\u00a2ge fuguaient. Je comprends beaucoup de choses gr\u00c3\u00a2ce \u00c3\u00a0 ce livre. J'ai pleurer, \u00c3\u00a9t\u00c3\u00a9 en col\u00c3\u00a8re et d\u00c3\u00a9sesp\u00c3\u00a9rer de ces adultes en le lisant. Je veux vous dire que, vous \u00c3\u00aates une inspiration pour moi, que je suis de tous c\u00c5\u0093ur avec vous. D\u00c3\u00a9sol\u00c3\u00a9 si je vous d\u00c3\u00a9range avec mon message ^^''\n\nPassez une bonne soir\u00c3\u00a9e... ou matin\u00c3\u00a9e x)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Tanguay Britany",
+  "is_still_participant": false,
+  "thread_path": "inbox/tanguaybritany_2327895387438875",
+  "magic_words": [
+    
+  ]
+}

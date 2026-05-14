@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Judith Lacombe"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Judith Lacombe",
+      "timestamp_ms": 1454643633037,
+      "content": "Allo Arielle, je viens d'acheter ton livre et deja apres deja 2 chapitres de lu et boute crime que jai des ressemblance avec ton propre pass\u00c3\u00a9.   Je me suis reconnu a quelques reprise.   Je te dis deja merci.  Merci davoir mis des mots la ou mes mots manquaient.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Judith Lacombe",
+  "is_still_participant": false,
+  "thread_path": "inbox/judithlacombe_10207694407136817",
+  "magic_words": [
+    
+  ]
+}

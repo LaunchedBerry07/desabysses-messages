@@ -1,0 +1,43 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444174568237,
+      "content": "Awww!!! Merci beaucoup!!! Je suis vraiment touch\u00c3\u00a9e par votre offre!!! Malheureusement, j'habite un peu loin des Cantons de l'Est et je n'ai pas de voiture... Mais, sinc\u00c3\u00a8rement, c'est vraiment tr\u00c3\u00a8s gentil de votre part! Merci de votre soutien!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1443535702906,
+      "content": "J'ai oubli\u00c3\u00a9 de te dire que j'ai une fille qui se nomme Arielle et qui a 33 ans. Elle est enceinte d'un 2' enfant... vous portez le m\u00c3\u00aame pr\u00c3\u00a9nom. Belle journ\u00c3\u00a9e!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1443534305719,
+      "content": "Bonjour Arielle, je viens de visionner ton entretien \u00c3\u00a0 Denis Levesque et j'en ai \u00c3\u00a9t\u00c3\u00a9 profond\u00c3\u00a9ment touch\u00c3\u00a9e. Touch\u00c3\u00a9e de la bassesse humaine et de comment tu as \u00c3\u00a9t\u00c3\u00a9 trait\u00c3\u00a9e. Touch\u00c3\u00a9e par ta d\u00c3\u00a9tresse et la tristesse qui se lit encore sur ton visage et je la comprends tellement! Je suis th\u00c3\u00a9rapeute depuis 30 ans. Si tu as besoin de r\u00c3\u00a9confort de ressentir la bont\u00c3\u00a9  de quelqu'un qui te la donne inconditionnellement, je t'offre 3 rencontres en cadeau pour t'aider et te supporter \u00c3\u00a0 te lib\u00c3\u00a9rer de ce que tu as v\u00c3\u00a9cu. Tu peux aller voir qui je suis sur mon site internet: www.mariesoleilplante.com et si tu lis sur qui je suis et ce que j'offre en individuel, et que tu ressens que cela peut t'aider, contacte-moi. Je fais les rencontres chez moi dans les Cantons de l'Est, \u00c3\u00a0 Glen Sutton et parfois il y a un d\u00c3\u00a9lai avant que j'aie de la disponibilit\u00c3\u00a9. J'ai suivi l'\u00c3\u00a9lan de mon coeur ce matin, ne te sens pas du tout oblig\u00c3\u00a9e de me r\u00c3\u00a9pondre. Je d\u00c3\u00a9pose sur toi un grand enveloppement de Lumi\u00c3\u00a8re et d'amour.",
+      "share": {
+        "link": "http://mariesoleilplante.com/",
+        "share_text": "Animatrice \u00e2\u0080\u00a2 Formatrice \u00e2\u0080\u00a2 Accompagnante de vie"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/facebookuser_1025270057534260",
+  "magic_words": [
+    
+  ]
+}

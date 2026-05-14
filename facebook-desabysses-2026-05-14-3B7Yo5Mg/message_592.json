@@ -1,0 +1,45 @@
+{
+  "participants": [
+    {
+      "name": "Saarah Gu\u00c3\u00a9rin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Saarah Gu\u00c3\u00a9rin",
+      "timestamp_ms": 1449455959175,
+      "content": "Merci:)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449455357369,
+      "content": "Bonjour Sarah,\n\nJe suis sinc\u00c3\u00a8rement heureuse que mon livre a pu t'aider \u00c3\u00a0 voir les choses sous un autre angle! En effet, tout peut \u00c3\u00aatre boulevers\u00c3\u00a9 \u00c3\u00a0 jamais par une simple d\u00c3\u00a9cision, en l'espace de quelques minutes...\n\nSi jamais, vous avez besoin de discuter, sachez que moi ou mon assistante sociale Marie-Eve se fera un plaisir de te soutenir.\n\nMerci beaucoup pour tes beaux mots! Prends bien soin de toi! La vie est courte et fragile. :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Saarah Gu\u00c3\u00a9rin",
+      "timestamp_ms": 1447428128600,
+      "content": "Bonsoir, le 29 octobre, plus pr\u00c3\u00a9cis\u00c3\u00a9ment la veille de la parution de ton autobiographie, ma m\u00c3\u00a8re est entr\u00c3\u00a9e dans ma chambre en me disant qu'un nouveau livre allait sortir et que c'\u00c3\u00a9tait tr\u00c3\u00a8s important pour elle de me le faire lire puisque j'ai 14 ans aussi et je crois qu'elle voulait me sensibiliser et me montrer qu'\u00c3\u00a0 mon \u00c3\u00a2ge, ce genre de chose pouvait arriver, apr\u00c3\u00a8s la premi\u00c3\u00a8re journ\u00c3\u00a9e, je l'ai eu, je l'ai fini en 3h, mes yeux ne quittais plus le livre, parfois, je m'arr\u00c3\u00aatais de lire et je me disais que c'\u00c3\u00a9tait r\u00c3\u00a9elle et que c'\u00c3\u00a9tait non loin de chez moi, \u00c3\u00a0 quoi 20 minutes? Donc merci beaucoup de m'avoir fait entr\u00c3\u00a9e dans ce livre aussi passionn\u00c3\u00a9ment! Tu es extraordinaire!",
+      "reactions": [
+        {
+          "reaction": "\u00f0\u009f\u0091\u008e",
+          "actor": "Saarah Gu\u00c3\u00a9rin"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Saarah Gu\u00c3\u00a9rin",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/saarahguerin_1249881775037959",
+  "magic_words": [
+    
+  ]
+}

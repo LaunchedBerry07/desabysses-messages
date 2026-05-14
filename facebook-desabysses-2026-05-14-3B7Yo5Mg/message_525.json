@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Dominic Coutu"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1595530414699,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dominic Coutu",
+      "timestamp_ms": 1595530414093,
+      "content": "J ai entendu ton histoire pour la premiere fois a denis levesque et ca ma toucher bcp j avais deja ecout\u00c3\u00a9 le film traffic humain et la semaine pass\u00c3\u00a9 j ai \u00c3\u00a9t\u00c3\u00a9 cherch\u00c3\u00a9 ton livre.Je trouve tellement courageuse , ca me degoute ca m enrage tout ce que ces animaux t on fait.\n\nJe pensais pas que l etre humain pouvait etre aussi degeulasse.Je suis content que tu t en ais sortis et que tu es persever\u00c3\u00a9 .J espere que auj tes bien entour\u00c3\u00a9 et remplis de love \u00e2\u009d\u00a4\u00ef\u00b8\u008f du vrai ca serait ton tour.\n\nJe tenais a t ecrire de quoi ca m avais trop touch\u00c3\u00a9.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dominic Coutu",
+  "is_still_participant": false,
+  "thread_path": "inbox/dominiccoutu_10157551487308716",
+  "magic_words": [
+    
+  ]
+}

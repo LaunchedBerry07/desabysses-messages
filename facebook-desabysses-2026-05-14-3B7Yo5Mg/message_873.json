@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Karine Demers"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1564748741418,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Karine Demers",
+      "timestamp_ms": 1564748740924,
+      "content": "Salut, je viens tout juste de terminer ton livre et pour \u00c3\u00aatre franche jai le coeur \u00c3\u00a0 l'envers, fou raide. Durant ma lecture jai eu le go\u00c3\u00bbt de pleurer et crier tellement c'est venu me chercher. \nJe suis maman monoparentale dune petite fille de 17 mois et crois moi que je vais tout faire pour quelle me parle le plus possible.\nJe te remercie pour ce livre car c'est vrai qu'on s'imagine pas que ces atrocit\u00c3\u00a9s existe ici, ou on y pense pas.. tu es forte, tr\u00c3\u00a8s forte m\u00c3\u00aame, l\u00c3\u00a2che surtout pas et je te souhaite vraiment le meilleur Arielle! En plus tu as le nom de ma princesse pr\u00c3\u00a9f\u00c3\u00a9r\u00c3\u00a9 \u00f0\u009f\u0098\u0089\nSinc\u00c3\u00a8rement, bonne chance!\n\nKarine",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Karine Demers",
+  "is_still_participant": false,
+  "thread_path": "inbox/karinedemers_10156193433940303",
+  "magic_words": [
+    
+  ]
+}

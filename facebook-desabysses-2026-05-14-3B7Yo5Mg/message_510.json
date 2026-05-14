@@ -1,0 +1,51 @@
+{
+  "participants": [
+    {
+      "name": "Melina Blanchette"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449435586966,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/144885035685763.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Melina Blanchette",
+      "timestamp_ms": 1446605462374,
+      "content": "Merci beaucoup je m'informe d\u00c3\u00a8s demain. \n\n\nJe suis bien d'accord avec toi il en manque tellement dans ce monde malheureusement... \n\nJe te souhaite de passer une tr\u00c3\u00a8s belle nuit Arielle xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446604191169,
+      "content": "Toutes les petites/moyennes/grandes librairies, sinon Archambault, Renaud-Bray, Costo, Walmart, Amazon, etc. Il se retrouve presque partout, format imprim\u00c3\u00a9 et/ou \u00c3\u00a9lectronique! J'ai m\u00c3\u00aame entendu dire par une personne qu'elle avait pu l'acheter au Jean-Coutu!\n\nPar contre, je sais que, en ce moment, quelques commerces sont en rupture de stock et attendent leurs exemplaires, avant de vous d\u00c3\u00a9placer \u00c3\u00a0 plusieurs endroits, je vous invite \u00c3\u00a0 faire une recherche sur le site de notre distributeur \"Prologue\" en entrant votre code postal et voir les commerces qui sont desservis par notre distributeur. Ensuite, vous n'aurez qu'\u00c3\u00a0 t\u00c3\u00a9l\u00c3\u00a9phoner aux librairies les plus proches de votre r\u00c3\u00a9sidence afin de savoir si le livre y est encore en stock. Si vous ne trouvez aucun commerce o\u00c3\u00b9 il est en stock dans votre r\u00c3\u00a9gion, les livraisons arrivent, r\u00c3\u00a9servez-en une copie et ledit commerce va vous avertir lorsqu'il recevra votre exemplaire!\n\nEn terminant, je tiens \u00c3\u00a0 vous remercier de votre soutien et compassion! Il en manque tellement dans ce monde...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Melina Blanchette",
+      "timestamp_ms": 1446593750728,
+      "content": "Bonsoir Arielle, pour commencer je veut te dire que tu est une femme courage et je t'admire beaucoup, je t'encourage dans tout tes projets. \n\nDeuxi\u00c3\u00a8me choses je veut absolument me procurer ton livre, o\u00c3\u00b9 est-ce que je peut l'avoir?  \nMerci beaucoup, passe une belle soir\u00c3\u00a9e, courage tu est une femme tres forte et je comprend tellement!  Xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Melina Blanchette",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/melinablanchette_1638249829795897",
+  "magic_words": [
+    
+  ]
+}

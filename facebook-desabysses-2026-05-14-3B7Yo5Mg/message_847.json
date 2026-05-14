@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Josiane Desmarais Laporte"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463538375108,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Josiane Desmarais Laporte",
+      "timestamp_ms": 1463538374568,
+      "content": "Salut Arielle, je viens de lire ton livre et je dois te dire qu'il m'a totalement perturb\u00c3\u00a9, je n'arrive pas \u00c3\u00a0 croire que le monde peut \u00c3\u00aatre aussi cruel ... Sinc\u00c3\u00a8rement ton livre me fait r\u00c3\u00a9agir et il me fait prendre conscience \u00c3\u00a0 quel point en un claquement de doigt la vie peut chang\u00c3\u00a9e. Bref, je t'\u00c3\u00a9cris principalement car j'ai des questions que ton livre ne r\u00c3\u00a9pondait pas et cela m'intrigue au plus haut point, serais tu pr\u00c3\u00aate \u00c3\u00a0 r\u00c3\u00a9pondre \u00c3\u00a0 mes questions ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Josiane Desmarais Laporte",
+  "is_still_participant": false,
+  "thread_path": "inbox/josianedesmaraislaporte_1346814042011936",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1519698459148,
+      "content": "Juste que je suis pas super a m'exprimer aha",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1519698215980,
+      "content": "Je peux juste pas croire que \u00c3\u00a7a peux arriver \u00c3\u00a0 une fille comme toi t'es rester forte et tout malgr\u00c3\u00a9 tout c'est un bon mod\u00c3\u00a8le que tu donne aux monde reste forte  mon message je viens de le voir c'est peut \u00c3\u00aatre pas de cette fa\u00c3\u00a7on que j'aurais d\u00c3\u00bb m'expliquer mais bon je trouvais \u00c3\u00a7a important de te dire que c'est un super livre continue",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1519697095746,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1519697095419,
+      "content": "Salut ! J'ai lu ton livre et pour vrai c'est super captivant  j'avais \u00c3\u00a9norm\u00c3\u00a9ment de difficult\u00c3\u00a9 \u00c3\u00a0 m'arr\u00c3\u00aater.. C'est cool comment il est fait c'est facile \u00c3\u00a0 lire .. ton livre ma fait voir comment des fois la vie peux \u00c3\u00aatre difficiles pour d'autres et avant de te lire  j'avais souvent envie de tout l\u00c3\u00a2cher pour des truc banal mais maintenant crois moi que je vais beaucoup penser \u00c3\u00a0 toi avant ! Continue dans ce domaine tu es super bonne :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_616321175365616",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Patricia Walsh"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446413171896,
+      "content": "Je suis heureuse que \u00c3\u00a7a puisse vous aider dans votre travail et, ainsi, aider certains jeunes! Merci de votre soutien et votre compassion!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Patricia Walsh",
+      "timestamp_ms": 1444854530457,
+      "content": "Bonjour, Je tenais \u00c3\u00a0 te remercier. Je viens de terminer ton livre. Bravo \u00c3\u00a0 toi de partager ton histoire. En tant qu'intervenante, ca m'\u00c3\u00a9claire sur bien des choses. Bravo encore et bonne chance pour la suite.  Patricia",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Patricia Walsh",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/patriciawalsh_10156264715110722",
+  "magic_words": [
+    
+  ]
+}

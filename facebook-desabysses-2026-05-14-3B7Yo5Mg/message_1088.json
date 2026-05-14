@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Nadjib Benabdi"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Nadjib Benabdi",
+      "timestamp_ms": 1501199513999,
+      "content": "Tinquiete all good homie",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1501125758366,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nadjib Benabdi",
+      "timestamp_ms": 1501125756632,
+      "content": "Dhabitude je lis pas de livre parce que jsais pas jaime pas trop mais toi tes une exception jsuis vraiment bouleverser de ton histoire mais jte souhaite genre jsais pas cmt dire jespere tu vas bien vivre genre jespere que tu vas etre heureuse pi voila jtenvoie beaucoup de force et voila merci davoir partager ton histoire",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nadjib Benabdi",
+  "is_still_participant": false,
+  "thread_path": "inbox/nadjibbenabdi_1681012125295839",
+  "magic_words": [
+    
+  ]
+}

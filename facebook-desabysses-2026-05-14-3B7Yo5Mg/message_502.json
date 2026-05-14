@@ -1,0 +1,86 @@
+{
+  "participants": [
+    {
+      "name": "Melanie Giguere"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Melanie Giguere",
+      "timestamp_ms": 1443841168446,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/227878347358915.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443840310000,
+      "content": "Lollll!!! Ouiiiii!!!! Carolyn serait contente!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Melanie Giguere",
+      "timestamp_ms": 1443822708687,
+      "content": "Croisons nos doigts pour que tout \u00c3\u00a7a soit vide dimanche soir ;-))",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443822616908,
+      "content": "Lolll!!! Merci beaucoup! Je t'en demandais pas autant!! Mais c'est good! On devrait \u00c3\u00aatre correct alors! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Melanie Giguere",
+      "timestamp_ms": 1443822158860,
+      "content": "Salut reste des stocks au Costco Boucherville et trois exemplaires chez Archambault Boucherville... Voil\u00c3\u00a0 pour le Spot Check de ma r\u00c3\u00a9gion ;-)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443809930751,
+      "content": "Gros merci!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Melanie Giguere",
+      "timestamp_ms": 1443807652768,
+      "content": "Je vais faire mon ''spot check'' au costco de Boucherville en fin d'apr\u00c3\u00a8s midi, et d\u00c3\u00a8s que j'ai des r\u00c3\u00a9ponses du distributeur.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443806931188,
+      "content": "Mon dieu! Efficace! Lolll pas de probl\u00c3\u00a8me! Merci beaucoup!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Melanie Giguere",
+      "timestamp_ms": 1443806449252,
+      "content": "Bonjour Arielle, M\u00c3\u00a9lanie de chez De Mortagne.  J'ai valid\u00c3\u00a9 en premier lieu sur le site de Archambault et renaud Bray.  Quand tu vas sur ta fiche livre il y a un icone disponibilit\u00c3\u00a9 , on peut voir qu'il en reste quelques copies dans presque toute les succursales.  Je vais m'assurer quand m\u00c3\u00aame avec notre distributeur qu'il reste des stocks pour les r\u00c3\u00a9assorts (commande de stocks des marchands) pour la semaine prochaine.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Melanie Giguere",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/melaniegiguere_10208321088368914",
+  "magic_words": [
+    
+  ]
+}

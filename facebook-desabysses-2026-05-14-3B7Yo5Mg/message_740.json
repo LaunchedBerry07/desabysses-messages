@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Gen Wyman"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1470852587491,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Gen Wyman",
+      "timestamp_ms": 1470852586973,
+      "content": "Bonjour Arielle, j'imagine que vous avez plusieurs messages par jour, j'espere que mon message ce rendra a vous. \n\nJe viens de terminer votre livre, en quelques heures seulement. Un jour, j'etais au magasin pres des fruits et legumes, et j'ai vue votre livre tout pres (effectivement quelqu'un l'avait laisser la) la couverture et le titre m'ont accrocher l'oeil. J'ai donc decider de le prendre et de lire le resumer. Me tournant vers mon copain : babe j'achete ce livre! Une histoire vraie mis sur papiers! \n\nJe suis une grande lectrice, donc j'achete le livre et honnetement je remercie la vie de l'avoir mis sur mon chemin cette journee la! \n\nVotre histoire m'a bouleversee du debut a la fin. Des les premieres lignes, je me suis reconnue en vous.. Je suis loin d'avoir vecue le quart de votre histoire, mais j'ai connue le diable il y a quelques annees.. Sa durer entre 3 et 4 ans.. J'avais 21 ou 22 ans (j'arrive bientot a 28) Bref, je tenais a vous remercier pour l'ecriture de ce livre qui bien sure n'a pas du etre facile. Vous etes une femme exceptionnelle remplie de courage. \n\nDesoler du roman, je ne veux pas vous importuner. Merci de votre lecture. \n\nGen",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Gen Wyman",
+  "is_still_participant": false,
+  "thread_path": "inbox/genwyman_10154180013891311",
+  "magic_words": [
+    
+  ]
+}

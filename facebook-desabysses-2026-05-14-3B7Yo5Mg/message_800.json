@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Jean-Francois Trepanier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Jean-Francois Trepanier",
+      "timestamp_ms": 1450052529709,
+      "content": "Courte et fragile oui.  Mais on peut toujours la renforc\u00c3\u00a9e avec des piliers forts.  Des fois c'est la famille, d'autres les amis.  On a chacun des outils pour rendre notre vie meilleure.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449983048521,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! Prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jean-Francois Trepanier",
+      "timestamp_ms": 1446514298590,
+      "content": "Ouf! Tout un parcours.  Dommage que les gens qui auraient pu te prot\u00c3\u00a9ger n'aient pas \u00c3\u00a9t\u00c3\u00a9 l\u00c3\u00a0 et surtout que tu aies \u00c3\u00a9t\u00c3\u00a9 aussi mal situ\u00c3\u00a9e au moment o\u00c3\u00b9 tu \u00c3\u00a9tais la plus vuln\u00c3\u00a9rable.  Je te souhaite que le meilleur!  Je ne souhaite \u00c3\u00a0 aucune dame ou demoiselle ce qui t'es arriv\u00c3\u00a9.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jean-Francois Trepanier",
+  "is_still_participant": false,
+  "thread_path": "inbox/jeanfrancoistrepanier_10207595446941262",
+  "magic_words": [
+    
+  ]
+}

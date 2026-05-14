@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Annie Belanger"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Annie Belanger",
+      "timestamp_ms": 1463518525148,
+      "content": "Merci ;)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463518463261,
+      "content": "Malheureusement, je n'en ai aucune id\u00c3\u00a9e... Peut-\u00c3\u00aatre par la suite... Je ne sais pas, je suis d\u00c3\u00a9sol\u00c3\u00a9e... Merci pour vos beaux mots! Prenez bien soin de vous ; la vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463059420100,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Annie Belanger",
+      "timestamp_ms": 1463059418964,
+      "content": "Bonjour jai vraiment aimer ton livres mais ce qui me reste cest les  ados dans la cave (ils on ete retrouv\u00c3\u00a9s?):) f\u00c3\u00a9licitations pour ta grande pers\u00c3\u00a9v\u00c3\u00a9rance  et merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Annie Belanger",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/anniebelanger_10208898124826152",
+  "magic_words": [
+    
+  ]
+}

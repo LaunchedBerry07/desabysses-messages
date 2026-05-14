@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Emilie Filion"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Emilie Filion",
+      "timestamp_ms": 1488258411356,
+      "content": "C'est sur le meme sujet que tu abordes.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1488258350126,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Emilie Filion",
+      "timestamp_ms": 1488258348744,
+      "content": "Emilie sent an attachment.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443742744543,
+      "content": "Awww merci \u00c3\u0089milie!!!! T'es gentille!!! \u00c3\u0089h oui... c'\u00c3\u00a9tait \u00c3\u00a7a ma vie... Au moins, je me dis que c'est un peu gr\u00c3\u00a2ce \u00c3\u00a0 \u00c3\u00a7a que je suis devenuela personne que je suis aujourd'hui! xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Emilie Filion",
+      "timestamp_ms": 1443567314441,
+      "content": "Salut! Je te suis depuis que je sais que tu vas sortir un livre. Je t'ai \u00c3\u00a9cout\u00c3\u00a9 a Denis L\u00c3\u00a9vesque et tu m'as surprise avec ton histoire. Je ne pensais pas du tout que c'\u00c3\u00a9tait ton fait v\u00c3\u00a9cu. Je vais l'acheter ton livre, parce que je sais que tu \u00c3\u00a9cris bien et pour t'encourager dans ton projet. Je suis heureuse d'avoir su que j'ai \u00c3\u00a9t\u00c3\u00a9 chanceuse de pouvoir travailler avec toi dans notre p\u00c3\u00a9riode de jeune adulte. Bonne chance dans ton projet!! Xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Emilie Filion",
+  "is_still_participant": false,
+  "thread_path": "inbox/emiliefilion_10153756512740992",
+  "magic_words": [
+    
+  ]
+}

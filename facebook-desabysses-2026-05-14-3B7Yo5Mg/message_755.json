@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Hemie Kassir"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Hemie Kassir",
+      "timestamp_ms": 1465051565667,
+      "content": "& ton histoire ma beaucoup toucher",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hemie Kassir",
+      "timestamp_ms": 1465051556993,
+      "content": "Bonjour arielle cest seulement pour te dire que je suis tres interesser a lire ton livre",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Hemie Kassir",
+  "is_still_participant": false,
+  "thread_path": "inbox/hemiekassir_1921586411401182",
+  "magic_words": [
+    
+  ]
+}

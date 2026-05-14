@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jos\u00c3\u00a9e Boudreault"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456576283251,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jos\u00c3\u00a9e Boudreault",
+      "timestamp_ms": 1456576282707,
+      "content": "Bonjour, cherchez-vous toujours des contrats de graphismes et cr\u00c3\u00a9ation site-web ? Avez-vous de exemples de r\u00c3\u00a9alisations ? Vous \u00c3\u00aates de quel endroit ? Merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jos\u00c3\u00a9e Boudreault",
+  "is_still_participant": false,
+  "thread_path": "inbox/joseeboudreault_10208534273576994",
+  "magic_words": [
+    
+  ]
+}

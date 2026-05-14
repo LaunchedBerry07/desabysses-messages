@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Isabelle Fournier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1465445060016,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Isabelle Fournier",
+      "timestamp_ms": 1465445059457,
+      "content": "Bonjour! Je viens tout juste de terminer ton roman et \u00c3\u00a7a m'a boulevers\u00c3\u00a9. Je ne peux pas croire que tu as v\u00c3\u00a9cu tout \u00c3\u00a7a. Je te f\u00c3\u00a9licite d'avoir pu \u00c3\u00a9crire ce livre et d'avoir fait cette grande introspection!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Isabelle Fournier",
+  "is_still_participant": false,
+  "thread_path": "inbox/isabellefournier_10207512236583232",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Sidi Niaone"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sidi Niaone",
+      "timestamp_ms": 1533974960410,
+      "content": "Bjr Ma ch\u00c3\u00a9ri cmt tu va",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1533974658173,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sidi Niaone",
+      "timestamp_ms": 1533974657800,
+      "content": "Bjr",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sidi Niaone",
+  "is_still_participant": false,
+  "thread_path": "inbox/sidiniaone_135415987387057",
+  "magic_words": [
+    
+  ]
+}

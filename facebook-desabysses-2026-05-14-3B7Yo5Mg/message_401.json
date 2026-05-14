@@ -1,0 +1,74 @@
+{
+  "participants": [
+    {
+      "name": "Charlie Whissell"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Charlie Whissell",
+      "timestamp_ms": 1457574238568,
+      "content": "D'accord merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1457574203199,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Charlie Whissell",
+      "timestamp_ms": 1457574202623,
+      "content": "Bonjour Arielle, je fais un expos\u00c3\u00a9 oral sur votre livre. Serais-ce possible de vous poser quelques questions sur votre histoire? Je vous envoie les questions d\u00c3\u00a8s que vous m'aurez donn\u00c3\u00a9 votre accord. Si vous pouvez, pouvez vous me r\u00c3\u00a9pondre en video pour les questions car je vais les mettre dans mon diaporama.\nMerci!\n\nCRW",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456966426611,
+      "content": "Fait plaisir :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Charlie Whissell",
+      "timestamp_ms": 1456966205694,
+      "content": "D'accord merci!\nCrw",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456965230092,
+      "content": "Bonjour Charline,\n\nEn fait, ce serait une entrave \u00c3\u00a0 la justice qui peut \u00c3\u00aatre r\u00c3\u00a9primand\u00c3\u00a9e, selon la Loi sur les droits d'auteur.\n\nMalheureusement, je n'ai pas les droits d'auteur, donc je ne peux pas vous en donner l'autorisation. C'est les \u00c3\u0089ditions de Mortagne qui d\u00c3\u00a9tiennent mes droits d'auteur. Par contre, je vous invite \u00c3\u00a0 envoyer une demande d\u00c3\u00a9taill\u00c3\u00a9e \u00c3\u00a0 Sandy \u00c3\u00a0 sandy@editionsdemortagne.com ; elle pourra vous donner une r\u00c3\u00a9ponse. :)\n\nMerci!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456964895193,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Charlie Whissell",
+      "timestamp_ms": 1456964894674,
+      "content": "Bonjour, je m'appelle Charline et j'adore votre livre \"14 ans et port\u00c3\u00a9e disparue\". J'aimerais avoir l'autorisation de transcrire votre livre sur Wattpad, une application pour toute sorte de personne qui aime lire et \u00c3\u00a9crire. J'aimerais transcrire votre pour les personnes qui n'ont pas la chance d'acheter celui-ci. Je me suis dis qu'il fallait que j'aille l'autorisation sinon sa serait malhonn\u00c3\u00aate, non ? Merci de me r\u00c3\u00a9pondre. \nCrw",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Charlie Whissell",
+  "is_still_participant": false,
+  "thread_path": "inbox/charliewhissell_1682013025419980",
+  "magic_words": [
+    
+  ]
+}

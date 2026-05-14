@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "Antton Tfb"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1777533661324,
+      "content": "Bonjour,\n\nJe suis actuellement d\u00c3\u00a9connect\u00c3\u00a9e, en mode zen. \u00f0\u009f\u00aa\u00b7\n\nTon message sera trait\u00c3\u00a9 \u00c3\u00a0 mon retour en ligne \u00e2\u0080\u0094 d'ici 3 \u00c3\u00a0 5 jours.\n\nAu plaisir ! \u00e2\u009c\u00a8\n\n***\n\n\u00e2\u009a\u00a0\u00ef\u00b8\u008f Si tu es en situation de danger, s'il te pla\u00c3\u00aet, parle \u00c3\u00a0 un professionnel. Ta vie compte \u00e2\u0080\u0094 tu comptes.\n\nSOS Violence conjugale : 1 800 363-9010\n\nInfo-Social : 811, option 2\n\nPr\u00c3\u00a9vention du suicide : 1 866 277-3553",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Antton Tfb",
+      "timestamp_ms": 1777533659505,
+      "content": "Bonjour,\nJe vous \u00c3\u00a9cris suite \u00c3\u00a0 votre message sur le groupe Borderline Tellement plus que limit\u00c3\u00a9.es\nPeut-\u00c3\u00aatre avez-vous mon post d'il y a quelques jours, je travaille actuellement sur une \u00c3\u00a9tude autour des \u00c3\u00a9motions, en lien avec l'autisme et le trouble de la personnalit\u00c3\u00a9 borderline, r\u00c3\u00a9alis\u00c3\u00a9e dans le cadre d'une th\u00c3\u00a8se en psychologie \u00c3\u00a0 l'Universit\u00c3\u00a9 de Strasbourg. Je cherche des personnes pour r\u00c3\u00a9pondre \u00c3\u00a0 ce questionnaire, qui est anonyme. Il est divis\u00c3\u00a9 en deux partie : la premi\u00c3\u00a8re partie dure environ 35 minutes. La deuxi\u00c3\u00a8me partie est optionnelle et dure environ 25 minutes. Est-ce que vous seriez \u00c3\u00a0 l\u00e2\u0080\u0099aise pour y participer ? Je peux vous envoyer le lien si vous souhaitez et/ou l'appel \u00c3\u00a0 participation. Aucun souci si ce n\u00e2\u0080\u0099est pas le bon moment. \nN'h\u00c3\u00a9sitez pas si vous avez des questions.",
+      "share": {
+        "link": "http://xn--limit-fsa.es/"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Antton Tfb",
+  "is_still_participant": false,
+  "thread_path": "inbox/anttontfb_3328944177285634",
+  "magic_words": [
+    
+  ]
+}

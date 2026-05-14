@@ -1,0 +1,58 @@
+{
+  "participants": [
+    {
+      "name": "S\u00c3\u00a9bastien Zacharie"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1495551093065,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "S\u00c3\u00a9bastien Zacharie",
+      "timestamp_ms": 1495551092758,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "S\u00c3\u00a9bastien Zacharie",
+      "timestamp_ms": 1495016500165,
+      "content": "Je suis en train de terminer votre livre... j'ai \u00c3\u00a9t\u00c3\u00a9 beaucoup touch\u00c3\u00a9 par votre livre, et par tout ce qui vous est arriv\u00c3\u00a9. Ayant moi-m\u00c3\u00aame v\u00c3\u00a9cu quelques horreurs durant mon enfance (mais bien loin que ce qui vous est arriv\u00c3\u00a9), j'ai longtemps eu une certaine haine contre le monde adulte, m\u00c3\u00aame si je savais qu'il y avait des bonnes personnes, mais l'indiff\u00c3\u00a9rence g\u00c3\u00a9n\u00c3\u00a9ral devant l'injustice me sid\u00c3\u00a9rai. Aujourd'hui avec la m\u00c3\u00a9ditation et un profond travaille sur moi j'ai pu me marier, fonder une famille et exercer une activit\u00c3\u00a9 (professeur d'arts martiaux)  qui me permet de me r\u00c3\u00a9aliser tout en essayant d'aider les autres. Au fond de moi, j'ai toujours cette rage d'enfant, mais j'ai appris \u00c3\u00a0 la canaliser. Tu as eu un courage incroyable, et ton combat pour faire parler de ces trafics humains est fantastique. Arielle, je te souhaite plein de bonheur, et que l'\u00c3\u00a9nergie d'Amour ne te quitte jamais, Plein de belles choses et d'harmonieuses r\u00c3\u00a9alisations pour toi. Affectueusement, S\u00c3\u00a9bastien Zacharie",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1495015096773,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "S\u00c3\u00a9bastien Zacharie",
+      "timestamp_ms": 1495015095006,
+      "content": "Bonjour Arielle,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "S\u00c3\u00a9bastien Zacharie",
+  "is_still_participant": false,
+  "thread_path": "inbox/sebastienzacharie_825688080913628",
+  "magic_words": [
+    
+  ]
+}

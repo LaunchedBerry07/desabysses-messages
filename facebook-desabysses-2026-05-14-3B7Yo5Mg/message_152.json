@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Christo GM"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444177891251,
+      "content": "Merci beaucoup Christo! C'est tr\u00c3\u00a8s gentil! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Christo GM",
+      "timestamp_ms": 1443495921893,
+      "content": "Je t'\u00c3\u00a9coute \u00c3\u00a0 partir de l\u00c3\u00a0 Nouvelle-Ecosse... (Denis L\u00c3\u00a9vesques). \nExcellent r\u00c3\u00a9cit. \nPrends soin de toi \u00c3\u00a0 partir de maintenant. \nTu le m\u00c3\u00a9rites bien. \n\nChristo.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Christo GM",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/christogm_10153557878920734",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Fedoua Hr"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1481236324842,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fedoua Hr",
+      "timestamp_ms": 1481236324469,
+      "content": "Bonjour Arielle,\nJ'essaie de vous rejoindre afin de vous confirmer l'adresse, J'ai tout envoye par courriel hier\nOn vous attend :) mon num 5149989530\n\nFedoua",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1476823424604,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fedoua Hr",
+      "timestamp_ms": 1476823424099,
+      "content": "Bonjour Arielle,\n\nJe m appele Fedoua et je suis vice-presidente du comit\u00c3\u00a9 des femmes de du syndicat afpc de la r\u00c3\u00a9gion de Montr\u00c3\u00a9al. On se demandait si vous seraint interess\u00c3\u00a9e \u00c3\u00a0 faire un t\u00c3\u00a9moignage et faire de la sensibilisation a l'occasion de la journ\u00c3\u00a9e contre la violence faite aux femmes du 6 d\u00c3\u00a9cembre\n\nMerci de me r\u00c3\u00a9pondre si cela vous int\u00c3\u00a9resse\n\nFedoua",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fedoua Hr",
+  "is_still_participant": false,
+  "thread_path": "inbox/fedouahr_10153753762886899",
+  "magic_words": [
+    
+  ]
+}

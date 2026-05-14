@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1452973900965,
+      "content": "Oui merci beaucoup toi aussi prend soin de toi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452971611926,
+      "content": "Merci beaucoup Nadine, \u00c3\u00a7a fait chaud au coeur de savoir que mon livre a pu vous rejoindre... J'esp\u00c3\u00a8re que vous vous en sortez bien avec vos troubles, je sais que ce n'est vraiment pas facile tous les jours... Prenez soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1452883126622,
+      "content": "Salut je mapelle Nadine j'ai lu ton livre qui ma \u00c3\u00a9norm\u00c3\u00a9ment toucher car je suis aussi tpl avec une phobie social et un toc.... Si tu veut m'\u00c3\u00a9crire g\u00c3\u00aane toi pas le facebook c'est le mien m\u00c3\u00aame si c'est \u00c3\u00a9crit Kevin comme nom ...je vais t'expliquer. Bye et bonne journee",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_203206446693469",
+  "magic_words": [
+    
+  ]
+}

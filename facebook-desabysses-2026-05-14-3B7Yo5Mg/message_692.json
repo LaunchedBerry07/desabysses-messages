@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1519259509771,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1519259509345,
+      "content": "Bonsoir, j\u00e2\u0080\u0099ai lu un article sur votre histoire qui m\u00e2\u0080\u0099interpelle \u00c3\u00a9norm\u00c3\u00a9ment.  \nJe suis polici\u00c3\u00a8re de formation. J\u00e2\u0080\u0099ai 41 ans. J\u00e2\u0080\u0099ai eu une adolescence tr\u00c3\u00a8s difficile et c\u00e2\u0080\u0099est surprenant que je m\u00e2\u0080\u0099en sois tir\u00c3\u00a9 de la sorte.  J\u00e2\u0080\u0099ai aujourd\u00e2\u0080\u0099hui une petite fille de 8 ans. Trop d\u00c3\u00a9gourdie pour son age mais que je veux prot\u00c3\u00a9ger comme jamais. Ma question pour vous est  celle-ci:  Avec le recul... qu\u00e2\u0080\u0099est ce que votre p\u00c3\u00a8re aurait pu faire \u00c3\u00a0 vos 14 ans pour \u00c3\u00a9viter la fugue? Quels comportements aurait-il d\u00c3\u00bb avoir? \nMerci de r\u00c3\u00a9pondre \u00c3\u00a0 ma question.  Je suis tellement consciente que tout cela existe... je peux en voir sur des appels... mais mon dieu que j\u00e2\u0080\u0099aimerais passer \u00c3\u00a0 coter de tout cela pour ma fille dont ses deux parents sont policiers...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_10155084690271423",
+  "magic_words": [
+    
+  ]
+}

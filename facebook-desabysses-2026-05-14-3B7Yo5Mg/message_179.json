@@ -1,0 +1,60 @@
+{
+  "participants": [
+    {
+      "name": "Amine Haddoud"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Amine Haddoud",
+      "timestamp_ms": 1460075365870,
+      "content": "En tout cas \u00c3\u00a7a me ferait plaisir qu'on se parle",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amine Haddoud",
+      "timestamp_ms": 1460051181268,
+      "content": "Ca va stef",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1460051117153,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amine Haddoud",
+      "timestamp_ms": 1460051116505,
+      "content": "Salut stef",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amine Haddoud",
+      "timestamp_ms": 1454668940590,
+      "content": "j'aimerai juste avoir ton id\u00c3\u00a9e sur ca , et pourquoi on ferai pas une petite marche silencieuse pour d\u00c3\u00a9noncer cette situation et pour montrer qu'on est tous solidaire contre ce fl\u00c3\u00a9o ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amine Haddoud",
+      "timestamp_ms": 1454552476174,
+      "content": "bonsoir arielle , malgr\u00c3\u00a9 que je sais que je vais jamais avoir une reponse de toi, mais j'aimerai te dire que ton histoire m'a bcps touch\u00c3\u00a9,,,, c'est \u00c3\u00a9tonnant et ca donne envie de te connaitre",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Amine Haddoud",
+  "is_still_participant": false,
+  "thread_path": "inbox/aminehaddoud_10153919922377498",
+  "magic_words": [
+    
+  ]
+}

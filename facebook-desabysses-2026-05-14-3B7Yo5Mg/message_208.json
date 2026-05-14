@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "\u00c3\u0089milie Larose"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00c3\u0089milie Larose",
+      "timestamp_ms": 1449981350865,
+      "content": "Merci beaucoup \u00f3\u00be\u008c\u00b5 pareillement! Xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449981273772,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!!\n\nJe suis heureuse de savoir que mon livre pourra vous aider dans votre profession qui, en passant, est honorable.\n\nPrenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00c3\u0089milie Larose",
+      "timestamp_ms": 1447188445724,
+      "content": "Je viens de d\u00c3\u00a9vorer ton livre en quelques heures! ..avec ma m\u00c3\u00a9moire d'ado et mes yeux d'\u00c3\u00a9ducatrice sp\u00c3\u00a9cialis\u00c3\u00a9e! Tu dois recevoir des tonnes de messages; j'vais \u00c3\u00aatre br\u00c3\u00a8ve; merci!! J'vais utiliser ton livre comme outil parce que c'est brillant, parce que c'est cru, c'est vrai et surtout c'est \u00c3\u00a9crit par quelqu'un qui l'a v\u00c3\u00a9cu et EN PLUS tu donnes d'autres options; je t'aime!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00c3\u0089milie Larose",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/emilielarose_1032293586810179",
+  "magic_words": [
+    
+  ]
+}

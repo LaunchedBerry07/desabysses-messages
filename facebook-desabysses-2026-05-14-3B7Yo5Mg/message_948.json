@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Lydia Guillemette"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Lydia Guillemette",
+      "timestamp_ms": 1452973309998,
+      "content": "merci beaucoup vrm d'avoir pris le temps de me r\u00c3\u00a9pondre :) !!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452973077021,
+      "content": "Un gros merci, Lydia!!!! C'est vraiment tr\u00c3\u00a8s appr\u00c3\u00a9ci\u00c3\u00a9!!! Prenez bien soin de vous :) La vie est courte et fragile.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Lydia Guillemette",
+      "timestamp_ms": 1452119780219,
+      "content": "wow je viens tout juste de terminer votre livre et je le trouve tout simplement incroyable. je dois vous avouer que j'ignorais compl\u00c3\u00a8tement l'ampleur que prennait le trafic d'\u00c3\u00aatres humains. aussi je me suis reconnu en vous au tout debut de votre histoire, comme plusieurs adolescentes je suppose. je suis certaine qu'avoir fait part de toutes les atrocit\u00c3\u00a9s que vous avez v\u00c3\u00a9cues en aidera plus qu'un. je vous admire pour ce que vs etes et vous souhaite la meilleure des chances dans le futur!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Lydia Guillemette",
+  "is_still_participant": false,
+  "thread_path": "inbox/lydiaguillemette_1727162007496210",
+  "magic_words": [
+    
+  ]
+}

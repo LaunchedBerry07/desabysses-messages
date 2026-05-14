@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Nilnes Mel"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1586121892963,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nilnes Mel",
+      "timestamp_ms": 1586121892144,
+      "content": "Bonsoir Arielle je voulais simplement vous envoyez mes f\u00c3\u00a9licitations pour ce t\u00c3\u00a9moignage pleins de courage . En plein confinement ici en France j\u00e2\u0080\u0099ai pass\u00c3\u00a9 une apr\u00c3\u00a8s-midi enti\u00c3\u00a8re \u00c3\u00a0 lire votre ouvrage \u00f0\u009f\u0098\u008a . Pour avoir v\u00c3\u00a9cu \u00c3\u00a0 Montr\u00c3\u00a9al, j\u00e2\u0080\u0099ai pu d\u00c3\u00a9couvrir un c\u00c3\u00b4t\u00c3\u00a9 sombre que je ne connaissais pas . Je vivais \u00c3\u00a0 ville emard . \nEn tout cas mille mercis pour ce r\u00c3\u00a9cit poignant . Je suis moi m\u00c3\u00aame maman d\u00e2\u0080\u0099une petite fille et je pense \u00c3\u00a0 son avenir. Bravo pour tout ce que vous faites depuis . Soyez fi\u00c3\u00a8re de vous \u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nilnes Mel",
+  "is_still_participant": false,
+  "thread_path": "inbox/nilnesmel_889944894752257",
+  "magic_words": [
+    
+  ]
+}

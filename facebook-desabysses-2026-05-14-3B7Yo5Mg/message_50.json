@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": ""
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1502980510932,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "",
+      "timestamp_ms": 1502980510135,
+      "content": "Salut! Je viens de finir de lire ton livre et c'est tellement triste ce qui t'es arriv\u00c3\u00a9e! J'ai m\u00c3\u00aame que vers\u00c3\u00a9e quelques larmes en le lisant.. J'adore voir que aujourd'hui tu es maintenant heureuse et que tu montre \u00c3\u00a0 tout le monde le sort que certaine fille peuvent vivre. Je te souhaite de vivre ta vie a fond malgr\u00c3\u00a9 ton pass\u00c3\u00a9 difficile, tu le m\u00c3\u00a9rite apr\u00c3\u00a8s tout sa! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "",
+  "is_still_participant": false,
+  "thread_path": "inbox/1410430269070354",
+  "magic_words": [
+    
+  ]
+}

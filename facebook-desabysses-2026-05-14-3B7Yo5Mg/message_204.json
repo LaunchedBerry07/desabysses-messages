@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Elsa Baba\u00c3\u00af"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464633876619,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Elsa Baba\u00c3\u00af",
+      "timestamp_ms": 1464633875988,
+      "content": "Bonjour Arielle, Mon nom est Elsa Baba\u00c3\u00af. Je suis recherchiste pour zone 3. Je travaille pr\u00c3\u00a9sentement en d\u00c3\u00a9veloppement pour une s\u00c3\u00a9rie documentaire sur des personnes disparues qui ont \u00c3\u00a9t\u00c3\u00a9 retrouv\u00c3\u00a9es. J'aimerais beaucoup vous parler. Est-ce possible? Merci beaucoup et bonne journ\u00c3\u00a9e, Elsa Baba\u00c3\u00af",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Elsa Baba\u00c3\u00af",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/elsababai_1138076499547271",
+  "magic_words": [
+    
+  ]
+}

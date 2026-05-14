@@ -1,0 +1,60 @@
+{
+  "participants": [
+    {
+      "name": "Isa Pi"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1465219898768,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Isa Pi",
+      "timestamp_ms": 1465219897866,
+      "content": "Vous \u00c3\u00aates extr\u00c3\u00aamement inspirante, je tenais \u00c3\u00a0 vous le dire",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Isa Pi",
+      "timestamp_ms": 1463528329018,
+      "content": "Merci infiniement!!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463517849470,
+      "content": "Toutes les organismes ont besoin de b\u00c3\u00a9n\u00c3\u00a9voles, donc vous pouvez en s\u00c3\u00a9lectionner parmi ceux que j'ai list\u00c3\u00a9s dans l'annexe de mon livre! Il y a bien s\u00c3\u00bbr le CALACS, la CL\u00c3\u0089, etc.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463436083386,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Isa Pi",
+      "timestamp_ms": 1463436082642,
+      "content": "Bonjour, je vous suis depuis quelques temps et j'aimerais savoir comment m'impliquer pour offrir un support aux victimes de crimes... J'aimerais savoir si vous connaissez un organisme aupr\u00c3\u00a8s duquel je pourrais faire du b\u00c3\u00a9n\u00c3\u00a9volat!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Isa Pi",
+  "is_still_participant": false,
+  "thread_path": "inbox/isapi_10154166185389719",
+  "magic_words": [
+    
+  ]
+}

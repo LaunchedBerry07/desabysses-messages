@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "name": "Rxne Biand"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444174598527,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/126361874215276.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Rxne Biand",
+      "timestamp_ms": 1443534124473,
+      "content": "Salut, je me suis permise de t'\u00c3\u00a9crire quelques mots pour ce que \u00c3\u00a7a vaut...\nJe suis tomb\u00c3\u00a9e par hasard sur ton entrevue \u00c3\u00a0 LCN. Je t'ai reconnu sur le coup, j'ai eu des frissons. Je suis boulevers\u00c3\u00a9e, voir sous le choc. Je te souhaite un bon succ\u00c3\u00a8s pour ton roman. Tout un courage de se mettre \u00c3\u00a0 nue ainsi aux yeux de tous. J'esp\u00c3\u00a8re que le temps a pu mettre un baume sur tes blessures ...\n\nXxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Rxne Biand",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/rxnebiand_10156077786245177",
+  "magic_words": [
+    
+  ]
+}

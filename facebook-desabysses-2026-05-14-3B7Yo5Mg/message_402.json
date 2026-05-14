@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Karine Michaud"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446412585454,
+      "content": "Bonjour Karine! Je vous invite \u00c3\u00a0 faire lire le livre \u00c3\u00a0 votre fille d'ici quelques ann\u00c3\u00a9es. Une personne avertie en vaut deux! Je vous remercie, de tout mon coeur, de votre soutien et de votre compassion!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Karine Michaud",
+      "timestamp_ms": 1445647578270,
+      "content": "Bonjour Arielle , que dire oufff \u00f3\u00be\u008d\u0082 j'ai lue ton livre avec tellement d'\u00c3\u00a9motion et tellement de haine envers le gens qui sont a la fois m\u00c3\u00a9chant et monstrueux. Tout le long je cherchais une solution pour toi et moi qui est m\u00c3\u00a8re d'une petite fille de 10 ans qui sen va verre l'\u00c3\u00a2ge ado mon dieux que je vais \u00c3\u00a9couter ses peine ses frustration et ses joie. Je te dirai que m\u00c3\u00aame mes nuit je pensait a toi tellement ton histoire ma toucher j'avais juste le gout de te faire un c\u00c3\u00a2lin. Je ne peux pas concevoir que ca existe des personne comme tu as croiser sur ta route. Tu as un courage immense de t'ouvrir comme tu la fais et je crois que tu as r\u00c3\u00a9ussi a sensibiliser les maman et les papa. Woww bravo ma grande et je te souhaite une belle vie xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Karine Michaud",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/karinemichaud_395138840695191",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Daisy Mallette"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1499386489166,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Daisy Mallette",
+      "timestamp_ms": 1499386488363,
+      "content": "Salut , \nJe sais pas si tu lira ce message mais je voulais te faire savoir que je viens de finir de lire ton livre (en 2 jours) et sa ma profond\u00c3\u00a9ment touch\u00c3\u00a9e , sa ma rendu down de lire tout se qui t'es arriver! Je me suis mise \u00c3\u00a0 ta place et javais mal pour toi! Vraiment tu est une h\u00c3\u00a9ro\u00c3\u00afne! Tu a eu beaucoup de force et de courage de t'en avoir sortie ! Et jesp\u00c3\u00a8re qu'un jours tout seux qui ton fait mal vont pay\u00c3\u00a9! Je suis heureuse pour toi que tu t'en ai sortie , car il yen a beaucoup qui retombe dans cet enfer! Vraiment wow! Bravo ! \u00e2\u009d\u00a4",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Daisy Mallette",
+  "is_still_participant": false,
+  "thread_path": "inbox/daisymallette_10213906606758480",
+  "magic_words": [
+    
+  ]
+}

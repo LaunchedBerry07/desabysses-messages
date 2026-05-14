@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Fran\u00c3\u00a7ois de Lorimier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1466680216454,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fran\u00c3\u00a7ois de Lorimier",
+      "timestamp_ms": 1466680215951,
+      "content": "Salut Arielle. Juste pour dire que vers la fin de 2015, j'avais achet\u00c3\u00a9 ton bouquin \"14 ans et port\u00c3\u00a9e disparue\", car j'avais vu circuler \u00c3\u00a7a sur mon fil d'actualit\u00c3\u00a9. Je l'avais lu et fait lire \u00c3\u00a0 deux de mes coll\u00c3\u00a8gues de travail. T\u00c3\u00a9moignage tr\u00c3\u00a8s touchant il va sans dire. J'ai \u00c3\u00a9t\u00c3\u00a9 surpris je dois dire d'apprendre que l'esclavage sexuel est une chose qui existe plus qu'on ne croie...\u00c3\u00a7a jette de bonne lumi\u00c3\u00a8res sur la situation aussi! Bravo pour ton t\u00c3\u00a9moignage!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fran\u00c3\u00a7ois de Lorimier",
+  "is_still_participant": false,
+  "thread_path": "inbox/francoisdelorimier_10209544938161744",
+  "magic_words": [
+    
+  ]
+}

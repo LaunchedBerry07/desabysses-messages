@@ -1,0 +1,60 @@
+{
+  "participants": [
+    {
+      "name": "Marie Yannick Boyer"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449030961552,
+      "content": "Effectivement, en souhaitant que tout cela puisse aider plusieurs jeunes  \u00c3\u00a0 s'en sortir! merci encore!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie Yannick Boyer",
+      "timestamp_ms": 1446417367648,
+      "content": "Oui.. En fait le fait d'avoir reussi a mettre sur papier tout \u00c3\u00a7a et ensuite de publier ton histoire demontre que tu avances",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446417105241,
+      "content": "Oui... Des fois, j'ai envie de tout sacrer l\u00c3\u00a0 et partir loin lol... Mais, il faut avancer, non? Merci beaucoup!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie Yannick Boyer",
+      "timestamp_ms": 1444175289949,
+      "content": "Ahhh ok d'accord, merci :-) et bravo encore \u00c3\u00a7a prend beaucoup de courage et de d\u00c3\u00a9termination t'as de quoi \u00c3\u00aatre fi\u00c3\u00a8re de toi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444174952735,
+      "content": "Merci beaucoup!!!! En fait, le tome 1 n'existe plus. C'\u00c3\u00a9tait ce que j'avais mis sur le march\u00c3\u00a9 un peu avant de signer un contrat avec les \u00c3\u0089ditions de Mortagne. Le livre publi\u00c3\u00a9 est maintenant le tome 1 et le tome 2, en quelque sorte!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie Yannick Boyer",
+      "timestamp_ms": 1443532575101,
+      "content": "Salut!! J'ai \u00c3\u00a9cout\u00c3\u00a9 tes 2 passages \u00c3\u00a0 la t\u00c3\u00a9l\u00c3\u00a9 et ton passage \u00c3\u00a0 la radio. Tu es super \u00c3\u00a9mouvante, t'as Bcp de courage ;-) je vais acheter ton livre demain sans faute!! Je voulais savoir ds le fond demain c le tome 2,non? Ton tome 1 est tu encore dispo \u00c3\u00a9lectronique?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie Yannick Boyer",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/marieyannickboyer_10156025824475212",
+  "magic_words": [
+    
+  ]
+}

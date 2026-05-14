@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Claude-Olivier Fagnant"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1453480618234,
+      "content": "Bonjour! Pour les demandes d'entrevue, vous devez passee par ma relationniste. Vous pouvez envoyer votre demande \u00c3\u00a0 : julie@communicationsjulielamoureux.com \n\nMerci! Au plaisir de vous rencontrer!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Claude-Olivier Fagnant",
+      "timestamp_ms": 1453479324298,
+      "content": "Bonjour madame Desabysses,  Je suis recherchiste pour l'\u00c3\u00a9mission de Mario Tremblay \u00c3\u00a0 \u00c3\u0089nergie 98,9 Qc. Nous d\u00c3\u00a9sirons conna\u00c3\u00aetre votre int\u00c3\u00a9r\u00c3\u00aat afin de vous recevoir en studio pour nous parler de votre exp\u00c3\u00a9rience et de votre livre. Si vous n'\u00c3\u00aates pas disponible pour vous d\u00c3\u00a9placer, ce pourrait \u00c3\u00aatre par t\u00c3\u00a9l\u00c3\u00a9phone. Merci de me revenir rapidement. Nous regarderons pour une date \u00c3\u00a0 venir. Claude-Olivier Fagnant 418-925-8404 claude-olivier.fagnant@bellmedia.ca",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Claude-Olivier Fagnant",
+  "is_still_participant": false,
+  "thread_path": "inbox/claudeolivierfagnant_912832665432527",
+  "magic_words": [
+    
+  ]
+}

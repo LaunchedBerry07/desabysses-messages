@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Kely Cossette"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443742034012,
+      "content": "Non, en effet, on ne gu\u00c3\u00a9rit jamais de ce genre de choses, mais, oui, on apprend \u00c3\u00a0 vivre avec tout \u00c3\u00a7a! L'\u00c3\u00aatre humain s'adapte \u00c3\u00a0 tout! Merci beaucoup! Et je suis contente que vous ayez appr\u00c3\u00a9ci\u00c3\u00a9 le livre!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kely Cossette",
+      "timestamp_ms": 1443648512034,
+      "content": "Jai \u00c3\u00a9t\u00c3\u00a9 cherch\u00c3\u00a9 ton livre ce matin, et je l'ai lue au complet cet apr\u00c3\u00a8s midi je ne pouvais pas m'arr\u00c3\u00aat\u00c3\u00a9 de lire, j'ai \u00c3\u00a9t\u00c3\u00a9 tr\u00c3\u00a8s touch\u00c3\u00a9 par ton histoire, c'est vrai qu'on a tendance a croire de cela n'arrive pas ici qu'on est en s\u00c3\u00a9curit\u00c3\u00a9 mais malheureusement non! Je te l\u00c3\u00a8ve mon chapeau non pas d'avoir pass\u00c3\u00a9 au travers tout sa car je me doute qu'on passe au travers de telles \u00c3\u00a9preuves mais je te l\u00c3\u00a8ve mon chapeau de continu\u00c3\u00a9 a vivre avec tout \u00c3\u00a7a!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kely Cossette",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/kelycossette_706369349463401",
+  "magic_words": [
+    
+  ]
+}

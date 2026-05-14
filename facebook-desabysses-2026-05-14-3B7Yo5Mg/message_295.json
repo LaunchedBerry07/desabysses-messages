@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Bianca Auclair"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Bianca Auclair",
+      "timestamp_ms": 1451527000340,
+      "content": "Je vient de finir de lire votre livre j'ai jamais aussi aimer un livre \"aimer\" est un grand mot parce que ces assez dure \u00c3\u00a0 lire car ces une exp\u00c3\u00a9rience tr\u00c3\u00a8s cruelle qui vous \u00c3\u00aates arriver mais je trouve sa tr\u00c3\u00a8s courageux de votre part d'en avoir enfin parler . Je suis votre premi\u00c3\u00a8re fanne,  je trouve que vous avez eu beaucoup de courage j'ai vraiiiment hate \u00c3\u00a0 votre prochain livre si yen a un autre un jour jespere avoir votre autographes un jours !!! Encore une fois votre livre es le meilleur que j'ai pu lire !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Bianca Auclair",
+  "is_still_participant": false,
+  "thread_path": "inbox/biancaauclair_1679999368909623",
+  "magic_words": [
+    
+  ]
+}

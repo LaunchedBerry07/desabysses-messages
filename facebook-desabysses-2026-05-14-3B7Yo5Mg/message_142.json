@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Chantal Obeid"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449981183221,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! Prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Chantal Obeid",
+      "timestamp_ms": 1447294881265,
+      "content": "Salut! J'ai commenc\u00c3\u00a9 \u00c3\u00a0 lire ton livre vers 2h, je l'ai lu en cours et je viens de le terminer \u00c3\u00a0 la maison. Une histoire qui est vraiment venue me cherch\u00c3\u00a9e. Je voulais te le dire en personne au salon du livre la semaine prochaine, mais merci beaucoup d'avoir \u00c3\u00a9crit ce livre. J'esp\u00c3\u00a8re que tu vas continuer \u00c3\u00a0 \u00c3\u00a9crire, que ce soit un fait v\u00c3\u00a9cu ou fictif, j'adore la mani\u00c3\u00a8re dont tu \u00c3\u00a9cris! Merci beaucoup, je pense fort a toi! (Je suis pas creepy je te jure lol)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Chantal Obeid",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/chantalobeid_10153790746159090",
+  "magic_words": [
+    
+  ]
+}

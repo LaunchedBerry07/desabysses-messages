@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Liette Desy"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1518235557544,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Liette Desy",
+      "timestamp_ms": 1518235557169,
+      "content": "Allo je viens de voir l\u00e2\u0080\u0099entrevue avec Denis L\u00c3\u00a9vesques et je me permets de t\u00e2\u0080\u0099envoyer un p\u00e2\u0080\u0099tit coucou :) ... Premi\u00c3\u00a8rement f\u00c3\u00a9licitations d\u00e2\u0080\u0099avoir r\u00c3\u00a9ussi \u00c3\u00a0 t\u00e2\u0080\u0099extirper de ce monde, tu est tres forte. Tu est sur la bonne voie continue. Je n\u00e2\u0080\u0099ai pas lu ton livre mais pour avoir eu des probl\u00c3\u00a8mes d\u00e2\u0080\u0099anxi\u00c3\u00a9t\u00c3\u00a9 moi m\u00c3\u00aame mais pas de la m\u00c3\u00aame source que toi, mais ca reste de l\u00e2\u0080\u0099anxi\u00c3\u00a9t\u00c3\u00a9 quand m\u00c3\u00aame :) je me demandais si tu avais pens\u00c3\u00a9 au yoga/m\u00c3\u00a9ditation pour moi ca \u00c3\u00a9t\u00c3\u00a9 vraiment magique. Tres b\u00c3\u00a9n\u00c3\u00a9fique pour l\u00e2\u0080\u0099\u00c3\u00a9quilibre autant physique que mental. Bonne chance \u00f0\u009f\u0098\u0089",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Liette Desy",
+  "is_still_participant": false,
+  "thread_path": "inbox/liettedesy_1579456228828867",
+  "magic_words": [
+    
+  ]
+}

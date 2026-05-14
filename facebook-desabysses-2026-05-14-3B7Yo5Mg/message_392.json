@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Julie Gaudreau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Julie Gaudreau",
+      "timestamp_ms": 1449432632617,
+      "content": "You can now message and call each other and see info like Active Status and when you've read messages.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449431878791,
+      "content": "Un gros merci, Julie!! C'est tr\u00c3\u00a8s gentil!!! Prenez bien soin de vous :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Julie Gaudreau",
+      "timestamp_ms": 1446516701923,
+      "content": "Je termine ton livre \u00c3\u00a0 l'instant, je l'ai achet\u00c3\u00a9 ce matin!! Courageuse et ent\u00c3\u00aat\u00c3\u00a9e \u00c3\u00a0 souhait ce qui t'as valu ta libert\u00c3\u00a9. Je te souhaite une douce vie pour l'avenir. Merci d'avoir partager ce dure r\u00c3\u00a9cit avec nous.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Julie Gaudreau",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/juliegaudreau_10156199689205594",
+  "magic_words": [
+    
+  ]
+}

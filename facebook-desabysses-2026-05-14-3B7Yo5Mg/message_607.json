@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1447133853979,
+      "content": "Bonjour Arielle, \n\nJe tenais \u00c3\u00a0 te dire que j'ai achet\u00c3\u00a9 ton livre ce soir et je viens tout juste de le terminer. Le traffic humain m'intrigue/m'inqui\u00c3\u00a8te et voil\u00c3\u00a0 pourquoi j'ai voulu lire ton histoire. Je t'\u00c3\u00a9cris simplement pour te dire \u00c3\u00a0 quel point je crois que tu es forte et c'est tr\u00c3\u00a8s admirable. J'ai \u00c3\u00a9t\u00c3\u00a9 suicidaire de 14 ans jusqu'\u00c3\u00a0 l'an pass\u00c3\u00a9e. Aujourd'hui j'ai 27 ans. J'ai aussi Le diagnostic TPL. Bref, j'ai v\u00c3\u00a9cu des moments atroces, mais rien de ce que tu as du combattre toi meme. D'une TPL \u00c3\u00a0 une autre, je te souhaite que du bonheur. La vie est laide, la soci\u00c3\u00a9t\u00c3\u00a9 encore plus, mais il fait se concentrer sur le blanc, pas le noir! Malheureusement, il existe plus de noir que de blanc, alors si on s'acharne que sur le noir, on finira jamais. Mais je suis certaine que ca, tu le sais d\u00c3\u00a9j\u00c3\u00a0! \n\nBref, bon courage pour le futur, tu es sur une tr\u00c3\u00a8s belle voie selon ce que tu as \u00c3\u00a9cris et je veux tout simplement te dire un petit mot d'encouragement car pourquoi pas? \nBeaucoup de gens sont horribles, mais nous on peux etre bons:) \n\nPrend soin de toi et wow, garde ta force!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_171878003158961",
+  "magic_words": [
+    
+  ]
+}

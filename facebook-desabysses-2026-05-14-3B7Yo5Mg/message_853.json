@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Julie Charbonneau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Julie Charbonneau",
+      "timestamp_ms": 1450191489727,
+      "content": "Bonjour ! Je voulais simplement te dire que je vient de terminer ton roman ce matin !!! Wow ton histoire es vraiment touchante  !! J'en es eu des frissons toute au long de l'histoire . merci beaucoup d'avoir partager avec nous et j'esp\u00c3\u00a8re de te lire \u00c3\u00a0 nouveau !!! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Julie Charbonneau",
+  "is_still_participant": false,
+  "thread_path": "inbox/juliecharbonneau_10156352985615596",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Mel Pimpare"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1559524834232,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Mel Pimpare",
+      "timestamp_ms": 1559524833424,
+      "content": "Bonjour, je viens tout juste de terminer ton livre je l\u00e2\u0080\u0099ai d\u00c3\u00a9vor\u00c3\u00a9 en une seule journ\u00c3\u00a9e. Je savais que tout cela existait, mais si pr\u00c3\u00a8s de chez nous... vraiment on y pense jamais. Je tiens \u00c3\u00a0 te f\u00c3\u00a9liciter pour ton \u00c3\u00a9cris et ton courage \u00c3\u00a0 le partager ton livre devrais \u00c3\u00aatre lu par plusieurs jeunes ado afin de les sensibiliser.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Mel Pimpare",
+  "is_still_participant": false,
+  "thread_path": "inbox/melpimpare_10157669762864467",
+  "magic_words": [
+    
+  ]
+}

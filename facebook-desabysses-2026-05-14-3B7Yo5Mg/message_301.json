@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Bobby Gagnon"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1542155440713,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Bobby Gagnon",
+      "timestamp_ms": 1542155440280,
+      "content": "Jai vu passer un article qui parle de toi ...je tenais a te dire tes une femme super jolie et tes une femme forte je desolet de se qui arriver :( jai la rage de voir comment lhumain peut etre cruel et sans pitier avec les autre ... Si ta envie de jaser gene toi pas jaimerais bien en connaitre davantagr sur toi bonne soirer a toi arielle \u00e2\u0098\u00ba",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Bobby Gagnon",
+  "is_still_participant": false,
+  "thread_path": "inbox/bobbygagnon_747275878959686",
+  "magic_words": [
+    
+  ]
+}

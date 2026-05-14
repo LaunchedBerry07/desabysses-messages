@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Fritz Desanges"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449031847381,
+      "content": "Je suis d\u00c3\u00a9sol\u00c3\u00a9 du laps de temps pour la r\u00c3\u00a9ponse, je croule sous les messages. \nJe vais tr\u00c3\u00a8s bien. Fatiguer avec tous ces \u00c3\u00a9v\u00c3\u00a9nements, entrevue, salon du livre, emploi, vie et tout. Merci de le demander! \nJe suis devenue une femme forte qui souhaite en aider d'autres! Avec mes hauts et mes bas comme n'importe qui! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fritz Desanges",
+      "timestamp_ms": 1446438031460,
+      "content": "Comment vous portez vous actuellement ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446437859323,
+      "content": "Merci beaucoup!! C'est tr\u00c3\u00a8s gentil! Je vous souhaite la pareille! Nous m\u00c3\u00a9ritons tous d'\u00c3\u00aatre heureux... :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fritz Desanges",
+      "timestamp_ms": 1446433628494,
+      "content": "Bonjour Arielle, je tenais \u00c3\u00a0 ce que tu saches que ton t\u00c3\u00a9moignage \u00c3\u00a0 l'\u00c3\u00a9mission d'Isabelle Mar\u00c3\u00a9chal m'a BEAUCOUP touch\u00c3\u00a9. Cela dit, je te f\u00c3\u00a9licite pour ton GRAND courage et te souhaite tout simplement d'\u00c3\u00aatre heureuse pour le restant de ta vie ma ch\u00c3\u00a8re. Sur ce prends soi de toi. \u00f3\u00be\u008d\u0087",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fritz Desanges",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/fritzdesanges_10156218075220175",
+  "magic_words": [
+    
+  ]
+}

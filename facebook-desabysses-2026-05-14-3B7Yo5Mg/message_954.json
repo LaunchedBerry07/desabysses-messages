@@ -1,0 +1,73 @@
+{
+  "participants": [
+    {
+      "name": "Magalie Momo Tremblay"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Magalie Momo Tremblay",
+      "timestamp_ms": 1772139210430,
+      "content": "Excusez-moi je travaillais",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Magalie Momo Tremblay",
+      "timestamp_ms": 1772139194843,
+      "content": "Ha ton livre,j'arrive vers la fin",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Magalie Momo Tremblay",
+      "timestamp_ms": 1772124590900,
+      "content": "Quoi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1772124530972,
+      "content": "\u00f0\u009f\u0099\u0082",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1772124527381,
+      "content": "Et puis, la suite, finalement?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1732586490409,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Magalie Momo Tremblay",
+      "timestamp_ms": 1732586489301,
+      "content": "J'aime ton livre, je suis rendu \u00c3\u00a0 la moiti\u00c3\u00a9 !! Je connais pas la suite, \u00c3\u00a0 suivre!!",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Arielle Desabysses"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Magalie Momo Tremblay",
+  "is_still_participant": false,
+  "thread_path": "inbox/magaliemomotremblay_8726249784120807",
+  "magic_words": [
+    
+  ]
+}

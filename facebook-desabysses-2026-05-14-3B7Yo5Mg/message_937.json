@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "L-k Giasson"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1461886295869,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "L-k Giasson",
+      "timestamp_ms": 1461886295145,
+      "content": "Je vienne de lire ton livre, vraiment Wow quel courage! Je te respecte vraiment, j'ai moi m\u00c3\u00aame 14 ans et en lisant ton livre je me mettais dans ta peau et vraiment j'ai aucune id\u00c3\u00a9e comment tu as fait pour survivre \u00c3\u00a0 tout cela. J'avais les larmes aux yeux car j'ai r\u00c3\u00a9alis\u00c3\u00a9 que ce genre de choses pouvaient arriver \u00c3\u00a0 n'importe qui. J'esp\u00c3\u00a8re que l'avenir qui te r\u00c3\u00a9serve va \u00c3\u00aatre beau et que tu vas \u00c3\u00aatre heureuse, tu le m\u00c3\u00a9rite beaucoup ! L\u00c3\u00a2che pas, abandonne pas et reste forte\u00f3\u00be\u008c\u00b5",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "L-k Giasson",
+  "is_still_participant": false,
+  "thread_path": "inbox/lkgiasson_453145134885040",
+  "magic_words": [
+    
+  ]
+}

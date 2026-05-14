@@ -1,0 +1,45 @@
+{
+  "participants": [
+    {
+      "name": "Cyndie Montplaisir"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Cyndie Montplaisir",
+      "timestamp_ms": 1557853381502,
+      "content": "Je vais vous envoyer un courriel \nMerci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1557853219923,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "reactions": [
+        {
+          "reaction": "\u00f0\u009f\u0098\u00ae",
+          "actor": "Cyndie Montplaisir"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Cyndie Montplaisir",
+      "timestamp_ms": 1557853219313,
+      "content": "Bonjour Madame Desabysses,\n\nJ\u00e2\u0080\u0099ai lu votre livre il y a d\u00c3\u00a9j\u00c3\u00a0 quelques ann\u00c3\u00a9es ... en faite\u00e2\u0080\u00a6 votre vie! Je vous trouve \u00c3\u00a9norm\u00c3\u00a9ment courageuse de vous d\u00c3\u00a9voiler ainsi! \nje me disais que vous seriez vraiment inspirante pour mes ados et m\u00c3\u00aame pouvoir en faire r\u00c3\u00a9aliser quelques uns (es)!\n\nJe vous explique!\nJ'ai \u00c3\u00a9t\u00c3\u00a9 engag\u00c3\u00a9 par un organisme communautaire sur un  projet \u00c3\u00a0 la grandeur de la MRC des Chenaux qui vise \u00c3\u00a0 regrouper nos ados. En gros, je dois concerter les jeunes des 10 municipalit\u00c3\u00a9s pour faire des activit\u00c3\u00a9s et inviter des conf\u00c3\u00a9renciers sur des sujets qu'ils choisissent. La manipulation, l\u00e2\u0080\u0099estime de soi, le viol, les figes, la rue et la consommation sont des sujets  ressortis.\n\nJ\u00e2\u0080\u0099aimerais savoir si vous seriez int\u00c3\u00a9ress\u00c3\u00a9 \u00c3\u00a0 venir faire une petite conf\u00c3\u00a9rence sur votre v\u00c3\u00a9cu? Les ados veulent des vrai histoires... et non des intervenants qui parle aux travers leur livres! ( comme ils disent) \n\nMerci  \nBonne journ\u00c3\u00a9e \u00c3\u00a0 vous",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Cyndie Montplaisir",
+  "is_still_participant": false,
+  "thread_path": "inbox/cyndiemontplaisir_10218514297745873",
+  "magic_words": [
+    
+  ]
+}

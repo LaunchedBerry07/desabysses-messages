@@ -1,0 +1,44 @@
+{
+  "participants": [
+    {
+      "name": "Maria Fortin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Maria Fortin",
+      "timestamp_ms": 1443742285210,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/553453238115351.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443742207914,
+      "content": "Merci de votre support! C'est grandement appr\u00c3\u00a9ci\u00c3\u00a9! J'esp\u00c3\u00a8re effectivement que je vais r\u00c3\u00a9ussir \u00c3\u00a0 sensibiliser et \u00c3\u00a0 conscientiser les gens!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Maria Fortin",
+      "timestamp_ms": 1443579178198,
+      "content": "Bonsoir Arielle, mon mari et moi, avons \u00c3\u00a9cout\u00c3\u00a9 ton entrevue avec Gino ce matin. Excellente discussion. Nous allons acheter ton livre. Bonne chance dans tes prochains projets et surtout, pour tes d\u00c3\u00a9marches sensibilisation aupr\u00c3\u00a8s des jeunes. Tu es une tr\u00c3\u00a8s belle personne....",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Maria Fortin",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/mariafortin_10153029052117046",
+  "magic_words": [
+    
+  ]
+}

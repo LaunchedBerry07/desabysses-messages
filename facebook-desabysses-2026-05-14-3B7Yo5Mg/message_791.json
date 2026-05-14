@@ -1,0 +1,74 @@
+{
+  "participants": [
+    {
+      "name": "Jade Lachance"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Jade Lachance",
+      "timestamp_ms": 1490218218497,
+      "content": "Est ce que ton film vas bient\u00c3\u00b4t sortir\u00f0\u009f\u0098\u00b1\u00f0\u009f\u0098\u00b1\u00f0\u009f\u0092\u00a6",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1490218160765,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jade Lachance",
+      "timestamp_ms": 1490218160279,
+      "content": "J'ai une petite question pour twa\u00f0\u009f\u0099\u0082",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jade Lachance",
+      "timestamp_ms": 1463520602508,
+      "content": "oui vrm jai lu plusieur livre mais le votre est mon preferer",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1463520090769,
+      "content": "L'avez-vous termin\u00c3\u00a9 depuis? Vous a-t-il plu? :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jade Lachance",
+      "timestamp_ms": 1460753256706,
+      "content": "ok",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1460753213453,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jade Lachance",
+      "timestamp_ms": 1460753212982,
+      "content": "hier jai acheter ton livre et jsuis quand meme rendu loin danston livre et meme moi jsuis triste de ce que il tes arriver",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jade Lachance",
+  "is_still_participant": false,
+  "thread_path": "inbox/jadelachance_794122024051893",
+  "magic_words": [
+    
+  ]
+}

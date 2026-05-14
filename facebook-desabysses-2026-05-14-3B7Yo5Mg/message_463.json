@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Daisy Cloutier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Daisy Cloutier",
+      "timestamp_ms": 1446942312822,
+      "content": "Bonsoir arielle, \nJ'ai lu ton livre en 5 heures, je suis fi\u00c3\u00a8re de toi et du fait que tu en parle, je crois que nous avons la meme age (moi 25) et je crois que tu as 26. Quand j'ai lu ton livre je me suis mise a ta place car a cette \u00c3\u00a9poque j'y avais pens\u00c3\u00a9 aussi de faire une fugue, et je ne l'avais pas fait car au saguenay tout le monde se connait... je m'\u00c3\u00a9tais dit qu'il allait me trouver tout de suite, finalement maintenant je suis rendu maman de 2 enfants et quand ils seront ados je leur ferai lire ton livre, non pas pour leur faire peur, mais pour leur apprendre que dans la vie ce n'est pas toujours facile... je te f\u00c3\u00a9licite.\n\nBonne soir\u00c3\u00a9e et je te souhaite de trouver l'amour avec un grand \"A\", tu le m\u00c3\u00a9rite :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Daisy Cloutier",
+  "is_still_participant": false,
+  "thread_path": "inbox/daisycloutier_10153327091502239",
+  "magic_words": [
+    
+  ]
+}

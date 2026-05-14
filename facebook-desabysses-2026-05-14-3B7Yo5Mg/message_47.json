@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": ""
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1461280804222,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "",
+      "timestamp_ms": 1461280803849,
+      "content": "Merci beaucoup pour ton livre 14 ans et port\u00c3\u00a9 disparue...  Je ne sais pas comment expliquer ce que je ressens \u00c3\u00a0 la fin de ta biographie... Mais,  c'est \u00c3\u00a9mouvant... Je me retouve dans certains passages de ton livre, mais jamais j'aurais \u00c3\u00a9t\u00c3\u00a9 capable de passer au travers de ce que tu as passer..",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "",
+  "is_still_participant": false,
+  "thread_path": "inbox/1356289864386491",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Jade Poirier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Jade Poirier",
+      "timestamp_ms": 1453601240744,
+      "content": "Salut Arielle,\nj'ai lu 14 ans et port\u00c3\u00a9e disparue aujourd'hui, en entier. Je ne suis pas une grande lectrice dans l'\u00c3\u00a2me, mais ton livre je l'ai \u00c2\u00abd\u00c3\u00a9vor\u00c3\u00a9\u00c2\u00bb! Vraiment, ton histoire est prenante et touchante. Soit fi\u00c3\u00a8re de ce chef-d'oeuvre que tu as \u00c3\u00a9crit, mais surtout de la personne que tu es! J'ai 17 ans et je me reconnait \u00c3\u00a9norm\u00c3\u00a9ment en toi! Je suis certaine que malgr\u00c3\u00a9 notre diff\u00c3\u00a9rence d'\u00c3\u00a2ge on se comprendrait\u00e2\u0098\u00ba\u00ef\u00b8\u008f Sensible, munit d'une grande empathie et tr\u00c3\u00a8s impulsive \u00c3\u00a9motionnellement, j'ai moi aussi fait une fugue il y a moins de 2 ans (beaucoup moins tragique, mais tout de m\u00c3\u00aame). Lire ton livre m'a fait r\u00c3\u00a9alis\u00c3\u00a9 beaucoup de choses. Merci pour ce partage, \nXxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jade Poirier",
+  "is_still_participant": false,
+  "thread_path": "inbox/jadepoirier_1067770383267703",
+  "magic_words": [
+    
+  ]
+}

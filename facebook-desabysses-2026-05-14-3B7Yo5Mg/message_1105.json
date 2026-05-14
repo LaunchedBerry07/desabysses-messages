@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Nicolas Boulais"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Nicolas Boulais",
+      "timestamp_ms": 1454817507232,
+      "content": "D\u00c3\u00a9sol\u00c3\u00a9 je viens de voir que je suis connecte sur le compte de mon CHUM!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nicolas Boulais",
+      "timestamp_ms": 1454817420389,
+      "content": "Salut. J'ai 35 ans de Magog. J'ai vu 2hommes en or hier et je suis encore sous le choc. Ton t\u00c3\u00a9moignage, ta force ... A pr\u00c3\u00a9occup\u00c3\u00a9 mes pens\u00c3\u00a9es depuis hier. Je ne sais pas pourquoi je t \u00c3\u00a9cris en fait. Je crois que c est la maman de deux petites fillettes de 3 ans et une de 4 mois   maintenant que je suis qui est en col\u00c3\u00a8re et d\u00c3\u00a9j\u00c3\u00a0 apeur\u00c3\u00a9 pour elles!  J aurais tant voulu que quelques un de bien te prennent dans ses bras a cette \u00c3\u00a9poque pour t aider. Bravo pour ton courrage et bonne chance pour la suite . tu as sans doute des gens biens autour de toi maintenant. Je l esp\u00c3\u00a8re. Embrasse la petite SN que je crois avoir reconnu. \r\nMarianne",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nicolas Boulais",
+  "is_still_participant": false,
+  "thread_path": "inbox/nicolasboulais_10154153527733268",
+  "magic_words": [
+    
+  ]
+}

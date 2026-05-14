@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Tania Tessier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Tania Tessier",
+      "timestamp_ms": 1451424701676,
+      "content": "Salut !!:) Ma m\u00c3\u00a8re m'a acheter votre roman pour no\u00c3\u00abl:) Je lui demander le livre parceque durant un cours d'\u00c3\u00a9tique et culture a l'\u00c3\u00a9cole, mon enseignant avait entendu parler de ton livre et nous lavait d'\u00c3\u00a9crit rapidement:) Je trouvais ton histoire impressionnante !! Et cela fait seulement 4 jours que j'ai recu votre livre et je suis rendu au chapitre 10 !! Je suis vraiment accrocher a votre histoire !!;)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Tania Tessier",
+  "is_still_participant": false,
+  "thread_path": "inbox/taniatessier_1537820033202153",
+  "magic_words": [
+    
+  ]
+}

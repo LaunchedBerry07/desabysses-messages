@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Brdr Alxndra"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Brdr Alxndra",
+      "timestamp_ms": 1517075981906,
+      "content": "vous \u00c3\u00aates une femme tr\u00c3\u00a8s inspirante pour les jeunes filles en gar\u00c3\u00a7ons qui pourraient se retrouver dans une situation semblable",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Brdr Alxndra",
+      "timestamp_ms": 1517075810933,
+      "content": "au grand jour*",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1517075786846,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Brdr Alxndra",
+      "timestamp_ms": 1517075786317,
+      "content": "Bonjour,\nje voulais seulement vous f\u00c3\u00a9liciter pour votre livre. Je l\u00e2\u0080\u0099ai lu dans le cadre d\u00e2\u0080\u0099un de mes cours \u00c3\u00a0 l\u00e2\u0080\u0099universit\u00c3\u00a9 et je trouve que \u00c3\u00a7a prend extr\u00c3\u00aamement beaucoup de courage pour se d\u00c3\u00a9voiler au grand chose comme vous l\u00e2\u0080\u0099avez fait. Votre histoire m\u00e2\u0080\u0099a vraiment touch\u00c3\u00a9e! Ce que je trouve le plus remarquable est que malgr\u00c3\u00a9 tout vous dites avoir foi en l\u00e2\u0080\u0099humanit\u00c3\u00a9 et je trouve \u00c3\u00a7a tr\u00c3\u00a8s inspirant ! Vous \u00c3\u00aates formidables !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Brdr Alxndra",
+  "is_still_participant": false,
+  "thread_path": "inbox/brdralxndra_1626738437380471",
+  "magic_words": [
+    
+  ]
+}

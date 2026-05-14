@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1453344955347,
+      "content": "Ah merci  bcp",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449115288607,
+      "content": "\u00c3\u0087a m'a fait plaisir! Je suis en p\u00c3\u00a9riode d'\u00c3\u00a9criture d'un autre livre, j'esp\u00c3\u00a8re que tu l'aimeras tout autant. Courage! Continu d'avancer! Surtout, ne te g\u00c3\u00aane pas de demander de l'aide autour de toi si tu en ressens le besoin!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1448316509681,
+      "content": "Salut  Arielle   Ses  Elizabeth   J'ai bcp aimer  en parler de mes probl\u00c3\u00a8mes  avec toi   Sa ma  aider  bcp    J'ai commencer \u00c3\u00a0 lire  ton livre   Et je l'adore  vraiment  bcp  sa ma fait de la peine  parce que  j'ai un peut v\u00c3\u00a9cu la m\u00c3\u00aame choses    J'aimerais    Avoir  un autres livre  de toi   Sa me fait  comprendre  a plien de choses xx de Elizabeth",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/facebookuser_148547812168692",
+  "magic_words": [
+    
+  ]
+}

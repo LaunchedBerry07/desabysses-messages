@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Anne-Marie Bouchard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1515436031825,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Anne-Marie Bouchard",
+      "timestamp_ms": 1515436031408,
+      "content": "Bonjour Arielle la guerri\u00c3\u00a8re, je suis une enseignante au secondaire et j'aborde avec les \u00c3\u00a9l\u00c3\u00a8ves le th\u00c3\u00a8me des gangs de rue. J'ai demand\u00c3\u00a9 aux \u00c3\u00a9l\u00c3\u00a8ves de lire ton livre. Si tu les voyais. Des gar\u00c3\u00a7ons et filles \u00c3\u00a2g\u00c3\u00a9s de 15-16 ne voulant pas arr\u00c3\u00aater de lire ton livre, des gar\u00c3\u00a7ons m'\u00c3\u00a9crivant durant le temps des F\u00c3\u00aates pour me dire qu'ils sont rendus a tel ou tel chapitre... Je me demandais si tu acceptais de faire des conf\u00c3\u00a9rences dans les \u00c3\u00a9coles. Les \u00c3\u00a9l\u00c3\u00a8ves aimeraient tellement te rencontrer, te poser des questions, te faire part de leur reconnaissance envers tout le courage d\u00c3\u00a9ploy\u00c3\u00a9 durant cette \u00c3\u00a9preuve, souligner ta force de vivre... Je reconnais que ton emploi du temps est probablement surcharg\u00c3\u00a9 mais j'appr\u00c3\u00a9cierais de tout coeur recevoir de tes nouvelles. \nBonne journ\u00c3\u00a9e!\nAnne-Marie Bouchard",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Anne-Marie Bouchard",
+  "is_still_participant": false,
+  "thread_path": "inbox/annemariebouchard_794896584045781",
+  "magic_words": [
+    
+  ]
+}

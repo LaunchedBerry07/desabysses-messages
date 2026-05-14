@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446507419776,
+      "content": "J'ai achet\u00c3\u00a9 et lu ton livre en une seule soir\u00c3\u00a9e. Je suis encore boulevers\u00c3\u00a9e, tu m'as marque. J'esp\u00c3\u00a8re de tout mon coeur que tout va mieux pour toi. Malgr\u00c3\u00a9 les commentaires haineux, ne regrette jamais avoir \u00c3\u00a9crit ton histoire, car c'est un \u00c3\u00a9norme pas en avant et encouragera d'autres \u00c3\u00a0 mettre des mots sur ce qu'elles ont v\u00c3\u00a9cus. J'aimerais bien faire un don ou du b\u00c3\u00a9n\u00c3\u00a9volat. Quels seraient les fondations/organismes qui n\u00c3\u00a9cessiteraient de l'aide? Merci :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_786770691468202",
+  "magic_words": [
+    
+  ]
+}

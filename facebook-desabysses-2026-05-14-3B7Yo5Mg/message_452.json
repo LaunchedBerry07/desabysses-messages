@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Marie-claude Corbett"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1508583847686,
+      "content": "Bonjour Marie-Claude ! Pouvez-vous, s'il vous pla\u00c3\u00aet, m'envoyer un courriel \u00c3\u00a0 l'adresse indiqu\u00c3\u00a9e dans le message pr\u00c3\u00a9c\u00c3\u00a9dent ? Je vais vous envoyer toutes les informations ainsi que les liens URL vers des entrevues. Gros merci!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1507762421322,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-claude Corbett",
+      "timestamp_ms": 1507762420424,
+      "content": "Bonsoir \nje sais que vous faites des conf\u00c3\u00a9rences, j\u00e2\u0080\u0099aimerais connaitre vos tarifs ainsi que les etapes a suivre si je veux avoir cette conf\u00c3\u00a9rence a mon \u00c3\u00a9cole.\nJe suis \u00c3\u00a9ducatrice sp\u00c3\u00a9cialis\u00c3\u00a9e au secondaire dans des classes d\u00e2\u0080\u0099adaptation scolaire et je crois que \u00c3\u00a7a pourrait aider des \u00c3\u00a9l\u00c3\u00a8ves.\nPar contre, je ferais profiter toute l\u00e2\u0080\u0099\u00c3\u00a9cole de votre conf\u00c3\u00a9rence.\nMerci \nBonne soir\u00c3\u00a9e",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455072919167,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-claude Corbett",
+      "timestamp_ms": 1455072918543,
+      "content": "bonjour Arielle\nj'ai entendu parler du t\u00c3\u00a9moignage que tu as fait a l'\u00c3\u00a9mission denis l\u00c3\u00a8vesque, j'aimerais savoir si tu peux me donner le lien pour avoir le vid\u00c3\u00a9o.\nje suis \u00c3\u00a9ducatrice sp\u00c3\u00a9cialis\u00c3\u00a9e  au secondaire et je veux sensibiliser les \u00c3\u00a9l\u00c3\u00a8ves. \nPeux tu m'aider??",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-claude Corbett",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/marieclaudecorbett_10153875456670782",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Steve Champagne"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Steve Champagne",
+      "timestamp_ms": 1533774597180,
+      "content": "Ayant une fille de 10 ans je m'ouvre \u00c3\u00a0 tout ce qui est beau mais aussi ce qui est moins beau dans ce monde.  Je tiens \u00c3\u00a0 vous dire que je suis d\u00c3\u00a9sol\u00c3\u00a9 et triste que vous ayez du passer par ces attrocit\u00c3\u00a9s.  Mais aussi que je me sens privil\u00c3\u00a9gi\u00c3\u00a9 que vous ayez partagez le tout et que je puisse m\u00c3\u00aame vous \u00c3\u00a9crire en ce moment.  J'ai envie de vous dire, quoi qu'il arrive, les hauts, les bas, fonc\u00c3\u00a9, continu\u00c3\u00a9 et je vous fait un gros calin rempli d'\u00c3\u00a9nergie, de compassion et d'amour pour la personne que vous \u00c3\u00aates.  Je me reconnait en vous lorsque  vous vous d\u00c3\u00a9crivez et pour ses raisons tellement pas comparable mais adjacentes. Merci encore pour vous \u00c3\u00aatre ouverte ainsi via votre livre. \u00e2\u0099\u00a1\u00e2\u0099\u00a1\u00e2\u0099\u00a1",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1533774305647,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Steve Champagne",
+      "timestamp_ms": 1533774305374,
+      "content": "Bonsoir, je suis Steve. Je viens de termin\u00c3\u00a9 la lecture de votre livre.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Steve Champagne",
+  "is_still_participant": false,
+  "thread_path": "inbox/stevechampagne_1157206774435140",
+  "magic_words": [
+    
+  ]
+}

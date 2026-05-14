@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Karine Gonthier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Karine Gonthier",
+      "timestamp_ms": 1462655794092,
+      "content": "Moi-m\u00c3\u00aame fugu\u00c3\u00a9e. Ton histoire ma vou pipe toucher et j'esp\u00c3\u00a8re qu'il y aura un film l\u00c3\u00a0 dessus. C'est important que les ados comprenne que fugu\u00c3\u00a9 n'est pas une solution.\nJ'esp\u00c3\u00a8re que ta vie va bien et que tu as trouv\u00c3\u00a9 l'amour. Tu m\u00c3\u00a9rites d'\u00c3\u00aatre heureuse!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1462655695490,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Karine Gonthier",
+      "timestamp_ms": 1462655695165,
+      "content": "Arielle! Je viens de terminer ton livre \u00c3\u00a0 l'instant. Le livre que j'ai lu le plus vite \u00c3\u00a0 vie!  Et mon premier fait v\u00c3\u00a9cu. Difficile pas bout je suis maman de 3 enfa a dont 2 filles et j'ai voulu moi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Karine Gonthier",
+  "is_still_participant": false,
+  "thread_path": "inbox/karinegonthier_10154140189127594",
+  "magic_words": [
+    
+  ]
+}

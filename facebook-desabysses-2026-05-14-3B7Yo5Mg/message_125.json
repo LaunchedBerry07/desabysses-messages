@@ -1,0 +1,74 @@
+{
+  "participants": [
+    {
+      "name": "Adeline Guy"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Adeline Guy",
+      "timestamp_ms": 1460485345285,
+      "content": "Oui en France.  Pardon j'ai oublier de preciser",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1460480375627,
+      "content": "En France donc?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Adeline Guy",
+      "timestamp_ms": 1460480333847,
+      "content": "Merci ;) mulhouse en alsace",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1460480295580,
+      "content": "Vous \u00c3\u00aates de quelle r\u00c3\u00a9gion?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1460480280721,
+      "content": "(Joli nom!)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1460480271491,
+      "content": "Bonjour Adeline!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1460472841466,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Adeline Guy",
+      "timestamp_ms": 1460472840584,
+      "content": "Bonjours je cherche d\u00c3\u00a9sesp\u00c3\u00a9r\u00c3\u00a9ment votre livre 14 ans et port\u00c3\u00a9e disparu mais je ne le trouve uniquement en format num\u00c3\u00a9rique.  Existe t il en version papier ? Si ou ou puis-je le trouver ? Merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Adeline Guy",
+  "is_still_participant": false,
+  "thread_path": "inbox/adelineguy_472362526307737",
+  "magic_words": [
+    
+  ]
+}

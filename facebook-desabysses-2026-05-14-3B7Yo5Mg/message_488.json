@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Mathieu Robert"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Mathieu Robert",
+      "timestamp_ms": 1444196524847,
+      "content": "Y'a pas d'quoi ! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444179457420,
+      "content": "Merci beaucoup! C'est gentil! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Mathieu Robert",
+      "timestamp_ms": 1443483787843,
+      "content": "Je viens de t'\u00c3\u00a9couter \u00c3\u00a0 Denis Levesque Je te souhaite bon succ\u00c3\u00a8s dans ta carri\u00c3\u00a8re !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Mathieu Robert",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/mathieurobert_10156181601095234",
+  "magic_words": [
+    
+  ]
+}

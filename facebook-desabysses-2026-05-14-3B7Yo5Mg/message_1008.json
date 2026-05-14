@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Marilyn Trimarchi"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Marilyn Trimarchi",
+      "timestamp_ms": 1542523307674,
+      "content": "Je tai envoyer un courriel svp r\u00c3\u00a9pond moi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1542521185364,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marilyn Trimarchi",
+      "timestamp_ms": 1542521184778,
+      "content": "Salut Arielle ! J\u00e2\u0080\u0099aurais une question importante pour toi si jamais tu pourrais r\u00c3\u00a9pondre a mes questions j\u00e2\u0080\u0099apprecierai beaucoup ! Merci beaucoup en esperant avoir une r\u00c3\u00a9ponse de ta part xoxo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marilyn Trimarchi",
+  "is_still_participant": false,
+  "thread_path": "inbox/marilyntrimarchi_1886474401472070",
+  "magic_words": [
+    
+  ]
+}

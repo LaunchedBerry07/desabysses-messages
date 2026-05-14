@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Martine Rozon"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1464985661908,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Martine Rozon",
+      "timestamp_ms": 1464985661256,
+      "content": "Bonjour Mme Desabysses,\n\nPremi\u00c3\u00a8rement, je tenais \u00c3\u00a0 vous dire que j'ai lu votre livre plusieurs fois et \u00c3\u00a0 chaque lecture, \u00c3\u00a7a vient me chercher encore plus! C'est ce qui m'a pouss\u00c3\u00a9 \u00c3\u00a0 faire mon travail de fin de DEC sur le trafic humain.\n\nCe qui m'emm\u00c3\u00a8ne \u00c3\u00a0 mon deuxieme point. Vous \u00c3\u00aates toujours si bien inform\u00c3\u00a9e quand on vous voit en entrevue, avec les statistiques du jour. Je me demandais o\u00c3\u00b9 vous preniez ces informations, car j'aimerais les inclure dans ma recherche. J'ai d\u00c3\u00a9j\u00c3\u00a0 une dizaine de documentaires et de journaux de faits v\u00c3\u00a9cus, mais ils datent.\n\nPour finir, c'est vraiment bien ce que vous faites! La pr\u00c3\u00a9vention et le fait d'expliquer aux jeunes toutes les ressources qui se trouvent \u00c3\u00a0 Montr\u00c3\u00a9al pour eux c'est vraiment un beau geste. Merci!\nMartine",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Martine Rozon",
+  "is_still_participant": false,
+  "thread_path": "inbox/martinerozon_1002998713111267",
+  "magic_words": [
+    
+  ]
+}

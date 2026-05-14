@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Cathy Belleville"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Cathy Belleville",
+      "timestamp_ms": 1453432306911,
+      "content": "Bonsoir Arielle, je t'ai rencontr\u00c3\u00a9 au salon du livre et je t'avais dit que je n'avais pas fini de lire ton livre puisque je souffre de dislecty et je ne lis pas vite quand j'ai le temps de lire. Je l'ai fini et je ne peux comprendre ta souffrance et je n'aurais s\u00c3\u00bbrement pas surv\u00c3\u00a9cu \u00c3\u00a0 ces \u00c3\u00a9v\u00c3\u00a9nements. Tu a s toute mon admiration et ma compassion. Continue ta gu\u00c3\u00a9rison et je te souhaite un futur rayonnant de bonheur.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Cathy Belleville",
+  "is_still_participant": false,
+  "thread_path": "inbox/cathybelleville_10153975703946209",
+  "magic_words": [
+    
+  ]
+}

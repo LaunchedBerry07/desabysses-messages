@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Sandra Pomerleau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456094343690,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sandra Pomerleau",
+      "timestamp_ms": 1456094343334,
+      "content": "Ton histoire me touche tellement... Je te souhaite que le soleil brille pour toi maintenant ma belle ... Tu sais, jaimerais tellement pouvoir t'aider m\u00c3\u00aame si je te connais pas , je suis \u00c3\u00a9mue de tout ce qui t'es arriv\u00c3\u00a9e... Moi jai v\u00c3\u00a9cu dans l'abondance, dans lamour & aujourdhui je me suis donn\u00c3\u00a9e comme mission d'aider les gens peu importe leur histoire.. Je fais un ptit geste simple chaque jour a bcp de gens, cest un devoir .. Alors prends soin de toi ma ch\u00c3\u00a8re .. Tu es inspirante xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sandra Pomerleau",
+  "is_still_participant": false,
+  "thread_path": "inbox/sandrapomerleau_10153937638156197",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Ray NameOnacloud"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Ray NameOnacloud",
+      "timestamp_ms": 1446718109865,
+      "content": "Cordialement",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ray NameOnacloud",
+      "timestamp_ms": 1446718105629,
+      "content": "Bonjour , j'ai lu un article sur vous dans le journal de Montr\u00c3\u00a9al, et j'ai \u00c3\u00a9t\u00c3\u00a9 s\u00c3\u00a9duit par vos dreads , j'aimerais vraiment faire votre connaissance , et si possible vous rencontrer",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ray NameOnacloud",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/raynameonacloud_10201135851394446",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "SSylvie MMiron"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "SSylvie MMiron",
+      "timestamp_ms": 1453765857477,
+      "content": "https://www.facebook.com/radiocanada.info/posts/1123383431039996\n\nSalut Arielle,\nJ'ai lu ton livre, que j'ai ador\u00c3\u00a9. \nJe t'envoie un lien ( j'esp\u00c3\u00a8re que cela fonctionne) mais cela m'a fait penser \u00c3\u00a0 toi.\nJe sais que tu te bas contre toute cette injustice.\nBravo pour ton travail.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "SSylvie MMiron",
+  "is_still_participant": false,
+  "thread_path": "inbox/ssylviemmiron_10154636790412699",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Am\u00c3\u00a9lie Bouffard"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444175001400,
+      "content": "Merci beaucoup de votre soutien!! C'est tr\u00c3\u00a8s gentil!!! Je vous souhaite la pareille! Tout le monde m\u00c3\u00a9rite le bonheur :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Am\u00c3\u00a9lie Bouffard",
+      "timestamp_ms": 1443532519069,
+      "content": "Wow, j'ai \u00c3\u00a9couter ton entrevue ce matin \u00c3\u00a0 salut bonjour et je voulais simplement te dire que tu es tr\u00c3\u00a8s bonne de raconter ton histoire comme tu le fais, je vais aller acheter ton livre et je te souhaite beaucoup de bonheur dans ta vie malgr\u00c3\u00a9 tout ce que tu as pu vivre. Bonne chance pour l'avenir",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Am\u00c3\u00a9lie Bouffard",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/ameliebouffard_10153667728847300",
+  "magic_words": [
+    
+  ]
+}

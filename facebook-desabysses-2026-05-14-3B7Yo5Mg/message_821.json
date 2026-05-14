@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jihane Ch"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1457191517222,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jihane Ch",
+      "timestamp_ms": 1457191516226,
+      "content": "Bonjour Arielle, simplement te dire que lorsque jai entendu parler de ton livre : jai couru \u00c3\u00a0 toute vitesse me l'acheter! Actuellement \u00c3\u00a9tudiante en criminologie, cest un sujet qui me touche beaucoup tout comme ton livre. J'ai pleur\u00c3\u00a9 et \u00c3\u00a0 certains moments, jai du faire des pauses... Je t\u00c3\u00a9crie simplement pour te dire merci davoir partager ton histoire. Tu as contribu\u00c3\u00a9 \u00c3\u00a0 une prise de conscience d'une triste r\u00c3\u00a9alit\u00c3\u00a9 et qui sans aucun doute doit toucher plusieurs filles. Bon courage <3",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jihane Ch",
+  "is_still_participant": false,
+  "thread_path": "inbox/jihanech_10208752636192173",
+  "magic_words": [
+    
+  ]
+}

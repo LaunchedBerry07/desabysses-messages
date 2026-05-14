@@ -1,0 +1,44 @@
+{
+  "participants": [
+    {
+      "name": "Kristina Titina Addison"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Kristina Titina Addison",
+      "timestamp_ms": 1534263084766,
+      "content": "J'adore vraiment trop ce livre!\u00f0\u009f\u0098\u008d",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1534263071098,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kristina Titina Addison",
+      "timestamp_ms": 1534263070723,
+      "photos": [
+        {
+          "uri": "this_profile's_activity_across_facebook/messages/inbox/kristinatitinaaddison_324074284804300/photos/1774909379263240.jpg",
+          "creation_timestamp": 1534263069
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kristina Titina Addison",
+  "is_still_participant": false,
+  "thread_path": "inbox/kristinatitinaaddison_324074284804300",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444173612551,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/126362044215259.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1443802079046,
+      "content": "daccord merci de l'information :) et \u00c3\u00a7ca me fait plaisir",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443741929410,
+      "content": "Je viens de voir sur la page Facebook de Denis L\u00c3\u00a9vesque que l'\u00c3\u00a9mission sera peut-\u00c3\u00aatre rediffus\u00c3\u00a9e en fin de semaine! Aime leur page et tu pourras savoir! \n\nEt merci beaucoup pour tes beaux mots! C'est grandement appr\u00c3\u00a9ci\u00c3\u00a9!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1443656800443,
+      "content": "D'accord parfait merci c'est gentil. Puis je trouve que tu es une femme vraiment forte ! Tu n'as pas l\u00c3\u00a2cher prise malgr\u00c3\u00a9 cette malheureuse \u00c3\u00a9v\u00c3\u00a9nement de ta vie ! Bravo! Et tu es tr\u00c3\u00a8s forte de partager cela \u00c3\u00a0 la t\u00c3\u00a9l\u00c3\u00a9vision et en lecture ! Bravo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443655370403,
+      "content": "Denis L\u00c3\u00a9vesque? Non, malhereusement, je ne crois pas... Mais, je vous sugg\u00c3\u00a8re de leur envoyer un message via Facebook ou par courriel pour leur demander de rendre la vid\u00c3\u00a9o disponible sur leur site Web!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1443652292328,
+      "content": "Bonjour, jai ador\u00c3\u00a9 ton entrevue le 28 Septembre en soir\u00c3\u00a9e. je voudrais savoir si il va avoir une reprise car j'aimerais beaucoup le faire \u00c3\u00a9couter \u00c3\u00a0 ma m\u00c3\u00a8re",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/facebookuser_897619450273899",
+  "magic_words": [
+    
+  ]
+}

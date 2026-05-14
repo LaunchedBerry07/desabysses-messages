@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Dina Gonthier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456887362970,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dina Gonthier",
+      "timestamp_ms": 1456887362171,
+      "content": "allo arielle\u00e2\u0098\u00ba\u00ef\u00b8\u008f j'ai r\u00c3\u00a9cemment lu ton livre d'une seule \"shot\" et tu m'inspires vraiment, je tenais vraiment \u00c3\u00a0 te le partager parce que tu es une h\u00c3\u00a9ro\u00c3\u00afne selon moi, survivre \u00c3\u00a0 tout \u00c3\u00a7a, mais surtout r\u00c3\u00a9ussir \u00c3\u00a0 surmonter tous les \u00c3\u00a9preuves sans mourir si l'on veut c'est exceptionnel! tu as \u00c3\u00a9galement une mani\u00c3\u00a8re d'\u00c3\u00a9crire formidable et tu as un talent fou! j'ai ador\u00c3\u00a9 ton livre et je visionnerais certainement la webs\u00c3\u00a9rie si elle serait disponible! tu m'inspire vraiment&continue absolument ce que tu fais xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dina Gonthier",
+  "is_still_participant": false,
+  "thread_path": "inbox/dinagonthier_1278442555515769",
+  "magic_words": [
+    
+  ]
+}

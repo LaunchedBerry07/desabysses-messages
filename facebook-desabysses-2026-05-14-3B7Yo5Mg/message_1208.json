@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Sonia Dumont"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1481004931553,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sonia Dumont",
+      "timestamp_ms": 1481004930887,
+      "content": "Bonsoir il est tard mais je viens de terminer votre livre.... je suis une maman de 4 magnifiques enfants 3 filles et un gar\u00c3\u00a7on de 22 ans \u00c3\u00a0 10 ans  je suis troubl\u00c3\u00a9e par tout ce que vous avez v\u00c3\u00a9cu. Je voulais vous f\u00c3\u00a9licitez pour votre livre et vous souhaitez tout le bonheur et l amour, la douceur et la paix dont vous m\u00c3\u00a9ritez... C est troublant de voir ce que l \u00c3\u00aatre humain peut faire.  C \u00c3\u00a9tait pas grand chose je devais vous \u00c3\u00a9crire un petit mot je suis un peu d\u00c3\u00a9cousu ds mon commentaire \u00f0\u009f\u0098\u008a xxx Bonne vie \u00c3\u00a0 vous",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sonia Dumont",
+  "is_still_participant": false,
+  "thread_path": "inbox/soniadumont_10154111000181623",
+  "magic_words": [
+    
+  ]
+}

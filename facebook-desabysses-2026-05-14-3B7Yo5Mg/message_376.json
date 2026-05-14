@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Joel Latendresse"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1443741733310,
+      "content": "Je crois que, tout ce qu'on peut faire en tant que citoyens, c'est d'\u00c3\u00aatre sensibilis\u00c3\u00a9s et conscientis\u00c3\u00a9s et essayer de faire en sorte que les autres le soient aussi. Merci beaucoup pour votre soutien!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Joel Latendresse",
+      "timestamp_ms": 1443706134218,
+      "content": "Salut Arielle, j'ai vu ton passage \u00c3\u00a0 Denis L\u00c3\u00a9vesque l'autre jour. Je voulais t'\u00c3\u00a9crire mais je ne trouvais pas les mots.\nBravo pour ton courage d'en parler et de t'en avoir sorti. C'est vraiment immonde que l'homme puisse faire des choses telles \u00f3\u00be\u00b0\u00ae et de savoir que pendant qu'on fait notre vie sans trop se poser de questions ce genre de chose continue .. C'est degueulasse. Ton histoire m'a touch\u00c3\u00a9. Que pouvons-nous faire pour emp\u00c3\u00aacher que ce genre de chose arrive? Ta pr\u00c3\u00a9vention doit \u00c3\u00aatre fait \u00c3\u00a0 grande \u00c3\u00a9chelle. Merci de ton t\u00c3\u00a9moignage et de t'ouvrir aux gens. Bonne continuit\u00c3\u00a9 et bonne fin de journ\u00c3\u00a9e :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Joel Latendresse",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/joellatendresse_10153321458189332",
+  "magic_words": [
+    
+  ]
+}

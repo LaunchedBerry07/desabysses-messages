@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Go Ann"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Go Ann",
+      "timestamp_ms": 1454617083229,
+      "content": "Auriez vous une place, endroit, personne ou organisme \u00c3\u00a0 me sugg\u00c3\u00a9rer \u00c3\u00a0 cet effet ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Go Ann",
+      "timestamp_ms": 1454555181522,
+      "content": "J'aimerais participer \u00c3\u00a0 la contribution ou l'exposition de une d\u00c3\u00a9j\u00c3\u00a0 existante.. bien que je ne verrai aucun inconv\u00c3\u00a9nient en a partir une mais par l'entre mise d'un groupe comme je n'en ai jamais fait mais que la cause ma touche beaucoup d'autant plus que j'\u00c3\u00a9tudie dans le domaine comme je vous ai dis..",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1454551796983,
+      "content": "Bonsoir! Je ne suis pas totalement certaine de bien comprendre... Vous souhaitez d\u00c3\u00a9buter une campagne de sensibilisation ou contribuer \u00c3\u00a0 une d\u00c3\u00a9j\u00c3\u00a0 existante?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Go Ann",
+      "timestamp_ms": 1454549102184,
+      "content": "... :s",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Go Ann",
+      "timestamp_ms": 1454482618561,
+      "content": "Bonjour Madame Desabysses, en fait je suis une \u00c3\u00a9tudiante en 3e ann\u00c3\u00a9e en criminologie \u00c3\u00a0 l'universit\u00c3\u00a9 d'Ottawa et j'aimerais beaucoup participer \u00c3\u00a0 une campagne de sensibilisation sur l'exploitation sexuelle et la prostitution qui touche les jeunes filles (et ce de plus en plus jeunes) d'autant plus que les m\u00c3\u00a9dias en parle de plus en plus. Je ne sais pas si vous pourriez m'aider \u00c3\u00a0 ce sujet ? \u00c3\u0089videmment, j'ai fais mes recherches mais rien de concluant et je me suis dit que vous \u00c3\u00a9tiez probablement une bonne ressource \u00c3\u00a9tant donn\u00c3\u00a9 votre histoire. Merci beaucoup et au plaisir ... si  jamais vous pr\u00c3\u00a9f\u00c3\u00a9rer me contacter par courriel le voici : agaut030@uottawa.ca",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Go Ann",
+  "is_still_participant": false,
+  "thread_path": "inbox/goann_10205069529732454",
+  "magic_words": [
+    
+  ]
+}

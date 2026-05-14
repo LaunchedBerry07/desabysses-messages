@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jo-Ann Breton"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1607175646276,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jo-Ann Breton",
+      "timestamp_ms": 1607175645932,
+      "content": "Bravo, je viens de finir ton livre, tu avais une mission sur cette terre, de mettre en garde les parents que leurs ados ont besoin de tellement d'amour, merci pour le belles r\u00c3\u00a9f\u00c3\u00a9rences pour chercher de l'aide, je te fais un gros c\u00c3\u00a2lins et merci pour ce beau t\u00c3\u00a9moignage, \u00c3\u00a7a peut aider beaucoup de monde, une grand-maman de 3 ados, prends bien soin de toi \u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jo-Ann Breton",
+  "is_still_participant": false,
+  "thread_path": "inbox/joannbreton_4625025947568293",
+  "magic_words": [
+    
+  ]
+}

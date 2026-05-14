@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Edith CkFrancine"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1516974743834,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Edith CkFrancine",
+      "timestamp_ms": 1516974743198,
+      "content": "Bonjour Arielle,\n Je m'appelle Francine Seka et je suis \u00c3\u00a9tudiante en fin de formation (\u00c3\u00a9ducation sp\u00c3\u00a9cialis\u00c3\u00a9e) au coll\u00c3\u00a8ge lasalle. avec mon \u00c3\u00a9quipe de travail, nous avons un projet a remettre en fin de session et notre projet porte sur la prostitution juv\u00c3\u00a9nile. nous avons fait part de notre projet a notre enseignante Odette Yelle et elle nous a conseiller de vous contacter. \nNotre projet consiste a monter une pi\u00c3\u00a8ce de th\u00c3\u00a9\u00c3\u00a2tre pour la sensibilisation des jeunes sur les gangs de rue et la prostitution juv\u00c3\u00a9nile.\nNous aimerions \u00c3\u00a9changer avec vous sur le sujet afin de forger notre projet.\nAu plaisir .",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Edith CkFrancine",
+  "is_still_participant": false,
+  "thread_path": "inbox/edithckfrancine_10211415019596426",
+  "magic_words": [
+    
+  ]
+}

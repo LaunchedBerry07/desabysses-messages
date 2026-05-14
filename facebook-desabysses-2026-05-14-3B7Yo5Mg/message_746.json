@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Goyko Lafleur"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1518329751026,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Goyko Lafleur",
+      "timestamp_ms": 1518329750614,
+      "content": "Je vous trouve tres courage use et continue la denonciation des mauvaises personnes. ..malheureusement c a dure depuis pres de 30 ans au quebec mais on a pas Le droit den parler sans se faire traitor de raciste. Bcp de pimps Sont noir ..la culture hip hop leur sert de propagande. Cest facile pour eux de recruiter les filles. les fille Sont en amour avec les noir a cause que cest la musique quil ecoute nt etc ...bonne chance ...je vous  offre tout mon support bonne continuation",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Goyko Lafleur",
+  "is_still_participant": false,
+  "thread_path": "inbox/goykolafleur_1970178719889398",
+  "magic_words": [
+    
+  ]
+}

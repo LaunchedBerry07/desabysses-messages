@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "J\u00c3\u00a9r\u00c3\u00a9mie St-Jean Samuelson"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "J\u00c3\u00a9r\u00c3\u00a9mie St-Jean Samuelson",
+      "timestamp_ms": 1446546902892,
+      "content": "Et Pardon pour les erreurs de grammaire, sir Android, ce n'est pas \u00c3\u00a9vident :/",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "J\u00c3\u00a9r\u00c3\u00a9mie St-Jean Samuelson",
+      "timestamp_ms": 1446546799223,
+      "content": "Bonjour/bonsoir cher Arielle, \n\nJe me demandais si j'avais le droit de vous contacter en fait. Serait - ce possible de vous poser une s\u00c3\u00a9rie de questions quand vous auriez le temps? Je n'ai pas magasine, blog ou journal. Ce n'est que pour aggrandir ma connaissance personel. J'esp\u00c3\u00a8re que votre r\u00c3\u00a9ponse sera positive! En passant, je vous trouve tr\u00c3\u00a8s forte! Mon conseil, serait de ne pas trop prendre au s\u00c3\u00a9rieux tous ce qui ce dit sur les resaux sociaux :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "J\u00c3\u00a9r\u00c3\u00a9mie St-Jean Samuelson",
+  "is_still_participant": false,
+  "thread_path": "inbox/jeremiestjeansamuelson_10153604266785470",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Amelie Pilon"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1491826788341,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amelie Pilon",
+      "timestamp_ms": 1491826787805,
+      "content": "bonjour je voulais juste te dire que ton livre ma rappeler la chance que j ai eu d avoir \u00c3\u00a9t\u00c3\u00a9 bien dans ma famille. Quelque fois a notre adolescence on trouve que nos parents ne connaissent rien de nous et nous non plus on se connait pas. Ton livre ma fait du bien alors merci de nous avoir ouvert ton jardin secret je suis certaine que tu en as aider beaucoup :) .  Am\u00c3\u00a9lie une de tes lectrices !!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Amelie Pilon",
+  "is_still_participant": false,
+  "thread_path": "inbox/ameliepilon_412911312406409",
+  "magic_words": [
+    
+  ]
+}

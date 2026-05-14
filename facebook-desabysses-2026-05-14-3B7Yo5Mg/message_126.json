@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Catherine Desbiens"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Catherine Desbiens",
+      "timestamp_ms": 1446465368459,
+      "content": "Bonjour Arielle, je n'ai pas encore de nouvelle de Julie Lamoureux pour notre entrevue de ce matin. Nous aimerions faire une entrevue d'une heure avec toi \u00c3\u00a0 9h30 ce matin dans les studios du 98,5 \u00c3\u00a0 Montr\u00c3\u00a9al. Est-ce que c'est possible ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Catherine Desbiens",
+      "timestamp_ms": 1446409980598,
+      "content": "Merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446409937250,
+      "content": "C'est possible! Vous devez, par contre, passer par mes relationnistes. Envoyez une demande via courriel au : julie@communicationsjulielamoureux.com. Merci beaucoup!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Catherine Desbiens",
+      "timestamp_ms": 1446406283758,
+      "content": "Bonjour Arielle, je suis recherchiste pour le Fm93 \u00c3\u00a0 qu\u00c3\u00a9bec. Nous aimerions savoir si c'\u00c3\u00a9tait possible de faire une entrevue avec toi demain concernant ton livre ? Crois-tu que se serait possible.\n\nJ'attends de tes nouvelles \nMerci :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Catherine Desbiens",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/catherinedesbiens_10153192360425924",
+  "magic_words": [
+    
+  ]
+}

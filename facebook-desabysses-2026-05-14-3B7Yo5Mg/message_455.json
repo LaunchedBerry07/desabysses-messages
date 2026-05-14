@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Cri Vinc"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1569370427070,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Cri Vinc",
+      "timestamp_ms": 1569370426672,
+      "content": "J'ai vraiment appr\u00c3\u00a9ci\u00c3\u00a9 ton autobiographie\nVraiment bien \u00c3\u00a9crit... j'ai d\u00c3\u00a9vor\u00c3\u00a9 ton histoire\nF\u00c3\u00a9licitation pour ton livre",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Cri Vinc",
+  "is_still_participant": false,
+  "thread_path": "inbox/crivinc_2433830746653048",
+  "magic_words": [
+    
+  ]
+}

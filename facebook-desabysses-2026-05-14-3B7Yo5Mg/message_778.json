@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Isabelle Turgeon"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Isabelle Turgeon",
+      "timestamp_ms": 1450882241128,
+      "content": "bonjour Arielle, Je viens de terminer ton livre...que j'ai lu en moins de 24 heures. Je voulais juste te dire que j'ai ador\u00c3\u00a9. Tu as vraiment une tr\u00c3\u00a8s belle plume! :D Continue! ne lache pas!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Isabelle Turgeon",
+  "is_still_participant": false,
+  "thread_path": "inbox/isabelleturgeon_10153475606252880",
+  "magic_words": [
+    
+  ]
+}

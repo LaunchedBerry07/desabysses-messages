@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Melanie GT"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Melanie GT",
+      "timestamp_ms": 1446415236039,
+      "content": ":)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1446415221947,
+      "content": "Merci \u00c3\u00a0 vous! Pour votre compassion et votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur! :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Melanie GT",
+      "timestamp_ms": 1444392220264,
+      "content": "Merci pour le livre et me faire vivre ton histoire que vous avez v\u00c3\u00a9cu cauchemars , vous \u00c3\u00aates une mod\u00c3\u00a8le courageuse malgre tout ce qui ses passer dans votre jeunesse , continuer a vivre heureuse et foncer dans vos reve vous le meritez.... Merci merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Melanie GT",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/melaniegt_10206698269148272",
+  "magic_words": [
+    
+  ]
+}

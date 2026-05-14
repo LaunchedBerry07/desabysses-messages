@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jean-Yves Delorme"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1518804096216,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jean-Yves Delorme",
+      "timestamp_ms": 1518804095860,
+      "content": "Bonjour Arielle!!J\u00e2\u0080\u0099esp\u00c3\u00a8re que vous allez bien. \nJ\u00e2\u0080\u0099ai lu votre histoire ce matin. Cela me touche beaucoup. \nJ\u00e2\u0080\u0099ai 42 ans, j\u00e2\u0080\u0099ai une petite fille qui va avoir 2 ans le 15 mars prochain. \nDans mon m\u00c3\u00a9tier je vois plein de chose. Parfois des choses pas toujours plaisant. Qui fond peur. ( pompier \u00c3\u00a0 Montr\u00c3\u00a9al nord) \nJ\u00e2\u0080\u0099\u00c3\u00a9coute la s\u00c3\u00a9rie fugueuse, je t\u00e2\u0080\u0099avoue que cela me fait peur pour ma fille plus tard. Je n\u00e2\u0080\u0099arr\u00c3\u00aate pas de m\u00e2\u0080\u0099imaginer quoi faire pour ne pas que cela arrive. \nQuels conseilles tu me recommande de faire ou d\u00e2\u0080\u0099agir pour ma fille?? \nMerci!!\n\nJe te f\u00c3\u00a9licite pour ton courage et ta d\u00c3\u00a9termination. \nNe l\u00c3\u00a2che pas!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jean-Yves Delorme",
+  "is_still_participant": false,
+  "thread_path": "inbox/jeanyvesdelorme_10155874619185210",
+  "magic_words": [
+    
+  ]
+}

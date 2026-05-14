@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446475750584,
+      "content": "Meme si tu repondra pas sache que moi je ne tinsulterai pas j'ai lu ton article et pour quelqun qui a ete dans des centre d'acceuil depuis mes 8 ans et ensuite foyer de groupe et famille dacceuil...jvais le considerer chanceux d'avoir eu l'aide de la dpj meme si je croyais que j'avais la vie dure..aujourdhui je remercie le ciel car je me rend compte qu'il y a des gens qui l'on eu plus difficile que moi!aujourdhui j'ai 24 ans sa fais 8 ans que j'ai pas vu ni meme parler a mes parents..donc je sais c'est quoi ne pas avoir une bonne entente avec ces vieux!moi je te leve mon chapeau et te dit felecitation pour ton courage! Ne te laisse pas abbatre par ces con qui te juges souvent ce sont des gens qui toujours eu tout tout cru dans le bec! Moi tu as mon admiration et mon respect! Je vais aller acheter ton livre sous peux...reste forte! Xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_10153964841250934",
+  "magic_words": [
+    
+  ]
+}

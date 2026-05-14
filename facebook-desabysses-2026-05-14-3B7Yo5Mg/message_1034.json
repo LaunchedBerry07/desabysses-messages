@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "May La Ny Quaya"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1457452160362,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "May La Ny Quaya",
+      "timestamp_ms": 1457452159469,
+      "content": "Bonjour je m'appelle M\u00c3\u00a9lanie et je suis intervenante au centre jeunesses de la mont\u00c3\u00a9r\u00c3\u00a9gie pr\u00c3\u00a9cis\u00c3\u00a9ment a st-hyacinthe. Au foyer de groupe o\u00c3\u00b9 je travaille, les jeunes filles ont fait la lecture de votre livre. \n\nJe viendrai vous voir lors de votte sc\u00c3\u00a9ance d'autographe au salon du livre pour faire autographier le livre que nous avons au foyer.  \n\nJe voulais aussi savoir si vous rencontrer des jeunes pour parler de votre exp\u00c3\u00a9rience, nous faissons de la pr\u00c3\u00a9vention partout au centre jeunesse. \n\nCependant les filles ont tendence a banalis\u00c3\u00a9 les rencontres qu'elles font sur le net et ne semble pas prendre au s\u00c3\u00a9rieux ce qui peut leur arriver... \n\nMerci beaucoup",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "May La Ny Quaya",
+  "is_still_participant": false,
+  "thread_path": "inbox/maylanyquaya_10153644821001865",
+  "magic_words": [
+    
+  ]
+}

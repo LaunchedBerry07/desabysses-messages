@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Ariane Courtemanche"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1556156823657,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ariane Courtemanche",
+      "timestamp_ms": 1556156823204,
+      "content": "Bonjour Arielle, je viens de lire ton livre que j\u00e2\u0080\u0099avais depuis longtemps chez moi, mais j\u00e2\u0080\u0099ai tendance \u00c3\u00a0 lire des livres psychcologiques car je fais beaucoup de travaille sur moi. Je dois dire que je n\u00e2\u0080\u0099avais pas lu de roman depuis longtemps et j\u00e2\u0080\u0099ai d\u00c3\u00a9vor\u00c3\u00a9 ton livre en quelques heures. Je m\u00e2\u0080\u0099y suis reconnue et je te remercie pour ce que la lecture de ton livre m\u00e2\u0080\u0099a apport\u00c3\u00a9e. Bravo!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ariane Courtemanche",
+  "is_still_participant": false,
+  "thread_path": "inbox/arianecourtemanche_398292214098948",
+  "magic_words": [
+    
+  ]
+}

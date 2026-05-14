@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Fr\u00c3\u00a9d\u00c3\u00a9rique Labrie"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1576117468930,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fr\u00c3\u00a9d\u00c3\u00a9rique Labrie",
+      "timestamp_ms": 1576117468511,
+      "content": "Bonjour,\nJe me pr\u00c3\u00a9sente,\nJe  m\u00e2\u0080\u0099appelle Fr\u00c3\u00a9d\u00c3\u00a9rique et je suis une \u00c3\u00a9l\u00c3\u00a8ve de secondaire 5 \u00c3\u00a0 l\u00e2\u0080\u0099\u00c3\u00a9cole Notre-Dame de Lourdes \u00c3\u00a0 Saint-Lambert.Pour mon programme d\u00e2\u0080\u0099\u00c3\u00a9tude internationnal je fais un court-m\u00c3\u00a9trage sur les difficult\u00c3\u00a9s et les situations que certains et certaines adolescent(e)s ont v\u00c3\u00a9cues.Je fais cela pour que plus de jeunes dans mon \u00c3\u00a9cole se sentent moins seuls, soient plus \u00c3\u00a0 l\u00e2\u0080\u0099aise de parler de choses qui leur sont arriver ou m\u00c3\u00aame de ce d\u00c3\u00a9culpabiliser car parfois les jeunes se sentent isol\u00c3\u00a9 lors d\u00e2\u0080\u0099\u00c3\u00a9tapes difficiles.Je vous \u00c3\u00a9cris car j\u00e2\u0080\u0099aimerais tellement que vous puissiez faire partie de mon court-m\u00c3\u00a9trage et de partager votre histoire pour sensibiliser les jeunes filles et les jeunes gar\u00c3\u00a7ons.Je sais que je ne m\u00e2\u0080\u0099exprime surement pas tr\u00c3\u00a8s bien mais votre participation me ferais fondre de bonheur.Ce projet est d\u00e2\u0080\u0099une importance primordiale et j\u00e2\u0080\u0099esp\u00c3\u00a8re avoir de vos nouvelles,\nFr\u00c3\u00a9d\u00c3\u00a9rique",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fr\u00c3\u00a9d\u00c3\u00a9rique Labrie",
+  "is_still_participant": false,
+  "thread_path": "inbox/frederiquelabrie_2536303726692643",
+  "magic_words": [
+    
+  ]
+}

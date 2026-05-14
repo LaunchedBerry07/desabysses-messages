@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Audrey Leclerc"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1459764720897,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Audrey Leclerc",
+      "timestamp_ms": 1459764720466,
+      "content": "J'ai d\u00c3\u00a9vor\u00c3\u00a9 ton roman en 3 soirs! Tu as beaucoup de talent et je te souhaite du bonheur dans les ann\u00c3\u00a9es futures!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Audrey Leclerc",
+  "is_still_participant": false,
+  "thread_path": "inbox/audreyleclerc_10153781974268248",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Heln Bilou"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1457480400722,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Heln Bilou",
+      "timestamp_ms": 1457480400151,
+      "content": "Merci \u00c3\u00a9norm\u00c3\u00a9ment de ce partage savamment \u00c3\u00a9crit. Tu m'as fait grandir que par ta plume.\nMalgr\u00c3\u00a9 la lecture de ton t\u00c3\u00a9moignage (que jai bouff\u00c3\u00a9), je crois avoir la sagesse de pouvoir dire que je ne pourrais tout de m\u00c3\u00aame jamais r\u00c3\u00a9ellement comprendre. Mais au moins, je peux rendre un regard diff\u00c3\u00a9rent, nouveau, r\u00c3\u00a9el et transparent. Je sympathise. Sinc\u00c3\u00a8rement. Tu es un exemple d'assiduit\u00c3\u00a9, de courage, de force, et que le possible est r\u00c3\u00a9el, meme lorsqu'on n'y voit pas de solutions. (M\u00c3\u00aame si tu vois \u00c3\u00a7a comme de \"l'ent\u00c3\u00aatement\", moi je vois cette \"ent\u00c3\u00aatement\" comme une grande qualit\u00c3\u00a9) \n\nJe travaille dans le domaine de l'intervention. Un domaine que j'ai choisi avec mon sac \u00c3\u00a0 dos d'exp\u00c3\u00a9riences. Tu m'as fait grandir, professionnellement et personnellement. \n\nMille merci.\n\nSinc\u00c3\u00a8rement \nHelene",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Heln Bilou",
+  "is_still_participant": false,
+  "thread_path": "inbox/helnbilou_10156623701090228",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Sandra Berthiaume"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1477327309008,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sandra Berthiaume",
+      "timestamp_ms": 1477327308533,
+      "content": "Bonjour,\n\nJe vous \u00c3\u00a9cris dans l'espoir d'avoir une r\u00c3\u00a9ponse.\n\nIl s'av\u00c3\u00a8re qu'au c\u00c3\u00a9gep, en 3e ann\u00c3\u00a9e de techniques de travail social, noua devons r\u00c3\u00a9diger un travail de 20 pages sur un probl\u00c3\u00a8me social qui nous touche \u00c3\u00a0 coeur. \n\nMon sujet est le marchandage de la prostitution juv\u00c3\u00a9nile.\n\nJe suis consciente que vous devez \u00c3\u00aatre une femme tr\u00c3\u00a8s occup\u00c3\u00a9e, mais voil\u00c3\u00a0...je me demandais si vous m'accorderiez un petit temps pour une entrevue?\n\nMerci:)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sandra Berthiaume",
+  "is_still_participant": false,
+  "thread_path": "inbox/sandraberthiaume_10209355912667792",
+  "magic_words": [
+    
+  ]
+}

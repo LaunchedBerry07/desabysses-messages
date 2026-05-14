@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Bruno Theroux"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Bruno Theroux",
+      "timestamp_ms": 1449994078258,
+      "content": "You can now message and call each other and see info like Active Status and when you've read messages.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449982382721,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! Prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Bruno Theroux",
+      "timestamp_ms": 1446699060963,
+      "content": "Je viens d'\u00c3\u00a9couter une entrevue que tu as donner a Yannick Marceau a Radio x a Quebec. J'tien a dire que tu m'as touch\u00c3\u00a9e pas juste par ce que tu as v\u00c3\u00a9cue mais plus par les s\u00c3\u00a9quelles, surtout quand tu dit ne pas t'\u00c3\u00aatre pr\u00c3\u00a9par\u00c3\u00a9e a faire parler de toi. J'tient a te f\u00c3\u00a9liciter de te tenir debout, j'me dit qu'en te soutenant c'est la meilleure fa\u00c3\u00a7on de faire le balancier de ceux qui te d\u00c3\u00a9nigre. L\u00c3\u00a2che pas, y va toujours avoir du monde derri\u00c3\u00a8re toi!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Bruno Theroux",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/brunotheroux_10154214091891029",
+  "magic_words": [
+    
+  ]
+}

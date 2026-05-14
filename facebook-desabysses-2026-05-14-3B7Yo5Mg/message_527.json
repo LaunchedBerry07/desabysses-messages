@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Dominique Mailhot"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456580732528,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dominique Mailhot",
+      "timestamp_ms": 1456580731947,
+      "content": "J'ai lue ton livre, il m'a percuter , c'est un livre poignant que toutes les jeunes fille devrait lire ne serait-ce pour savoir que sa existe .je peux te dire que je me suis coucher le coeur gros ce soir la (\u00c3\u00a0 la lecture de ton livre) car j'ai 5 enfants donc 4 filles , j'\u00c3\u00a9tais terrifi\u00c3\u00a9e \u00c3\u00a0 l'id\u00c3\u00a9e que sa existait r\u00c3\u00a9ellement m\u00c3\u00aame si en faite je le savais d\u00c3\u00a9j\u00c3\u00a0. Avec toute les disparitions de jeunes filles a Laval ou ailleur en ce moment je sensibilise mes filles \u00c3\u00a0 ne pas parler aux \u00c3\u00a9trangers, de circuler en gang ,de ne pas \u00c3\u00aatre dans les rues tard...mais jamais que tu pourrais \u00c3\u00aatre exploiter sexuellement et c'est ce que je vais faire dans ma prochaine discution. Je te souhaite tout le bonheur du monde et que la petite fille en toi pansera ses blessures. J'aimerai savoir si tu as l'intention de promouvoir ton livre dans des biblioth\u00c3\u00a8ques en mont\u00c3\u00a9r\u00c3\u00a9gie, j'aimerai bien te rencontrer un jour!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dominique Mailhot",
+  "is_still_participant": false,
+  "thread_path": "inbox/dominiquemailhot_10153924360600586",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Myriam Bil"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Myriam Bil",
+      "timestamp_ms": 1449432824826,
+      "content": "Moi aussi jai v\u00c3\u00a9cu des truc pas cool pis finalement jai ma ptite famille et tou est revenu dans l'ordre jte comprend hang on",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449432004918,
+      "content": "Merci beaucoup, Myriam!!! C'est vraiment tr\u00c3\u00a8s appr\u00c3\u00a9ci\u00c3\u00a9!!! Prenez bien soin de vous :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Myriam Bil",
+      "timestamp_ms": 1446482434560,
+      "content": "Hey j'ai lu ton article et ca ma bcp toucher je voulais juste te dire que jte trouve super forte et de ne pas te laisser abattre par les autres cave qui te dise des connerie t vrmt forte lache pas je suis avec toi!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Myriam Bil",
+  "is_still_participant": false,
+  "thread_path": "inbox/myriambil_10153071852576193",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Mia Mathilde Larivi\u00c3\u00a8re"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1602089896418,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Mia Mathilde Larivi\u00c3\u00a8re",
+      "timestamp_ms": 1602089896028,
+      "content": "Bonjour Arielle, \n\nMon nom est Mia et j\u00e2\u0080\u0099ai 18 ans. Je suis au cegep et j\u00e2\u0080\u0099ai un cours en production vid\u00c3\u00a9o. Pour notre projet de fin de session nous devons r\u00c3\u00a9aliser un cours documentaire et j\u00e2\u0080\u0099aurais aim\u00c3\u00a9 le faire sur le trafic humain. J\u00e2\u0080\u0099ai pass\u00c3\u00a9 la derni\u00c3\u00a8re ann\u00c3\u00a9e \u00c3\u00a0 recolter de l\u00e2\u0080\u0099information sur le sujet en parlant \u00c3\u00a0 divers intervenants mais je n\u00e2\u0080\u0099ai jamais pu avoir le point de vue d\u00e2\u0080\u0099une personne ayant v\u00c3\u00a9cue \u00c3\u00a7a. Je voulais savoir si il \u00c3\u00a9tait possible de s\u00e2\u0080\u0099appeler afin que je puisse te poser quelques questions \u00c3\u00a0 ce sujet. Merci bonne journ\u00c3\u00a9e",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Mia Mathilde Larivi\u00c3\u00a8re",
+  "is_still_participant": false,
+  "thread_path": "inbox/miamathildelariviere_1226746084361704",
+  "magic_words": [
+    
+  ]
+}

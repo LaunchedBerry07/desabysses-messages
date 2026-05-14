@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": ""
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449981928584,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! Prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "",
+      "timestamp_ms": 1446810294828,
+      "content": "Salut Arielle! J'ai termin\u00c3\u00a9 ton livre hier soir et je voulais te dire que je te trouve plus que courageuse. Je suis contente que tu sois heureuse aujourd'hui. Merci de partager ton histoire. Bonne journ\u00c3\u00a9e \u00c3\u00a0 toi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/10153646463958605",
+  "magic_words": [
+    
+  ]
+}

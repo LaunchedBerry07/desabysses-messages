@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Guillaume Viens"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Guillaume Viens",
+      "timestamp_ms": 1449435170022,
+      "content": "Pas de probleme :p",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449435142783,
+      "content": "D\u00c3\u00a9sol\u00c3\u00a9e!! C'est par politesse!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Guillaume Viens",
+      "timestamp_ms": 1449432824614,
+      "content": "Oui et en passant je suis pas encore asser vieux pour me faire vouvoyer ;)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449432228995,
+      "content": "LOLLL merci beaucoup, Guillaume!!!! Prenez bien soin de vous!! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Guillaume Viens",
+      "timestamp_ms": 1446476221910,
+      "content": "Moi je t envoie un gros calin et du love <3",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Guillaume Viens",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/guillaumeviens_10153169979456821",
+  "magic_words": [
+    
+  ]
+}

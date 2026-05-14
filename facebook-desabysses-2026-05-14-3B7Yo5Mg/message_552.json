@@ -1,0 +1,67 @@
+{
+  "participants": [
+    {
+      "name": "Pascale De Lorimier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Pascale De Lorimier",
+      "timestamp_ms": 1452409499879,
+      "content": "\u00f3\u00be\u0086\u00af",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452409201675,
+      "content": "\u00f3\u00be\u008c\u00b0",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pascale De Lorimier",
+      "timestamp_ms": 1452409080268,
+      "content": "Cest gentil ;) si un jour tu viens en abitibi jtinvite prendre un verre :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452408288242,
+      "content": "Simple politesse :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pascale De Lorimier",
+      "timestamp_ms": 1452407374846,
+      "content": "Hehehe ne me vouvois pas voyons \u00e2\u0098\u00ba",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452406725435,
+      "content": "Je vous remercie sinc\u00c3\u00a8rement de vos beaux mots d'encouragement! \u00c3\u0087a fait chaud au coeur! Prenez soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pascale De Lorimier",
+      "timestamp_ms": 1452364895053,
+      "content": "Bravo pour ton livre.\nC'est la premi\u00c3\u00a8re fois de vie que je vie autant d'\u00c3\u00a9motions en lisant un livre. J'aurai juste eu envie de te prendre dans mes bras et te flatter les chx. (Je lisait les premiers chapitres et je me r\u00c3\u00a9p\u00c3\u00a8tais cela sans cesse... un peu plus loin j'ai eu un petit sourire en coin lorsque j'ai lu exactement ses mots) tu es un ange. J'esp\u00c3\u00a8re pour toi que tu es bien entour\u00c3\u00a9 \u00c3\u00a0 pr\u00c3\u00a9sent. Bonne continuation \u00f3\u00be\u008c\u00ac\u00e2\u009c\u00a8\u00f3\u00be\u00ad\u009e\u00f3\u00be\u0080\u008d\u00f3\u00be\u009f\u009b",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Pascale De Lorimier",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/pascaledelorimier_10153816328056119",
+  "magic_words": [
+    
+  ]
+}

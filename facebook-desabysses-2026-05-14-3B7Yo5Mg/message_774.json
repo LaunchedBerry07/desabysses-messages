@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Isabelle Proulx"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1492468648626,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Isabelle Proulx",
+      "timestamp_ms": 1492468647944,
+      "content": "Je viens de terminer ton autobio et je l'ai d\u00c3\u00a9vor\u00c3\u00a9e. \nJe ne pouvais d\u00c3\u00a9tourner mon attention de ton histoire. J'avais de la difficult\u00c3\u00a9 \u00c3\u00a0 imaginer qu'une seule personne puisse avoir v\u00c3\u00a9cu tant en seulement 2 mois, m\u00c3\u00aame si je savais que ce que je lisais \u00c3\u00a9tait vrai. \n\nJe n'ai jamais pris la peine d'\u00c3\u00a9crire \u00c3\u00a0 un auteur apr\u00c3\u00a8s la lecture d'un de ses livres, mais je tenais \u00c3\u00a0 te f\u00c3\u00a9liciter, pas seulement pour ton livre, mais pour \u00c3\u00a9galement pour ton courage et ta force. F\u00c3\u00a9licitations, j'ai ador\u00c3\u00a9 ton \u00c5\u0093uvre et j'esp\u00c3\u00a8re qu'il y aura d'autres romans d'Arielle Desabysses sur les tablettes des librairies.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Isabelle Proulx",
+  "is_still_participant": false,
+  "thread_path": "inbox/isabelleproulx_10155259860043833",
+  "magic_words": [
+    
+  ]
+}

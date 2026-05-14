@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446809564900,
+      "content": "Allo Arielle , je dois commencer par te dire que je suis vraiment touch\u00c3\u00a9e par ce que tu as v\u00c3\u00a9cue, je t'admire aujourdhui d'\u00c3\u00aatre aussi forte en \u00c3\u00a9tant capable d'en parler... J'aimerais lire ton livre o\u00c3\u00b9 dois-je aller pour me le procurer?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_10156128546855012",
+  "magic_words": [
+    
+  ]
+}

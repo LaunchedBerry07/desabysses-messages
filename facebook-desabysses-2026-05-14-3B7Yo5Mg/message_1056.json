@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "M\u00c3\u00a9lodie Chalifoux"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1461783448636,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "M\u00c3\u00a9lodie Chalifoux",
+      "timestamp_ms": 1461783448095,
+      "content": "Bonjour, je m'appelle M\u00c3\u00a9lodie Chalifoux j'ai 22 ans et j'habite dans les laurentides. J'ai achet\u00c3\u00a9 votre livre hier, et je l'ai lu en seulement quelques heures. Je vous \u00c3\u00a9cris ce message pour vous t\u00c3\u00a9moigner le courage dont vous avez faire preuve pour vouloir partager cette histoire avec nous. Vous \u00c3\u00aates une \u00c3\u00a9crivaine hors pair et votre histoire pourra faire comprendre beaucoup de choses \u00c3\u00a0 bien des jeunes filles. Et passer un message d'encouragements envers celles qui ne croient plus en rien. J'esp\u00c3\u00a8re sinc\u00c3\u00a8rement pouvoir acheter un autre de vos livres bient\u00c3\u00b4t!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "M\u00c3\u00a9lodie Chalifoux",
+  "is_still_participant": false,
+  "thread_path": "inbox/melodiechalifoux_10209297168325757",
+  "magic_words": [
+    
+  ]
+}

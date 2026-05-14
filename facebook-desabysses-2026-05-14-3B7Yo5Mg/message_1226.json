@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Stephanie Martel"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Stephanie Martel",
+      "timestamp_ms": 1770571213706,
+      "content": "Allo ma belle, j'esp\u00c3\u00a8re que tu vas bien \u00f0\u009f\u0098\u008a j'ai en ma possession ta premi\u00c3\u00a8re version de ton livre d\u00c3\u00a9dicac\u00c3\u00a9 par toi j'aimerais savoir si tu vas \u00c3\u00aatre quelque pour avoir ta deuxi\u00c3\u00a8me version d\u00c3\u00a9dicac\u00c3\u00a9 aussi svp",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Stephanie Martel",
+      "timestamp_ms": 1443536883318,
+      "content": "belle entrevue ma belle l\u00c3\u00a2che pas :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Stephanie Martel",
+      "timestamp_ms": 1443448531680,
+      "content": "nous venons moi et mon mari d'\u00c3\u00a9couter ton entrevue avec Paul Arcan et oufff c'est quelque chose..je viens juste de t\u00c3\u00a9l\u00c3\u00a9phoner Renaud Bray pour m'en faire r\u00c3\u00a9server 1 exemplaire et je ne suis pas quelqu'un qui li mais la je vais lire..ensuite se sont mes enfants qui vont le lire ... tu nous a vraiment touch\u00c3\u00a9 ma belle en esp\u00c3\u00a9rant te rencontrer un jour xxx attention a toi et j'ai hate de te lire :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Stephanie Martel",
+  "is_still_participant": false,
+  "thread_path": "inbox/stephaniemartel_10153382762057039",
+  "magic_words": [
+    
+  ]
+}

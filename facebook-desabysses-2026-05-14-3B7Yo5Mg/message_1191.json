@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Sara-Kim Mercier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sara-Kim Mercier",
+      "timestamp_ms": 1468931992433,
+      "content": "Parfait :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1468931868622,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sara-Kim Mercier",
+      "timestamp_ms": 1468931867301,
+      "content": "Bonjour a vous, \nProbablement que vous ne lirez pas mon message,car vous devez en avoir une tonne par jour, mais je tenais vraiment \u00c3\u00a0 vous dire que votre livre me touche profond\u00c3\u00a9ment... Je suis prensetement entrain de le lire et je peux vous dire que c'est terriblement touchant! On n'a plus le go\u00c3\u00bbt d'arr\u00c3\u00aater de lire puisque ton histoire es tout simplement incroyable... Ma m\u00c3\u00a8re \u00c3\u00a0 fait lire \u00c3\u00a0 ma soeur, qui a pr\u00c3\u00a9sentement 15, votre livre, car elle aussi avant \u00c3\u00a9tait un peu comme toi avec mes parents... Ma m\u00c3\u00a8re avait vue votre reportage \u00c3\u00a0 la t\u00c3\u00a9l\u00c3\u00a9 et elle \u00c3\u00a9tais toucher de pouvoir penser que sa jeune fille vivrais peut-\u00c3\u00aatre cela un jour si il lui arriverait de fuguer... Je dois dire que depuis que je lis le livre et bien j'ai eu peur que cette histoire arrive \u00c3\u00a0 ma jeune soeur... Je sais que c'est banal de vous \u00c3\u00a9crire seulement pour cela, mais j'avais une question pour vous si vous voulez bien lui r\u00c3\u00a9pondre... Que poutriez-vous conseiller aux jeunes femmes qui veulent fuguer de leur maison? Merci !!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sara-Kim Mercier",
+  "is_still_participant": false,
+  "thread_path": "inbox/sarakimmercier_1002900279807794",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Suzie Laflamme"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1477450872131,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Suzie Laflamme",
+      "timestamp_ms": 1477450871406,
+      "content": "Salut Arielle !! Ton absence sur FB depuis des mois m'inqui\u00c3\u00a8te et je me demandais si tu allais bien ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Suzie Laflamme",
+  "is_still_participant": false,
+  "thread_path": "inbox/suzielaflamme_863195233782694",
+  "magic_words": [
+    
+  ]
+}

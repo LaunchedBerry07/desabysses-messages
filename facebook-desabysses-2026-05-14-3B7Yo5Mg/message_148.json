@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Charlene Delorme"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449981343406,
+      "content": "Merci beaucoup de vos beaux mots et de votre soutien! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! Prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Charlene Delorme",
+      "timestamp_ms": 1447111397707,
+      "content": "Bonjour Arielle, je voulais seulement te f\u00c3\u00a9liciter pour ton courage d'avoir \u00c3\u00a9crit ton histoire, tu es une inspiration pour beaucoup de femme de d\u00c3\u00a9voiler tout haut ce qui se passe tout bas. Jai d\u00c3\u00a9vorer ton livre en un apr\u00c3\u00a8s midi. Continu d'\u00c3\u00a9crire \n\nEn passant cetais la premi\u00c3\u00a8re fois de ma vie que j'allais m'acheter un livre et j'ai presque 30 ans tu m'as donner le go\u00c3\u00bbt de continuer \u00c3\u00a0 lire. \nbonne soir\u00c3\u00a9e \u00f3\u00be\u008c\u00b5",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Charlene Delorme",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/charlenedelorme_10153877444855730",
+  "magic_words": [
+    
+  ]
+}

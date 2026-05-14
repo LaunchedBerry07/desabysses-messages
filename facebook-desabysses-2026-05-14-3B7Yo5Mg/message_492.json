@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Maude Bolduc"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1453343535424,
+      "content": "Bonsoir Maude! C'est une erreur de l'imprimeur, tu peux aller l'\u00c3\u00a9changer au magasin. D\u00c3\u00a9sol\u00c3\u00a9e de cet inconv\u00c3\u00a9nient!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Maude Bolduc",
+      "timestamp_ms": 1453331916553,
+      "content": "???",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Maude Bolduc",
+      "timestamp_ms": 1453155263033,
+      "content": "j'ai acheter le livre 14 ans et port\u00c3\u00a9e disparue et je voulais savoir si c'etais normal que j'ai 2 fois le chapitre 10 et 2 fois le chapitre 11! je n'aie pas les chapitres 12 13 et 14 ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Maude Bolduc",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/maudebolduc_1059916564030577",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Gabrielle Lecomte"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1520550243305,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Gabrielle Lecomte",
+      "timestamp_ms": 1520550242812,
+      "content": "Salut! J\u00e2\u0080\u0099ai lu ton livre. Et j\u00e2\u0080\u0099ai d\u00c3\u00a9test\u00c3\u00a9 le lire. Mais dans le bon sens. Je l\u00e2\u0080\u0099ai lu en quelques heures. Je suis d\u00c3\u00a9go\u00c3\u00bbt\u00c3\u00a9e (le mot n\u00e2\u0080\u0099est pas assez fort) par ce que les gens peuvent faire. J\u00e2\u0080\u0099ai aim\u00c3\u00a9 que tu nous fasse d\u00c3\u00a9couvrir ta vuln\u00c3\u00a9rabilit\u00c3\u00a9, ta force, qu\u00e2\u0080\u0099on soit un peu dans ta t\u00c3\u00aate et comprendre tes questionnements. J\u00e2\u0080\u0099ai vers\u00c3\u00a9 des larmes \u00c3\u00a0 plusieurs reprises, quand je prenais un moment pour me dire hey wow tu lis pas une histoire mont\u00c3\u00a9e de toute pi\u00c3\u00a8ce, la petite Arielle elle a tout v\u00c3\u00a9cu \u00c3\u00a7a. J\u00e2\u0080\u0099arrivais pas a m\u00e2\u0080\u0099imaginer que c\u00e2\u0080\u0099\u00c3\u00a9tait r\u00c3\u00a9el. Tu es d\u00e2\u0080\u0099une force incroyable. J\u00e2\u0080\u0099esp\u00c3\u00a8re qu\u00e2\u0080\u0099aujourd\u00e2\u0080\u0099hui tu vas mieux que lorsque tu as v\u00c3\u00a9cu \u00c3\u00a7a. Merci pour ta belle \u00c3\u00a9criture.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Gabrielle Lecomte",
+  "is_still_participant": false,
+  "thread_path": "inbox/gabriellelecomte_1906044762771209",
+  "magic_words": [
+    
+  ]
+}

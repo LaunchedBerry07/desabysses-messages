@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Oksana Williams"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Oksana Williams",
+      "timestamp_ms": 1454817461923,
+      "content": "Ton livre*",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Oksana Williams",
+      "timestamp_ms": 1454808081743,
+      "content": "ce livre*",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Oksana Williams",
+      "timestamp_ms": 1454807870560,
+      "content": "salut! j'ai lu ton tilve... wow! quelle belle histoire. on lit pas \u00c3\u00a7a souvent, mais quand on en lit, \u00c3\u00a7a frappe en ta! ton courage de l'\u00c3\u00a9crire est immense. j'ai beaucoup appr\u00c3\u00a9ci\u00c3\u00a9 le fait que tu aies pris la peine de nous dire (les ados) que la fugue n'est pas la solution. Dans ton cas, la DPJ t'as pas prise au s\u00c3\u00a9rieux, alors la solution que la vie t'offrais \u00c3\u00a9tait de fuguer. moi j'ai souvent voulu fuguer, mais j'aurais fugu\u00c3\u00a9 chez mon chum consid\u00c3\u00a9rant que les raisons pourquoi je l'auraient fait sont que mes parents veulent pas que je le voie. j'ai r\u00c3\u00a9ussis \u00c3\u00a0 mettre ma vie en priorit\u00c3\u00a9 et non la leur et \u00c3\u00a0 mes 18 ans j'ai fait \"fuck off\". je le vois r\u00c3\u00a9guli\u00c3\u00a8rement et ma m\u00c3\u00a8re p\u00c3\u00a8te moins sa coche mais bon. c'est une grosse histoire, on va en cour \u00c3\u00a0 cause de tout \u00c3\u00a7a. bref, j'ai beaucoup d'admiration pour toi. c'est une belle pr\u00c3\u00a9vention que tu fais l\u00c3\u00a8 et j'esp\u00c3\u00a8re que plusieurs filles, et m\u00c3\u00aame les gars, auront le courage et la chance de lire ce fl\u00c3\u00a9au que le Qu\u00c3\u00a9bec refuse de mettre \u00c3\u00a0 la une. comme tu dis, on se dit que \u00c3\u00a7a peut pas arriver ici, \u00c3\u00a7a riive juste aux autres.. ben non, \u00c3\u00a7a arrive partout et justement \u00c3\u00a7a fait comme 6 alertes de jeunes filles de laval d'un centre qui sont disparues, certaines retrouv\u00c3\u00a9e. merci d'avoir \u00c3\u00a9crit ce lire. XXX",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Oksana Williams",
+  "is_still_participant": false,
+  "thread_path": "inbox/oksanawilliams_1038650939511569",
+  "magic_words": [
+    
+  ]
+}

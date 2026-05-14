@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Kassandra Lefort"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Kassandra Lefort",
+      "timestamp_ms": 1453668923446,
+      "content": "Tes une inspiration s\u00c3\u00a9rieux \u00f3\u00be\u008c\u00b5 !!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kassandra Lefort",
+      "timestamp_ms": 1453668908458,
+      "content": "Ton livre est tellement bon..!!! S\u00c3\u00a9rieux ta eu du courage de vivre sa et tu ten sorte..!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kassandra Lefort",
+  "is_still_participant": false,
+  "thread_path": "inbox/kassandralefort_581807625318029",
+  "magic_words": [
+    
+  ]
+}

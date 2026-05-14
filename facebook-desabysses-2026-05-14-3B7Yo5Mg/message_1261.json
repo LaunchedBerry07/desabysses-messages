@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Val\u00c3\u00a9rie Martin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Val\u00c3\u00a9rie Martin",
+      "timestamp_ms": 1450287709117,
+      "content": "Je viens tout juste de terminer ton livre. Toutes les ados et parents d'ados devraient en faire la lecture. Moi je me suis senti interpell\u00c3\u00a9e, car j'ai une filleule de 15 ans. Ma prochaine lecture sera \" parfaite\" en attendant ton roman en 2016! Bravo! Bravo! Bravo...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Val\u00c3\u00a9rie Martin",
+  "is_still_participant": false,
+  "thread_path": "inbox/valeriemartin_1052968981432524",
+  "magic_words": [
+    
+  ]
+}

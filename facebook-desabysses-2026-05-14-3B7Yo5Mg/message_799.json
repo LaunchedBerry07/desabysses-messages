@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jay-S Hammal"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1502107714835,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jay-S Hammal",
+      "timestamp_ms": 1502107714269,
+      "content": "Bonjour Mme Desabysses,\nSeriez-vous disponible pour une entrevue t\u00c3\u00a9l\u00c3\u00a9phonique ce midi afin de commenter l'histoire du mannequin qui a \u00c3\u00a9chapp\u00c3\u00a9 au trafic humain en Italie? (je vous joins le lien) Nous pourrions du m\u00c3\u00aame coup parler de votre histoire et de la r\u00c3\u00a9alit\u00c3\u00a9 du trafic humain au Qu\u00c3\u00a9bec.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jay-S Hammal",
+  "is_still_participant": false,
+  "thread_path": "inbox/jayshammal_10159141463335704",
+  "magic_words": [
+    
+  ]
+}

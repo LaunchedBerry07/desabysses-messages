@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446787114521,
+      "content": "http://sisyphe.org/spip.php?article2977 \u00c3\u00a7a c'est moi, assez pr\u00c3\u00a9curseur, si tu regardes l'ann\u00c3\u00a9e. Tu peux aussi demander \u00c3\u00a0 M\u00c3\u00a9lanie qui je suis.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446647160259,
+      "content": "Faites vous de la critique de livre? J'aimerais bien que vous en fassiez une du mien.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_849425205175721",
+  "magic_words": [
+    
+  ]
+}

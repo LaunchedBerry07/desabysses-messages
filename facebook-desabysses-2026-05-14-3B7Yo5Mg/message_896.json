@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Kim Bougie"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Kim Bougie",
+      "timestamp_ms": 1451186334638,
+      "content": "Je viens d'acheter ton livre et je m'\u00c3\u00a9tais dit que je ne lirais que quelques pages avant de me coucher....Pas capable de le d\u00c3\u00a9poser!  Apr\u00c3\u00a8s deux enfants,  cela fait maintenant 4 ans que je n'ai pas lu un livre...Merci de me redonner le go\u00c3\u00bbt. Je me reconnait au point o\u00c3\u00b9,  jusqu'\u00c3\u00a0 maintenant,  je me reconnait \u00c3\u00a0 100%...Je me sent moins seule dans ma t\u00c3\u00aate. Merci...",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kim Bougie",
+  "is_still_participant": false,
+  "thread_path": "inbox/kimbougie_10153815856328827",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Mariie-Laurre Moiisan"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1457123164716,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Mariie-Laurre Moiisan",
+      "timestamp_ms": 1457123163938,
+      "content": "Allo je tecris meme si je suis un peu g\u00c3\u00aan\u00c3\u00a9 jai lui ton livre .qui dois je tavouer ma rentrer dedans ,jai moi aussi un recit assez particulier jai ecrit quelque page sur ma vie mais jai beaucoup de misere a mettre sa au clair je me demandais si cetais possible pour vous de me recrire que je puis mouvrir a vous et que je puis peu etre etre eclairer pour mon ouvrage .merci davance et merci pour votre livre il dois avoir aider plusieur jeune fille comme peu etre des garcon qui sais :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Mariie-Laurre Moiisan",
+  "is_still_participant": false,
+  "thread_path": "inbox/mariielaurremoiisan_253552321642649",
+  "magic_words": [
+    
+  ]
+}

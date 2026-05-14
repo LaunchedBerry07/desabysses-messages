@@ -1,0 +1,56 @@
+{
+  "participants": [
+    {
+      "name": "Julie Ouellet"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444257089707,
+      "content": "Merci \u00c3\u00a0 vous, Julie!!!! C'est vraiment tr\u00c3\u00a8s gentil de votre part!!! J'ai h\u00c3\u00a2te de lire \u00c3\u00a7a :D",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Julie Ouellet",
+      "timestamp_ms": 1444175401100,
+      "content": "Bonjour Arielle, en effet je les ai contacter et il m'en ont faot parvenir un. Je lai lu en fds, wowwww vraiment touchant, poignant et qui fait vraiment reflechir. Vraiment un excellent roman, tu peux \u00c3\u00aatre fi\u00c3\u00a8re de ton accomplissement. Je vais le presenter la semaine prochaine dans mes chroniques. Je vais mettre le lien sur ton site et je vais te tagger. Merci d'avoir partager avec nous!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1444175210409,
+      "content": "Bonsoir Julie! Je n'ai malheureusement pas d'exemplaire, mais je vous invite \u00c3\u00a0 contacter les \u00c3\u0089ditions de Mortagne! Probablement qu'ils pourront vous en envoyer une copie! Redonnez-moi en des nouvelles! Et merci de votre offre!!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Julie Ouellet",
+      "timestamp_ms": 1443531338111,
+      "content": "est-ce qu'il serait possible de recevoir un exemplaire du livre afin de le lire et de le pr\u00c3\u00a9senter sur notre site \"www.famillesdaujourdhui.com\".  Comme nous rejoignons des centaines de parents au Qu\u00c3\u00a9bec, nous pourrons leur pr\u00c3\u00a9senter ce livre dans nos trouvailles (bulletin quotidien du mercredi envoy\u00c3\u00a9 \u00c3\u00a0 tous nos membres par courriel).",
+      "share": {
+        "link": "http://www.famillesdaujourdhui.com/cgi-sys/suspendedpage.cgi"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Julie Ouellet",
+      "timestamp_ms": 1443531276772,
+      "content": "Bonjour Arielle,",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Julie Ouellet",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/julieouellet_10207137245243404",
+  "magic_words": [
+    
+  ]
+}

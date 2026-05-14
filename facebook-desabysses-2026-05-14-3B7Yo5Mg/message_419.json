@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Christine Lecours"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Christine Lecours",
+      "timestamp_ms": 1453776916914,
+      "content": "Wow ,quel courage d avoir \u00c3\u00a9crit ce livre,sa fait mal de voir a quel point les hommes peuvent etre \u00c3\u00a9coeurants continue d en parler c est tres important qu une victime nous fasse comprendre a nous autres quoi faire pour pr\u00c3\u00a9venir ses drames.Ton livres ,meme si il n \u00c3\u00a9tais pas facile a lire \u00c3\u00a9tais tres bien \u00c3\u00a9cris BRAVO ET BONNE JOURN\u00c3\u0089E;)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Christine Lecours",
+  "is_still_participant": false,
+  "thread_path": "inbox/christinelecours_436034413248837",
+  "magic_words": [
+    
+  ]
+}

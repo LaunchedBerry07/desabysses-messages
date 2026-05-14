@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Cindy Laplaine"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1468354903043,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Cindy Laplaine",
+      "timestamp_ms": 1468354902419,
+      "content": "Bonjour je viens de terminer ton livre et je suis compl\u00c3\u00a8tement troubl\u00c3\u00a9e!!! Comment as tu fait pour continuer dans flancher !?!?!? Mon dieu !!!!! Le premier 24h de ta fugue m'aurait tuer cest sur! Wow! Toute une force que tu as et bravo de t'en \u00c3\u00aatre sorti m\u00c3\u00aame si la vie n'est pas toujours facile il y a toujours une onde de soleil apres la pluie! Bravo d'avoir \u00c3\u00a9crit ta vie et de mettre en annexe des ressources je suis certaine qu'elles pourront en aider plus qu'uns!!!! Je te souhaite que du bonheur et s\u00c3\u00bbrement qu'un jour tu rencontrera l'amour avec un grand A qui pourra mettre un baume sur tout ce pass\u00c3\u00a9 deguelasse ou plut\u00c3\u00b4t des gens deguelasses que tu as rencontr\u00c3\u00a9!!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Cindy Laplaine",
+  "is_still_participant": false,
+  "thread_path": "inbox/cindylaplaine_10153740611860980",
+  "magic_words": [
+    
+  ]
+}

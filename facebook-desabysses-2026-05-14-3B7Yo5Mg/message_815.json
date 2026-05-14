@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jessie Daigle"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1498148077326,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jessie Daigle",
+      "timestamp_ms": 1498148075540,
+      "content": "Bonjour Arielle, j'ai achet\u00c3\u00a9 ton livre hier matin pour partir au chalet et en en journ\u00c3\u00a9e j'ai pass\u00c3\u00a9 au travers! J'ai \u00c3\u00a9tudi\u00c3\u00a9 en \u00c3\u00a9ducation sp\u00c3\u00a9cialis\u00c3\u00a9e et je souhaitais te dire que j'ai ador\u00c3\u00a9 le fait que tu donnes des statistiques sur l'esclavage moderne et des r\u00c3\u00a9f\u00c3\u00a9rences \u00c3\u00a0 la fin du livre. F\u00c3\u00a9licitation pour ton autobiographie! Tu es forte, continue \u00c3\u00a0 briller xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jessie Daigle",
+  "is_still_participant": false,
+  "thread_path": "inbox/jessiedaigle_10213222122257010",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Annik Moreau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1511995198181,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Annik Moreau",
+      "timestamp_ms": 1511995197833,
+      "content": "Allo je viens de finir ton livre et je voulais te f\u00c3\u00a9liciter pour ton courage! \u00c3\u0087a m'a beaucoup \u00c3\u00a9mu de lire ce livre et je voulais t'envoyer une petite vague d'amour et de soutien. Encore une fois bravo pour ton livre et pour ton r\u00c3\u00a9tablissement c'est tr\u00c3\u00a8s inspirant :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Annik Moreau",
+  "is_still_participant": false,
+  "thread_path": "inbox/annikmoreau_1654311994613670",
+  "magic_words": [
+    
+  ]
+}

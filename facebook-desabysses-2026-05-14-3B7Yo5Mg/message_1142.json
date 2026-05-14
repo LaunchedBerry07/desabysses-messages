@@ -1,0 +1,63 @@
+{
+  "participants": [
+    {
+      "name": "Paul-andr\u00c3\u00a9 Quinn"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Paul-andr\u00c3\u00a9 Quinn",
+      "timestamp_ms": 1473359856201,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1473359842959,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Paul-andr\u00c3\u00a9 Quinn",
+      "timestamp_ms": 1473359842531,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1473198177530,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Paul-andr\u00c3\u00a9 Quinn",
+      "timestamp_ms": 1473198176880,
+      "content": "Bonjour je m'appelle paul Andr\u00c3\u00a9 je veux juste te dire que je te leve mon chapeau pour avoir pass\u00c3\u00a9 \u00c3\u00a0 travers tou se que tu as v\u00c3\u00a9cu je suis en train de lire ton livre oufff tr\u00c3\u00a8s dur \u00c3\u00a0 penser que des gens puis faire \u00c3\u00a7a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Paul-andr\u00c3\u00a9 Quinn",
+  "is_still_participant": false,
+  "thread_path": "inbox/paulandrequinn_10209201583228273",
+  "magic_words": [
+    
+  ]
+}

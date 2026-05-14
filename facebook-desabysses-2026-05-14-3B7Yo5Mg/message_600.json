@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Sam Trottier"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sam Trottier",
+      "timestamp_ms": 1449454724259,
+      "content": "Merci a vous d'avoir pris le temps de repondre !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449454656996,
+      "content": "C'est tr\u00c3\u00a8s gentil de votre part, Sam!!! Merci beaucoup pour votre soutien et compassion!!! \u00c3\u0087a fait r\u00c3\u00a9ellement chaud au coeur :) Prenez bien soin de vous!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sam Trottier",
+      "timestamp_ms": 1447574096251,
+      "content": "Bonjour, \nJe vous ecrit a une heure si tardive car je viens a l'instant m\u00c3\u00aame de finir votre livre! J'ai d\u00c3\u00bb a plusieurs reprise, fermer le livre et revenir plus tard , car mon petit coeur sensible ne supporterait pas la lecture en un coup! \nVous etes vraiment une inspiration, madame!( madame a 26 ans.. D\u00c3\u00a9sol\u00c3\u00a9:p). Peu de gens serait encore debout apr\u00c3\u00a8s tout ca! Je ne suis surment pas la premiere a vous en faire part! Je ne suis pas du genre de personne qui \u00c3\u00a9crit a des gens que je ne connais pas personnellement ou meme a ecrire a des ecrivains/humoristes et etc. Cependant, votre histoire est vraiment venu me chercher. Elle m'a sorti de ma zone de confort pour me demontrer que le monde n'est pas toujours aussi bon qu'on le croit.. Je suis le genre de personne qui croit que chaque personne a un bon fond.. Mais lorsque je lit votre histoire, j'ai du mal a continuer d'y croire! Je viens de la campagne et pour moi montreal est une ville \u00c3\u00a9norme! D'o\u00c3\u00b9 je viens, je n'avais jamais rencontr\u00c3\u00a9 de gens d\u00c3\u00a9pourvu d'humanit\u00c3\u00a9 a ce point. Certes ils devaient il en avoir mais mieu cach\u00c3\u00a9! On m'a toujours inculqu\u00c3\u00a9 que l'\u00c3\u00aatre humain est bon, mais apres avoir lu votre livre, je me rend compte que non. \n\nJe parle beaucoup, mais tout cela pour dire que je vous trouve courageuse ( ou tete de cochon \u00f3\u00be\u008c\u00b5 ) et que vous aurez \u00c3\u00a0 jamais, une tres grande estime de ma part !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sam Trottier",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/samtrottier_10207581374189844",
+  "magic_words": [
+    
+  ]
+}

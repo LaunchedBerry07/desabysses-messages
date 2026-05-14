@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Pascale Gosselin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1459466459106,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pascale Gosselin",
+      "timestamp_ms": 1459466458491,
+      "content": "Bonjour Arielle, je viens tout juste de lire ton livre et je tiens simplement \u00c3\u00a0 te dire Bravo pour tout ce courage et pour ton implication au sujet de l'exploitation sexuel. J'esp\u00c3\u00a8re que ton livre sera lu par des milliers de jeunes et par des adultes qui parfois se cachent la t\u00c3\u00aate dans le sable pour fuire cette triste et frustrante r\u00c3\u00a9alit\u00c3\u00a9. Je te souhaite tout l'amour que tu m\u00c3\u00a9rite, tu es une belle personne, j'en suis certaine :) Pascale",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Pascale Gosselin",
+  "is_still_participant": false,
+  "thread_path": "inbox/pascalegosselin_10154281437619305",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Lise Turpin"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1465519277948,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Lise Turpin",
+      "timestamp_ms": 1465519276564,
+      "content": "Bonjour Arielle, je viens de terminer de lire ton livre.  Je suis renvers\u00c3\u00a9e, troubl\u00c3\u00a9e et le coeur gros \u00c3\u00a0 penser \u00c3\u00a0 ce que tu as v\u00c3\u00a9cu.  Je te prendrais dans mes bras et te serrais fort. Je ne peux pas te cacher que j \u00c3\u00a9prouve beaucoup de col\u00c3\u00a8re et de haine envers tous ces hommes qui t ont fais tant de mal. Je suis une maman de deux filles qui ont la chance d'avoir un super bon papa qui est toujours pr\u00c3\u00a9sent pour elles depuis leurs naissances.  Une de 21ans qui aurait pu \u00c3\u00aatre dans la m\u00c3\u00aame situation que toi car \u00c3\u00a0 l' \u00c3\u00a2ge de 17 ans elle est partie vivre  \u00c3\u00a0 Montr\u00c3\u00a9al nord avec des ha\u00c3\u00aftiens. .. j'ai eue tellement peur mais elle est sortie de l\u00c3\u00a0 assez rapidement.Mais bon je vovoulais juste te dire Merci pour ce t\u00c3\u00a9moignage. Bravo \u00c3\u00a0 toi et continue de r\u00c3\u00aaver  que l amour existe. Ta rage de vivre est une le\u00c3\u00a7on de courage. MERCI                   \r\nLise xx..",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Lise Turpin",
+  "is_still_participant": false,
+  "thread_path": "inbox/liseturpin_1376685672362941",
+  "magic_words": [
+    
+  ]
+}

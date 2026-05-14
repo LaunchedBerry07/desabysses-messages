@@ -1,0 +1,44 @@
+{
+  "participants": [
+    {
+      "name": "Johanne Chastenais"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Johanne Chastenais",
+      "timestamp_ms": 1456543342274,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/369239263222822.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1456543316279,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Johanne Chastenais",
+      "timestamp_ms": 1456543314640,
+      "content": "Bonsoir Arielle,une coll\u00c3\u00a8gue de travail ma pass\u00c3\u00a9 ton livre.j ai commenc\u00c3\u00a9  \u00c3\u00a0 le lire et plus capable de m arr\u00c3\u00aater je l ai lu en une journ\u00c3\u00a9e. Je te trouve tr\u00c3\u00a8s forte d avoir pass\u00c3\u00a9 au travers pour moi pas sur que je M en serait sorti.je suis une maman de trois enfants 2 gar\u00c3\u00a7ons et une fille.ton r\u00c3\u00a9cits ma beaucoup toucher souvent les larmes au yeux parfois la rage,et en plus je demeure \u00c3\u00a0 rivi\u00c3\u00a8res des prairies. ...je te souhaite longue vie \u00c3\u00a0 toi et je te fait un \u00c3\u00a9norme c\u00c3\u00a2lin ...Bonne chance xx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Johanne Chastenais",
+  "is_still_participant": false,
+  "thread_path": "inbox/johannechastenais_10208959707768738",
+  "magic_words": [
+    
+  ]
+}

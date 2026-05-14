@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Rebecca Lazure"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Rebecca Lazure",
+      "timestamp_ms": 1454091239219,
+      "content": "Bonjour Arielle, je suis \u00c3\u00a9tudiante au c\u00c3\u00a9gep de saint-hyacinthe en sciences humaines. Jai un cours de sociologie ou ont doit faire un exposer sur une probl\u00c3\u00a9matique. Moi et ma partenaire de travail on aborde le sujet du traffic humain et nous amerions nous entretenir avec toi! Tu serais vraiment une bonne source de t\u00c3\u00a9moignage pour nous et de connaissance a ce sujet. Si \u00c3\u00a7a t'int\u00c3\u00a9resse nous serions tr\u00c3\u00a8s heureuse :) Bonne journ\u00c3\u00a9e a toi ! \nRebecca",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Rebecca Lazure",
+  "is_still_participant": false,
+  "thread_path": "inbox/rebeccalazure_10205603326831660",
+  "magic_words": [
+    
+  ]
+}

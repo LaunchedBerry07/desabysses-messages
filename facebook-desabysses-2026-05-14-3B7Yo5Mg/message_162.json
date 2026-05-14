@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Cyn Jl"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1452568086993,
+      "content": "Merci beaucoup pour ces beaux mots! \u00c3\u0087a fait sinc\u00c3\u00a8rement chaud au coeur!!!! Et c'est une tr\u00c3\u00a8s bonne id\u00c3\u00a9e de r\u00c3\u00a9server le livre pour votre fille. Prenez bien soin de vous! La vie est courte et fragile :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Cyn Jl",
+      "timestamp_ms": 1452268467202,
+      "content": "Bravo pour ton courage ! JAI commencer \u00c3\u00a0 lire ton livre et je sympathise! Ca n'a pas du etre facile! JAI une fille et je vais lui faire lire ton livre lorsqu'elle aura l'\u00c3\u00a2ge! Merci pour ce t\u00c3\u00a9moignage et cette immersion dans ton monde! Bonne continuit\u00c3\u00a9 ! Xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Cyn Jl",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/cynjl_10156360382010414",
+  "magic_words": [
+    
+  ]
+}

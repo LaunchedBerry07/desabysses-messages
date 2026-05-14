@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "L\u00c3\u00a9anne Boudrias"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1538662832910,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "L\u00c3\u00a9anne Boudrias",
+      "timestamp_ms": 1538662832507,
+      "content": "Bonjour Mme Desabysses,\nJe me pr\u00c3\u00a9sente L\u00c3\u00a9anne Boudrias \u00c3\u00a9l\u00c3\u00a8ve de la 12e ann\u00c3\u00a9e de l'ESRC de Hawkesbury. Je vous est contactez puisque je dois faire un rapport de recherche dans mon cour de sociologie et j'ai choisis le sujet de la traite des \u00c3\u00aatres humains. Je doit d'ailleurs faire une entrevue avec qu'elle qu'un relier a se sujet.  Lors de mes recherches sur ce sujet, j'ai d\u00c3\u00a9couvert votre histoire et j'ai vraiment \u00c3\u00a9t\u00c3\u00a9 touch\u00c3\u00a9. Je vous est alors contacter pour savoir si vous seriez int\u00c3\u00a9ress\u00c3\u00a9 de  r\u00c3\u00a9pondre a quelle que questions d'entrevue. Cela serait \u00c3\u00a9norm\u00c3\u00a9ment appr\u00c3\u00a9cier.  Sachez que je vous admire beaucoup pour votre courage. Merci.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "L\u00c3\u00a9anne Boudrias",
+  "is_still_participant": false,
+  "thread_path": "inbox/leanneboudrias_582134588884036",
+  "magic_words": [
+    
+  ]
+}

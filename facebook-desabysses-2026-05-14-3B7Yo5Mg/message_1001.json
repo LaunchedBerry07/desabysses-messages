@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Marie-soleil Veilleux"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1519842850305,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Marie-soleil Veilleux",
+      "timestamp_ms": 1519842849905,
+      "content": "Salut je voulais te dire que jai acheter ton livre dernierement et je les lus en une seul journ\u00c3\u00a9e jetais incapable de d\u00c3\u00a9crocher jai adorer ton livre malgr\u00c3\u00a9 tout les histoires triste qui te sont arriver jespere que beaucoup de jeune le lirons pour comprendre que la fugue n\u00e2\u0080\u0099est pas une solution tu livre de tres beau message dedans et jespere vraiment que ceux qui le lirons reflechiront deux fois a limpacte que leur geste peut avoir \u00f0\u009f\u0098\u0089",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Marie-soleil Veilleux",
+  "is_still_participant": false,
+  "thread_path": "inbox/mariesoleilveilleux_10155462232496173",
+  "magic_words": [
+    
+  ]
+}

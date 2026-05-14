@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1446692046273,
+      "content": "salut arielle je viens de lire ton livre en une seul journee :) j'ai vecu une histoire aussi bcp moin pere que la tienne au ma droguer au ghb ds un petit bar et a la suite de sa plusieur evenement bizzare j'ai reussit aussi a me sauver et j,ai appeler mon pere a l'aide moi par contre je n'etais pas mineur mais bref j,avais l'impressions que j'allait mourir et pendant 2 semaine j,avait l'impression d'etre aspirer ds quelque chose de vrmt mal saint je suis persuader depuis ce jour qu'un trafic d'etre humain essayais de m'aspirer mais je croyais rever wtf pourtant les sequelles etais la je voulais juste te dire merci bcp pcq ton livre ma vrmt bcp eclairer et faite comprendre plusieur chose merci",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_10208343228203580",
+  "magic_words": [
+    
+  ]
+}

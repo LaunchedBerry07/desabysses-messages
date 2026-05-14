@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Linda Ouellet"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Linda Ouellet",
+      "timestamp_ms": 1446576515589,
+      "content": "en voyant tes photos dans l'article de l'actualit\u00c3\u00a9 je peux te dire que je trouve que tu es une jeune femme charmante.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Linda Ouellet",
+      "timestamp_ms": 1446576253048,
+      "content": "J'ai lu un article sur toi dans l'actualit\u00c3\u00a9 et puisque j'ai trouv\u00c3\u00a9 ton profil Facebook j'aimerais te dire un gros Bravo de t'en \u00c3\u00aatre sorti ch\u00c3\u00a8re Arielle <3 je n'ai pas connu tout ce que tu as connu adolescente mais j'ai quand m\u00c3\u00aame \u00c3\u00a9t\u00c3\u00a9 abus\u00c3\u00a9e, viol\u00c3\u00a9e et battue... je m'en suis sorti aussi avec de l'aide... mais je sais que c'est difficile. Je t'envoie plein plein plein d'ondes positives pour que ton avenir soit meilleur et remplie d'amour, amicalement, Linda xox et si tu veux correspondre avec moi \u00c3\u00a7a me ferait plaisir",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Linda Ouellet",
+  "is_still_participant": false,
+  "thread_path": "inbox/lindaouellet_10153531187547713",
+  "magic_words": [
+    
+  ]
+}

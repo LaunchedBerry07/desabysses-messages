@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Effy Favreau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Effy Favreau",
+      "timestamp_ms": 1449699976837,
+      "content": "You can now message and call each other and see info like Active Status and when you've read messages.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449424288277,
+      "content": "Oh, ce n'est pas toujours facile, mais c'est possible, Emy! Il faut que tu prennes beaucoup de temps de r\u00c3\u00a9flexion sur tes r\u00c3\u00a9actions,  actions, paroles, etc. et pourquoi tu les fais, \u00c3\u00a0 quels moments \u00c3\u00a7a survient, etc. Un moment donn\u00c3\u00a9, quand tu vas avoir bien compris tous les liens et les pourquoi, tu vas r\u00c3\u00a9ussir (la plupart du temps) \u00c3\u00a0 te ma\u00c3\u00aetriser. Avec beaucoup d'efforts, rien n'est impossible! Garde la t\u00c3\u00aate haute!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Effy Favreau",
+      "timestamp_ms": 1448192329307,
+      "content": "Ton livre m'as vraiment toucher . tu \u00c3\u00a9cris super bien . j'ai des probl\u00c3\u00a8mes similaires a toi.. Du genre trouve anxieux et personaliter borderline . ton histoire,  ca me permet de garder espoire qu'un jour jpourrais apprendre a vivre avec tout comme toi.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Effy Favreau",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/effyfavreau_1702501096649867",
+  "magic_words": [
+    
+  ]
+}

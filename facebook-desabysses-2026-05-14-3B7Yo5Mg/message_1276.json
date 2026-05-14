@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "V\u00c3\u00a9ro Lieubau-Fages"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1517667143364,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "V\u00c3\u00a9ro Lieubau-Fages",
+      "timestamp_ms": 1517667142585,
+      "content": "Bonjour \nJe viens de lire votre histoire, merci pour ce t\u00c3\u00a9moignage du bout de l\u00e2\u0080\u0099enfer... tant de fois en lisant vos mots j\u00e2\u0080\u0099aurais aim\u00c3\u00a9 vous prendre dans mes bras...\nJe n\u00e2\u0080\u0099aurais jamais imagin\u00c3\u00a9 que tant de monstruosit\u00c3\u00a9 puisse \u00c3\u00aatre subi en aussi peu de temps par une petite puce!!\nJe ne suis pas une personne ais\u00c3\u00a9e financi\u00c3\u00a8rement mais que pouvons-nous faire \u00c3\u00a0 notre \u00c3\u00a9chelle pour vaincre cet esclavage ? \nJe vous souhaite pleins de belles choses dans votre vie.\nV\u00c3\u00a9ronique",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "V\u00c3\u00a9ro Lieubau-Fages",
+  "is_still_participant": false,
+  "thread_path": "inbox/verolieubaufages_10215350932036719",
+  "magic_words": [
+    
+  ]
+}

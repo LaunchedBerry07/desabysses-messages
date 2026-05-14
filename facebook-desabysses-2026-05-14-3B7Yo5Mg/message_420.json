@@ -1,0 +1,51 @@
+{
+  "participants": [
+    {
+      "name": "Kim Rousseau"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449435602531,
+      "sticker": {
+        "uri": "this_profile's_activity_across_facebook/messages/stickers_used/144885035685763.png",
+        "ai_stickers": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kim Rousseau",
+      "timestamp_ms": 1449426489421,
+      "content": "Parfait merci ! Cest triste ses sur ...mais limportant cest que vous etes en vie et jaime beaucoup le fait que cous sensibiliser les jeunes de cest situation la :) bravo !!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1449426315101,
+      "content": "Bonjour Kimberly,\n\nNon, malheureusement, je n'ai jamais port\u00c3\u00a9 plainte... Auparavant, parce que les m\u00c3\u00a9dias n'avaient pas fait attention, et toute la population connaissait mon visage et mon nom complet ainsi que ceux de toute ma famille, le nom de ma ville, le visuel de ma maison ainsi que son num\u00c3\u00a9ro... Trop dangereux de parler... Et, aujourd'hui, parce que je sais bien que, tristement, pas beaucoup se font incarc\u00c3\u00a9rer... Trop dangereux encore une fois... Je me suis lev\u00c3\u00a9e, j'ai parl\u00c3\u00a9. Maintenant, tout le reste, c'est aux gens ayant les fonctions qui doivent bouger.\n\nMerci beaucoup de votre soutien et compassion!!!!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kim Rousseau",
+      "timestamp_ms": 1447902008207,
+      "content": "Bonjour ! Jai vraiment aim\u00c3\u00a9e ton livre tu est super bonne ecrivaine wow!! Je voudrais savoir quelque chose qui mas vraiment intrigu\u00c3\u00a9e: les gangs de rues dans votee histoires on telles \u00c3\u00a9t\u00c3\u00a9 denonc\u00c3\u00a9es? :o",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kim Rousseau",
+  "is_still_participant": false,
+  "thread_path": "archived_threads/kimrousseau_1004083599613585",
+  "magic_words": [
+    
+  ]
+}

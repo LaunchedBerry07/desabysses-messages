@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Audrey Boutet"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1588968179858,
+      "content": "Bonjour,\n\nVu que ma bo\u00c3\u00aete de messages d\u00c3\u00a9borde, je vous prie d'\u00c3\u00aatre patient ; je vous r\u00c3\u00a9pondrai le plus rapidement possible.\n\nSi c'est pour une urgence ou une demande d'entrevue/conf\u00c3\u00a9rence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Audrey Boutet",
+      "timestamp_ms": 1588968179179,
+      "content": "Bonjours Arielle je viens de lire ton livre et j'ai trouver ca terrible tout ce que tu as passer je te souhaite bonne chances dans tout ce que tu entreprend et je te souhaite d'\u00c3\u00aatre heureuse \u00c3\u00a9galement d'un lectrice qui va penser a toi \u00c3\u00a9galement dans les \u00c3\u00a9preuves que tu as subit bonne chances encore",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Audrey Boutet",
+  "is_still_participant": false,
+  "thread_path": "inbox/audreyboutet_2698514503806864",
+  "magic_words": [
+    
+  ]
+}

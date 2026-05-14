@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Facebook user"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Facebook user",
+      "timestamp_ms": 1450251372009,
+      "content": "Hey salut je sais que tu dois recevoir des milliers de message mais je tiens quand m\u00c3\u00aame \u00c3\u00a0 t'\u00c3\u00a9crire que j'ai d\u00c3\u00a9vor\u00c3\u00a9 ton livre plusieurs fois, non pas que j'aime me tortur\u00c3\u00a9 l'esprit, mais je crois que tout le monde devrais le lire. Si jamais ta envie de discuter ne te g\u00c3\u00aane pas. Merci bonne nuit et bon courage, xxx",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Facebook user",
+  "is_still_participant": false,
+  "thread_path": "inbox/facebookuser_1705548486333329",
+  "magic_words": [
+    
+  ]
+}

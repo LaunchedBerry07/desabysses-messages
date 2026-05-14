@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Sylvie C\u00c3\u00b4t\u00c3\u00a9"
+    },
+    {
+      "name": "Arielle Desabysses"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sylvie C\u00c3\u00b4t\u00c3\u00a9",
+      "timestamp_ms": 1455241416206,
+      "content": "Merci et bon succ\u00c3\u00a8s avec vos projets ;-)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455231068564,
+      "content": "Bonjour! Je vous invite \u00c3\u00a0 envoyer votre demande \u00c3\u00a0 ma relationniste qui g\u00c3\u00a8re ce genre de demandes : julie@communicationsjulielamoureux.com\nMerci! Au plaisir!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arielle Desabysses",
+      "timestamp_ms": 1455190470626,
+      "content": "Bonjour,\n\nJe suis en processus de restructuration de ma carri\u00c3\u00a8re et, par le fait m\u00c3\u00aame, de mon horaire du temps. Je vous r\u00c3\u00a9pondrai d\u00c3\u00a8s que le tout sera replac\u00c3\u00a9.\n\nSi c'est pour une urgence, envoyez-moi un courriel \u00c3\u00a0 arielle@arielledesabysses.com.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sylvie C\u00c3\u00b4t\u00c3\u00a9",
+      "timestamp_ms": 1455190469847,
+      "content": "Bonjour Arielle\nD'abord, Bravo pour votre courage... votre histoire va s\u00c3\u00bbrement aider des jeunes.\nAvec Catherine Verdon, je suis \u00c3\u00a9ditrice associ\u00c3\u00a9 au Magazine Partout ICI. Serais-ce possible de vous avoir en entrevue?\nN'h\u00c3\u00a9sitez pas \u00c3\u00a0 communiquer avec moi au 514 862-9842. Merci et une excellente journ\u00c3\u00a9e.\nSylvie C\u00c3\u00b4t\u00c3\u00a9",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sylvie C\u00c3\u00b4t\u00c3\u00a9",
+  "is_still_participant": false,
+  "thread_path": "inbox/sylviecote_1048209761910096",
+  "magic_words": [
+    
+  ]
+}
